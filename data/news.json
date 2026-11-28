@@ -1,13 +1,13 @@
 {
-  "checked_at": "2026-11-28T17:06:49.129097+05:00",
+  "checked_at": "2026-11-28T21:14:30.674585+05:00",
   "checks": [
     {
-      "topic": "trade",
+      "topic": "economy",
       "status": "updated",
       "headlines": 8
     },
     {
-      "topic": "economy",
+      "topic": "trade",
       "status": "updated",
       "headlines": 8
     },
@@ -34,11 +34,27 @@
           "topic": "trade"
         },
         {
+          "id": "e131e98844fcb9e2",
+          "title": "Pakistan oil import bill rises as Brent eases from peak",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBLOWFCWUg4eVhfeFRlaUlJTE9Qblhad2dfdTc1WDhZS1pTd1BiQm91c2RuaDlqbU9qVEM5eDRBZF8xSVFIMEVOOXppYUhoQWlqakN4SUc3MTBDUTZZb1l1eFdRQXFXSXlHS25hdmhyYnA0SFcx?oc=5",
+          "publisher": "Minute Mirror",
+          "published_at": "2026-11-28T17:12:02+05:00",
+          "topic": "trade"
+        },
+        {
           "id": "4e7117d4aa785ce8",
           "title": "Thailand's October exports rise 27.5% on year, highest in 5 years",
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTTRIWGtXNTNOVzF0dWRyS1FVS2RoSWlCdkNrWnVoZ0Foci1TWXAyZEdNNnBtZUxCMWVUS1RsY05NdFY2MjBiRjBsdmExdDFFclVXWlB6M3hSOFBTM0VkdkU5OFRaQ2w1WW1DM0FqMHNvaTB4aUZCYy1QREE0Vldjd19wYWRsNG5adjRWOV8xX2JKYlJrN0QtcHhQeGtvMGxQOHRJeWZXc1YtQQ?oc=5",
           "publisher": "Investify",
           "published_at": "2026-11-27T11:13:27+05:00",
+          "topic": "trade"
+        },
+        {
+          "id": "38d5217847b21e8b",
+          "title": "Pakistan seeks duty-free access to Chinese market to narrow $19.6 billion trade gap",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTHhRTkNNLXd2WTZpOTRxUUFadlhqV2MtRFZ5YjRZM0YwWF9vOHQyUUo0THpwb1IxcDZ5Y29IdnNLREVFdEVNSHhwOFVqdG9KUXlSVkRURHhHTUZVSVBOb0VjbDdmd1JfejFSNmFYRkthRC1YanF0bmxOWk8yWWNoQ3NXOUpQdUpRNGlTYTZiNkg2RE9zXzA5dE1GMmxGdHRlMkdSZGk0eExNVWJhX2dwX3NXR2UzX3Z5d1oyUnY0aw?oc=5",
+          "publisher": "Arab News PK",
+          "published_at": "2026-11-27T17:55:11+05:00",
           "topic": "trade"
         },
         {
@@ -50,11 +66,19 @@
           "topic": "trade"
         },
         {
-          "id": "b808caf06dd0ba09",
-          "title": "ECC raises wheat import to 2.5mt",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQOGhZeUxvcUVsMXNzY2pJdkZVMmNObExFX0NVRndfV3BPcURPRkhSUDZIUklaMjFBVmdqY2NTRldSVXdDa0thVmhQRWlWOWl5eS04cG5INjdKdVpGX2RuVEdoSUFqM0xTdWVURmI2Skx6RzB4T1BleHQ3bTJEbV8tRg?oc=5",
+          "id": "4ce37776c7f668b7",
+          "title": "Ahsan seeks zero-tariff access to Chinese market",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTzlhY1ZtS2E5NHdoSzVqZTdFUTdhWWJtZWk3c3VRLXhfUG82eFR0ajJQbjBDdm9RYnk4SzNlVkZrbGVjNkpPM25ONjZZd0E0ZnBGRHVuVlE0cU03SERkLWFVX09kU1I2SGtoeUNYR01VQlF2V05hNnRsV3RZY3Rmdnh3WnhYSzEydVdsa3dOdXd6NzBUeWc?oc=5",
           "publisher": "Investify",
-          "published_at": "2026-11-28T05:23:58+05:00",
+          "published_at": "2026-11-28T08:25:06+05:00",
+          "topic": "trade"
+        },
+        {
+          "id": "457a5b5278c0dd75",
+          "title": "China Import Logistics Fell 0.6% in January-October, Xinhua Says",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUDBPYk1GRjZ5QWs1NUo1X0JPVGNtc0o4cEdaSVRWYVc1UHlrXzRHLVZ3aHR2cWg1eVZJSGNENUtRblo4QnBlTlpJVXFyVlZoT3dOcHROcVBtaWJHX1pPbktybXdwcHZEeEhKSGNjWURUU3Bla1VHS282aWc3UWIweXZobzc2Um5sa1Q1d0xMcnNCajBLWlRVSXN4U2pMcnZZcDhrV1hoTTF1cGxha3d6cW1rWQ?oc=5",
+          "publisher": "Bloomberg.com",
+          "published_at": "2026-11-28T08:01:00+05:00",
           "topic": "trade"
         },
         {
@@ -64,33 +88,9 @@
           "publisher": "The New Indian Express",
           "published_at": "2026-11-27T10:33:42+05:00",
           "topic": "trade"
-        },
-        {
-          "id": "880e733013e915f6",
-          "title": "US tariff proposal raises concern among Bangladeshi exporters",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5YQl9YRUZJbFFuRV9tQ1NBa0VsTmZyeVF4bkZrV1lpX2VzQUZXYWpLZmdlYUhXVTRtakcxOVd0REdNaWFhLWIwUGFJcXRqX3dfUmNERGFFel9oSlB5ZVpkMkt30gFvQVVfeXFMUGJxbV9RbU1nd0NtcW53eG1qMHhmZ2F3UDlBajktcVgwLTlsTDZwamQ4VHpSOEZ3WkpBSWo0TDZzT0ZPcmtFLXlHYTlsZzUxUjlDRVRfUHZJaFFGbWRMc0hpLU53VXNtdHg0eXFDcEtB?oc=5",
-          "publisher": "Prothom Alo English",
-          "published_at": "2026-11-27T10:57:05+05:00",
-          "topic": "trade"
-        },
-        {
-          "id": "de379d8c5379ebcf",
-          "title": "As flour prices climb, ECC raises wheat import ceiling to 2.5 million tonnes",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeVBIWFpPTGtKR1FLTXNKcHRwNkpFbVVPbTVmbHJtb3BablFNYndZaHJralN2Q2pWMXhucjBNVlcwQnVfZGZjMElvbW1RM3lhbFZHLVRmazdsNUpwQnpxTnlOa1k3TmwxbVNRTmIyTzRrS0N6SVROYWlqdDRKTGhra3dabmpnWlRRYnpsOVhNcF9TY3VjT3BmbE1WZDhBaVhmWW1sRmpON0NOdVpENnRYSkplazJLek5OUkE?oc=5",
-          "publisher": "Investify",
-          "published_at": "2026-11-28T07:59:29+05:00",
-          "topic": "trade"
-        },
-        {
-          "id": "2ad758245010b460",
-          "title": "India at disadvantage? US tariff uncertainty puts Indian exporters, buyers on edge",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPX3BiMEduQmtOLWJVTXo0VmhoMHhfaUxhU1FfQW1tb1VGc2Zwdk85am4wa3Jhb2JpVmwwUExLeVB0ZUIwNFdsUjhJNVR2ckZMdzN6VFNiVXVnSk5tRWNyTTI0dVIxcUhkSjBTQmQxbEIwaDlYY2lCV3V1cWJJOXNINmdhR1A1cDg2VE9KRmJrY09CQ3ZMSWJnOEVDclg0YnNLeWRabE00OV9YLUVfNWZsR1VCMUNGdThfWGFXMjdfT0drVlZHakg0UF9MSGd3Y2lXbk5nMjBtejgwVnZ1YTYwSkFR0gHnAUFVX3lxTE5ycWRnRmRRclJEUlk1eHVlZ1lQZ1lMekhYRnp4bDhodER5WE1qVW9PdVI4ODJoTlN0blVfUV8zSWVPLXNXa2tYTW1LY3BXU042UDdCeUluSUVFSXMzNTlpbWYwOW1vV2VLLUFjTUZfN0NVenRCWmI1WnR6LW9EYkRzSWpfeHRIZ3lvbjEydEp5NDBLQTU4R2Utd0I5U185eDZzM1o1eU1WNmxiNVJnQ1lzSmFCenZJYl9DWTk3TktkR2FXcGZ6X0w4NVZjRVFQWGNOVFIxSnp4OU91bzE4cEg5a0FFQnpMQQ?oc=5",
-          "publisher": "The Times of India",
-          "published_at": "2026-11-26T22:41:00+05:00",
-          "topic": "trade"
         }
       ],
-      "fetched_at": "2026-11-28T17:06:49.129097+05:00"
+      "fetched_at": "2026-11-28T21:14:30.674585+05:00"
     },
     {
       "id": "economy-2026-11-28",
@@ -156,15 +156,15 @@
           "topic": "economy"
         },
         {
-          "id": "fa252867e0d72cd8",
-          "title": "Where will Gold Prices reach in 2027? Major forecasts emerge as investors await fresh rally",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZ1l2dER4N2xCNlBva09IbFFYSk5nazdEaXlMSndLMU9LUmxBLVNiUWR4cng1d2tBX19ub2FENWRJRVhYa2lGRW1vZ3RJY0g2SmZoMEhlY3VNZzl0cUFFaFd6UC1oTWktVnVkYVdKTGJlbGg2d3RtOWVhTHRUYmpYU1ROakxObEJVMjdEZnNvTnlQa1NoUk5fU2gwMWdlMzVXaGRlWmt6dXd1TXo1bXBJMF9tWnFFMVNrejIwVzJnYzhFemMzdXNHNVpn0gHKAUFVX3lxTE9nWXZ0RHg3bEI2UG9rT0hsUVhKTmdrN0RpeUxKd0sxT0tSbEEtU2JRZHhyeDV3a0FfX25vYUQ1ZElFWFhraUZFbW9ndEljSDZKZmgwSGVjdU1nOXRxQUVoV3pQLWhNaS1WdWRhV0pMYmVsaDZ3dG05ZWFMdFRialhTVE5qTE5sQlUyN0Rmc29OeVBrU2hSTl9TaDAxZ2UzNVdoZGVaa3p1d3VNejVtcEkwX21acUUxU2t6MjBXMmdjOEV6YzN1c0c1Wmc?oc=5",
-          "publisher": "Daily Ausaf",
-          "published_at": "2026-11-27T12:34:37+05:00",
+          "id": "d66a8ccd24989aa2",
+          "title": "Indian shares rallied in November as FIIs returned, but will the revival sustain?",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbzZxYXRlTHpYTmFteGJjdmRJQUxLeUFBWUM5bGR6RkVkWThqSE8yb3FMdk1kTDdzZ0ZTTFc3ZDJaUEtZcW1Dc2d1RDFvUjViMFQzbHNtdHo3YXpoTlNDblhkQ2FzOUZLNGpRUjdJVlE1WGtZdkNWcmpVSEpCWGw0NXNBRm5UVVdOWGIweDZydTlJbGh4YzBrNC1aVmlacmdBYlFIbzVLelM5U3VjamtNZmpQMXpGbzJBcXc?oc=5",
+          "publisher": "Invezz",
+          "published_at": "2026-11-28T17:00:35+05:00",
           "topic": "economy"
         }
       ],
-      "fetched_at": "2026-11-28T17:06:49.129097+05:00"
+      "fetched_at": "2026-11-28T21:14:30.674585+05:00"
     },
     {
       "id": "business-2026-11-28",
@@ -190,11 +190,19 @@
           "topic": "business"
         },
         {
-          "id": "95ae7e60bf5f829b",
-          "title": "FNEL Competitors - First National Equities Ltd",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8wbXFuc0dOSjQyeXk4Q1lsNU8xT3BQUEYyNW43Q0VidVR1aEZWZUUwWXpja2l1OUxxSUJjRWkwM1pmNlhQY0VvdmdnZzlkeVUxOS1VYVo0alJZV2s2cUE?oc=5",
+          "id": "d245642450640cad",
+          "title": "MCBIM Share Price Today - MCB Investment Management Ltd",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE54a3N1eV82b1hlNk1aRzhvOFowRnFUQS1BQndId2hMenlUbGRXSHRtdndTQWp4YU1YcXdkblZ1dU16UHZmUjBRMWlEbjhsYldQMVBBN2w5WQ?oc=5",
           "publisher": "Investify",
-          "published_at": "2026-11-27T19:54:02+05:00",
+          "published_at": "2026-11-28T14:41:32+05:00",
+          "topic": "business"
+        },
+        {
+          "id": "2d1a35a6524a7759",
+          "title": "Govt targets 17 deals to unlock private investment: Muhammad Ali",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOXVSMzQzYmdseE5vdjNkdjJpdEdxTURvWDZWRjd6OWdDTGhTbVJzeFdkdktFY3A0c1pKMERXMGY3MFVjaVA2OTBOZmU2X29Hb2U3amtDU3FidHp0R0c0VGZwamVNVXBmdjljTjMwMDBhcGZuaXBIc0xkbVliWTJ2dkk5cWpjNTRTbGgzZHRaaFZBVW4xdjFUU2tPcw?oc=5",
+          "publisher": "Mettis Global",
+          "published_at": "2026-11-27T14:21:00+05:00",
           "topic": "business"
         },
         {
@@ -206,6 +214,14 @@
           "topic": "business"
         },
         {
+          "id": "37b223b365a05f38",
+          "title": "PM Shehbaz Calls for Stronger Trade, Investment and Defense Ties with Oman",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONkRzTG5BTk0yN0xqLUJQRlNjSDJzVjR2UTZqRHpGNFJwRFZRUFA1cWpjdXMxNElZOXZyLXRSU3hrQUlyLXdrZlVQcGlWQkFFWmdZM1RSc1Q4NF8tTkRYdk00OVFHYXF6NG9HVHJQdXFkRmhQekk4cHlpQTM1RHJEdS1qU1dtTjM1MUtiWmJYcDhNVGc?oc=5",
+          "publisher": "The Diplomatic Insight",
+          "published_at": "2026-11-28T11:58:53+05:00",
+          "topic": "business"
+        },
+        {
           "id": "e329e17790c6323a",
           "title": "Atta-ur-Rahman calls for greater investment in research, technology",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaExnRU5BcGFSdmdoWlY3N29LVnFKWkpxdzZzS3duZmtBSS1FLW1vMWFjRUNHWThIdl9xU3ktR0QzemQwcGtROXpTR0dKT0ZBTTVSWHAzSjRzTXVxVHhURjNmZExvU3UyVG1OSWt4TWNJUk44dVZSZlJ1VDFoeUxONFRzSloySEJrejJKeG0xVU9tSGM5VnIwLVNjalFvbUo5TTJKYk5TdTQtTi1CNXc?oc=5",
@@ -214,31 +230,15 @@
           "topic": "business"
         },
         {
-          "id": "436c0576eab96ab3",
-          "title": "Who Is the Richest Man in Pakistan in 2026",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5UdU1GM1F1VjhDM01zMWlKLXdWeThiMFpFanFnWWhUVXVTamkyY1pWMVJGYmNmZmlKQVdycF9KTlQ5N1UxTHdEcWZmSDFTdXZKWEFQTk9hWUNxSVBFclVmRGs4M0VFdU03RXFPSllFQ1JCWGFmdE93aE9xbw?oc=5",
-          "publisher": "LiteFinance",
-          "published_at": "2026-11-26T19:29:12+05:00",
-          "topic": "business"
-        },
-        {
-          "id": "58e40f3c80556291",
-          "title": "A global week for FinTech with 15 deals across 12 markets",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNczFDbEdkTm5DUkdiemNpUlhJUW5ETUdBREpFUDJIYXJSYzc4YlFwbjB2Rk41UzJfeEhZVkw0U2FqU2QwWjl1aC1FcUkyTHFyaTNJLWVXY2NQUFJHT2JnR3VGLUdtcklJQUtJVDBFYXpsSEFZTWY4Nm9nbEJ0dlozV19nTmFuUnNaS284am5XczBibWZkdHpR?oc=5",
-          "publisher": "FinTech Global",
-          "published_at": "2026-11-27T21:37:12+05:00",
-          "topic": "business"
-        },
-        {
-          "id": "5cf2f50fe7cbb198",
-          "title": "PIAHCLA Company Profile - PIA Holding Company Ltd",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8tNXBPX0ZSdTE5UUN2UFVBZzBFeTJxZnpjYXVFbGQybE5XTHA5N0tVZC14QU5YU0dyR2hlaVN4dzNpRnRKQ09PbGF5NEZ6RmQwSW4tYUpaYkRiamJF?oc=5",
-          "publisher": "Investify",
-          "published_at": "2026-11-26T20:24:48+05:00",
+          "id": "6d78d249b4e36b4a",
+          "title": "Pakistan Raises Concern Over Slow Progress on $22 Billion Chinese Investment Projects",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQkdORW5SS1BtaTA4Mk9uNkJfaVBWczVSY0hiQ3dGOTdIRzdXTG1XdE9sY01nTVhJR214NzQ3MGNRSU5tVWlmRGdrVlBtRTFlOVRWWFMtZzNnRW1LUzN4VzJqcGFzMUJQbXNhaFNES0JENkduS1ZDakdZd0s3Uk5TbzRUWnYySndWcEZrWEZvc0xOOU8yZ1RJb05aRzFvVXFyc0xQVXQ0dTZ0WXlpRS1ZT056cFJyaHZk?oc=5",
+          "publisher": "Energy Update",
+          "published_at": "2026-11-28T15:14:38+05:00",
           "topic": "business"
         }
       ],
-      "fetched_at": "2026-11-28T17:06:49.129097+05:00"
+      "fetched_at": "2026-11-28T21:14:30.674585+05:00"
     },
     {
       "id": "trade-2026-11-27",
