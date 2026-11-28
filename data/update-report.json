@@ -10,11 +10,11 @@
     ],
     [
       "gold",
-      115711
+      115496
     ],
     [
       "silver",
-      105516
+      105243
     ],
     [
       "pso-history",
@@ -50,14 +50,14 @@
     ],
     [
       "appliances",
-      1203898
+      1179126
     ],
     [
       "pbs",
       345227
     ]
   ],
-  "checked_at": "2026-11-28T04:20:31.644656+00:00",
+  "checked_at": "2026-11-28T12:06:28.496330+00:00",
   "sources": [
     {
       "source": "PSO dated fuel archive",
@@ -79,8 +79,8 @@
     {
       "source": "PriceOye published listings",
       "status": "parsed",
-      "observed_records": 133,
-      "new_records": 0
+      "observed_records": 137,
+      "new_records": 1
     },
     {
       "source": "PBS weekly city prices",
@@ -97,7 +97,7 @@
     {
       "source": "Additional mobile, laptop, watch and audio listings",
       "status": "parsed",
-      "new_records": 1
+      "new_records": 0
     },
     {
       "source": "Furniture and power-tool variant listings",
@@ -115,7 +115,7 @@
       "new_records": 0
     }
   ],
-  "quotes": 5997,
+  "quotes": 6006,
   "manual_queue": [
     "Verify new image rates before transcribing; source sheets refresh automatically",
     "Unsupported sources retain their dated quotes"

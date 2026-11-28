@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-11-28T09:20:50.133163+05:00",
+  "checked_at": "2026-11-28T17:06:49.129097+05:00",
   "checks": [
     {
-      "topic": "business",
+      "topic": "trade",
       "status": "updated",
       "headlines": 8
     },
@@ -12,7 +12,7 @@
       "headlines": 8
     },
     {
-      "topic": "trade",
+      "topic": "business",
       "status": "updated",
       "headlines": 8
     }
@@ -34,11 +34,11 @@
           "topic": "trade"
         },
         {
-          "id": "496704583f87d5cf",
-          "title": "Pakistan’s trade deficit with seven Middle Eastern states narrows 29% to $3.75 billion in July-October",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRlktT3RIRGVhQjVlcTd4VUw1NkNLX2pnQWUwN0F3QmxHS19GZW9hWUlUanMyR0JtSG5wOVhCNjY2bEFQMnByV3FhMGlwNXR0b29hNWN1ekw2ZEt2NDNLTWdtNVJwenhjQjcybEhTTTVoTnpzV3EyWlRWWWZKRmZzU1dlSkJmSXhMTHFncnRkZGlXSm9EQUJyLWZlSVV2QVBXTEY4T3dyX3JIellmX1pHNlV3bndkWWdGb2ZNbXkyUThaaTVNOTYyT2dOU1F5UQ?oc=5",
+          "id": "4e7117d4aa785ce8",
+          "title": "Thailand's October exports rise 27.5% on year, highest in 5 years",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTTRIWGtXNTNOVzF0dWRyS1FVS2RoSWlCdkNrWnVoZ0Foci1TWXAyZEdNNnBtZUxCMWVUS1RsY05NdFY2MjBiRjBsdmExdDFFclVXWlB6M3hSOFBTM0VkdkU5OFRaQ2w1WW1DM0FqMHNvaTB4aUZCYy1QREE0Vldjd19wYWRsNG5adjRWOV8xX2JKYlJrN0QtcHhQeGtvMGxQOHRJeWZXc1YtQQ?oc=5",
           "publisher": "Investify",
-          "published_at": "2026-11-26T12:40:32+05:00",
+          "published_at": "2026-11-27T11:13:27+05:00",
           "topic": "trade"
         },
         {
@@ -50,11 +50,11 @@
           "topic": "trade"
         },
         {
-          "id": "4e7117d4aa785ce8",
-          "title": "Thailand's October exports rise 27.5% on year, highest in 5 years",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTTRIWGtXNTNOVzF0dWRyS1FVS2RoSWlCdkNrWnVoZ0Foci1TWXAyZEdNNnBtZUxCMWVUS1RsY05NdFY2MjBiRjBsdmExdDFFclVXWlB6M3hSOFBTM0VkdkU5OFRaQ2w1WW1DM0FqMHNvaTB4aUZCYy1QREE0Vldjd19wYWRsNG5adjRWOV8xX2JKYlJrN0QtcHhQeGtvMGxQOHRJeWZXc1YtQQ?oc=5",
+          "id": "b808caf06dd0ba09",
+          "title": "ECC raises wheat import to 2.5mt",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQOGhZeUxvcUVsMXNzY2pJdkZVMmNObExFX0NVRndfV3BPcURPRkhSUDZIUklaMjFBVmdqY2NTRldSVXdDa0thVmhQRWlWOWl5eS04cG5INjdKdVpGX2RuVEdoSUFqM0xTdWVURmI2Skx6RzB4T1BleHQ3bTJEbV8tRg?oc=5",
           "publisher": "Investify",
-          "published_at": "2026-11-27T11:13:27+05:00",
+          "published_at": "2026-11-28T05:23:58+05:00",
           "topic": "trade"
         },
         {
@@ -74,23 +74,23 @@
           "topic": "trade"
         },
         {
+          "id": "de379d8c5379ebcf",
+          "title": "As flour prices climb, ECC raises wheat import ceiling to 2.5 million tonnes",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeVBIWFpPTGtKR1FLTXNKcHRwNkpFbVVPbTVmbHJtb3BablFNYndZaHJralN2Q2pWMXhucjBNVlcwQnVfZGZjMElvbW1RM3lhbFZHLVRmazdsNUpwQnpxTnlOa1k3TmwxbVNRTmIyTzRrS0N6SVROYWlqdDRKTGhra3dabmpnWlRRYnpsOVhNcF9TY3VjT3BmbE1WZDhBaVhmWW1sRmpON0NOdVpENnRYSkplazJLek5OUkE?oc=5",
+          "publisher": "Investify",
+          "published_at": "2026-11-28T07:59:29+05:00",
+          "topic": "trade"
+        },
+        {
           "id": "2ad758245010b460",
           "title": "India at disadvantage? US tariff uncertainty puts Indian exporters, buyers on edge",
           "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPX3BiMEduQmtOLWJVTXo0VmhoMHhfaUxhU1FfQW1tb1VGc2Zwdk85am4wa3Jhb2JpVmwwUExLeVB0ZUIwNFdsUjhJNVR2ckZMdzN6VFNiVXVnSk5tRWNyTTI0dVIxcUhkSjBTQmQxbEIwaDlYY2lCV3V1cWJJOXNINmdhR1A1cDg2VE9KRmJrY09CQ3ZMSWJnOEVDclg0YnNLeWRabE00OV9YLUVfNWZsR1VCMUNGdThfWGFXMjdfT0drVlZHakg0UF9MSGd3Y2lXbk5nMjBtejgwVnZ1YTYwSkFR0gHnAUFVX3lxTE5ycWRnRmRRclJEUlk1eHVlZ1lQZ1lMekhYRnp4bDhodER5WE1qVW9PdVI4ODJoTlN0blVfUV8zSWVPLXNXa2tYTW1LY3BXU042UDdCeUluSUVFSXMzNTlpbWYwOW1vV2VLLUFjTUZfN0NVenRCWmI1WnR6LW9EYkRzSWpfeHRIZ3lvbjEydEp5NDBLQTU4R2Utd0I5U185eDZzM1o1eU1WNmxiNVJnQ1lzSmFCenZJYl9DWTk3TktkR2FXcGZ6X0w4NVZjRVFQWGNOVFIxSnp4OU91bzE4cEg5a0FFQnpMQQ?oc=5",
           "publisher": "The Times of India",
           "published_at": "2026-11-26T22:41:00+05:00",
           "topic": "trade"
-        },
-        {
-          "id": "e208a93a6d5fb67e",
-          "title": "Exporters embrace change to secure EU access",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbUhEd3EwYzNXX0d0UENrNm9ab0xkWGdKM2w1YU1BeFlud3RxRGZlQmFfX05VWEhCUjB1dDJGazhRV0xWaGxJem45aHJKTVkwYW55YzROaFJCMTZnZ1hkN3VCTDRyV1ZWanJZZWRlYW5PRFphWWtudmpIZFNRZDBlYUdtY0otNExm0gGQAUFVX3lxTE80SC13Y3RBckgwbUVGSHVpUkVzdVViMGZ6LWt2a0gzTjJLV1NLZkhkeURNdmhlMU1pQ2x1NjZIWUpqbUJQaFIzb1BrTUZDcXN4cVBjYjI4M2JHN3pWZ3FIVjdlU0RaSGJjcjBCWlZFM0pPQk1IRzBFZTRLa1F6Z3dFSFpyTEd4czNia2U3Rzg1Yg?oc=5",
-          "publisher": "The Express Tribune",
-          "published_at": "2026-11-28T05:31:42+05:00",
-          "topic": "trade"
         }
       ],
-      "fetched_at": "2026-11-28T09:20:50.133163+05:00"
+      "fetched_at": "2026-11-28T17:06:49.129097+05:00"
     },
     {
       "id": "economy-2026-11-28",
@@ -100,6 +100,14 @@
       "context": "Watch how inflation, currency movements and borrowing costs may affect household budgets and import costs. A headline alone does not establish that a retail price has changed.",
       "headlines": [
         {
+          "id": "16b589e6523b2b65",
+          "title": "Key Pakistan Market Stats and Economic Indicators",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVWZZb1JSb1JvaW4yYUU3RHk2ckd4MG4wWENFUlZibm91R2d3Sk40MnZzY2Q5cUFKcS1HRmVORHc2WXBFMlNOOGhTMHhBOG5TRnpkZmVlSTdDOWVZMlkxWEJ0cXRQdmlObVBpZmtZeUJKUGxZTTRLX2VqLWdncEJNXzVjS0ZnR0JqN1JZbXVjUks4QnBfUTlj?oc=5",
+          "publisher": "Investify",
+          "published_at": "2026-11-28T14:24:02+05:00",
+          "topic": "economy"
+        },
+        {
           "id": "22fce6db714c8ba3",
           "title": "The hidden cost of a weak rupee on your daily life",
           "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRllNSTZab2dlOGNGQVpEMmtCMWYyVFdLczVRQXh0OHNCb2dVQ1ZwUGN5ZDVZbFN2VC1VakRrN0xqaVFrTzEwaXdhWGswY3RTVnBuNVNNSFpIYVkxOEZTUzZfemZieUJSUHdXNWRuUXRCYTVqb3R3bE5sdnRlUzZhWDY5X2p4V3JTVlo1V2F6SlRqeG5ieGFV0gGcAUFVX3lxTE4waFo1LS1Id3cwZ1N2eFpiV1B2cnAzUWRrelAxR05rS2NMVW1lRy0xbFIySzY3OTVoUXpIQ1BLVmdFN1l1Z2VTZURMT1pkRzZXZW95U0lxX2tpWE02VTJyVTJOVFplZHFQTC1MYWcxRHJ4aVdOTXNRM2lEUU5aejk3Q1VkanE4Y2I3TEx0N0JYSTFqQXQtbTYtVi1DRA?oc=5",
@@ -108,19 +116,35 @@
           "topic": "economy"
         },
         {
-          "id": "6fc83ff896d38350",
-          "title": "What a Eurobond Is, and What Pakistan's Cheaper Dollar Borrowing Really Costs",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdmY0RkFsTmstX2RFMktXRDV2Tzdqa2NOVG1LOEI4TkQzMGVMN3k3eWl6SW1nMEdPLXRmYmJjV2VDcnE4czNCdVFteDlUcFdSWWwzWjVCcnpYZGNqWndhOHp0WVBVem9DLUpRY0JtUEhxX2dQZGszdkVyYWhuVUVSYTRBMWFfZjVPdERtcU11Z2RYaDBYZHdkUmM3TTdEM3hVel8zWGF1LXFTMF8yTmdRZkRQU1RRd3Ny?oc=5",
+          "id": "57eacc0a0b67d4dc",
+          "title": "What the State Bank's 5–7% Inflation Target Means, and Why Prices Keep Rising Even When It Is Met",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQX1hnQ1o3dS0zQTR3WjdDNXd2MmN1TElXMW9nZ1dBQ1RFRzJvNkszYVBuQm5seHJDUW1pTGVySzNFdWEwSGFpQkJZZHkyclc4cUlqSUxpZXBLOUpYS3BHSGlNQ0IzU3pCUjNqMlF0NndzSlh5Z1NBV3BZdjZDR3QwMTUzTDZzN1Z2SzRESXdwb1F0eXk3bkRKU09YMTRNYThhWkNwTG11a0Q?oc=5",
           "publisher": "UrduPoint",
-          "published_at": "2026-11-27T13:40:51+05:00",
+          "published_at": "2026-11-28T16:41:14+05:00",
           "topic": "economy"
         },
         {
-          "id": "54cb59654942f564",
-          "title": "How Pakistan's Silver Rate Is Set, and Why It Swings More Than Gold",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRTluWVp3b3JTNmswLVJScWtKVHhuUklLUDV6QjQ3YUNZTkZsY0cwZzJtdzRmSGtBdy0zVUQxV0NqTVdEVXFIbkNBQkd3bk1fd1pOblFucjF4dTQyWlJ2YUdKQ3Zmc2xEV21INDlXTng2QlBmUEZIU3N0bDlqeXgxMkZPYm4tUnJJVlE2Tm50OWQ3R2QwT0MyTFluMUJEUUdhLTY4cWs2QTJPVGQ3dnBicWNWc0dJZw?oc=5",
+          "id": "2cc7f3fc8b1d6a0f",
+          "title": "Naya Pakistan Certificates: Who Can Buy, Profit and Tax (2026)",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB6SFd4X0R1aE1NdVVYN29FQlpObHoyUjJBb3Zwd1BnSkpSRnY3V1RjUk5Yblc4NmNJemUzNlRIaEtzZkd6ZlBhbXFTQU9TR2pranRqTnRaY3hodWZ5U0pZQ3ZlcTZJeG1GdWNBUEl1RGtpNnlfLTY3anB6bUR2UQ?oc=5",
           "publisher": "UrduPoint",
-          "published_at": "2026-11-27T16:35:15+05:00",
+          "published_at": "2026-11-28T16:25:30+05:00",
+          "topic": "economy"
+        },
+        {
+          "id": "a4205bd818413715",
+          "title": "Global borrowing costs face uncertainty ahead of US, European rate decisions",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMVlMVzM5NGs1bVFucTNMaWRrZ2ZudVk4elJYVEtrc1hvSkNVZlNVelpjRXBWRWJDbDkzTl9RZUxyaTkzVHBSY2FhcVhVZjRzOGkyR0dSZUIwR0prVlBIeGRqMWhpYk9VWlRLREVUWTM5T3JXM1NfenBsYmRpclRha0NSUG4zTmpIZGVjRHFVQVBVY3NiM1VmQm01X0F6dUpza2NBWDFJLXpBSHgwX1dV?oc=5",
+          "publisher": "The Nation (Pakistan )",
+          "published_at": "2026-11-27T12:34:50+05:00",
+          "topic": "economy"
+        },
+        {
+          "id": "aff68dc8a7f5bdcf",
+          "title": "What KIBOR Is, and How It Sets the Markup on Your Car, Home and Business Loan",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaE9GMC1XSi1kSGNtLUoyZnJlZ1hsdUd2SVRvRzYta3hWc05CbWt5ZzZHQnRiQUp2UkpaRHo3eUhFSi1OMW1wRU83R3QwV2RMcVlxRjZWZFFKNTlFMmtxUHpzaUtBNEI2R3FoOUtJNUl0ZFdjb1lFWnFoSGVpTXNzSDV1c0xwRmFYYjVuVkRBMTFxVHhVS2lTZTVwZU1PMWh3V1dkc1NR?oc=5",
+          "publisher": "UrduPoint",
+          "published_at": "2026-11-28T10:15:17+05:00",
           "topic": "economy"
         },
         {
@@ -138,33 +162,9 @@
           "publisher": "Daily Ausaf",
           "published_at": "2026-11-27T12:34:37+05:00",
           "topic": "economy"
-        },
-        {
-          "id": "8b84dc5bd919c4f2",
-          "title": "Pakistani Rupee Gains to Rs. 276.45 Against US Dollar in Inter-Bank Market",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRG02akMyenpNSjQ5WXZBSC1OSmhLYTQwc3d0TzJoaU9OQW8wSVVfS19xVXhldkp5bHVTNlFtdXB0NVVRcTFRN1d0aHM5aDZkLVBkSmc0NDFDWWpwZzlBLWRDNTlXX2RuRUloOVRkMGs4YkNrMVY0RU9oM041Y2wtQU5oLXJLZmNSVnFEdlFuclJTUUY3SkpndElocGtOZHFDX0E?oc=5",
-          "publisher": "Bloom Pakistan",
-          "published_at": "2026-11-26T16:48:25+05:00",
-          "topic": "economy"
-        },
-        {
-          "id": "ed2dd7f2075b2fe8",
-          "title": "Why Interest Payments Take the Biggest Share of Pakistan's Budget, and How the Policy Rate Drives Them",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVk1QV3BBRk5aUV9xZUsxT0ZJNXZkbEFaREVSeVNJMDRJck9GRlk5dy05MWVMc0FfWVVTLUt2MXdWajR2VUFQTU1xV2NYWkFqUHU0UUxFdmhBOVdRTm5GMlZROUNXcVd2Yi15LTRJUmxQMFc2S01MMWlxS0hqb29mZ2dpRjJNbW9oWHYtRDRWazlWYno3ek9MN0JJNEoyaHhrb0d2LU9oV3RHY2hoT21HcXRqQ0Y?oc=5",
-          "publisher": "UrduPoint",
-          "published_at": "2026-11-26T17:23:58+05:00",
-          "topic": "economy"
-        },
-        {
-          "id": "7a83f8f578c099ec",
-          "title": "MCX Gold prices rise Rs 2,500/10 gram; silver jumps Rs 6,300/kg amid value buying despite rate hike bets.",
-          "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPTWFzeFRhQnQ1b2VoODA5XzBEbFpKYWdBcU4xdHpNUWFDTFlQZ1dDX3FQWkRkUVc5Nkc4RXlRT1Y4eXQ4eTVfYl83MXhBR0w0M09oU2ZBN3ZrMnlIY09FWWpzZVNYTHlYazBZeERzcGRjZ256ZUFSRkN2NU9MZWhWb01jc3RwTTJ2MFBTQUJCQlFaQzgycDVlZzdsd0M2Y3BtcnQxWkJ6eExwV0Q3U2poRzQtank0Zm9sdU5NN1czcEl1OFJvSUtlZks0MUZVcGFLd29lVFBoM0tlbnRVc1h6QjhZc3BxQm9TNWhhT3dINmM1MkNPSHF6R0cyeXRaV3hHSTFJWXdJSlBrd2prMVJVSUttaVZBTE4xNVFRVEt3MEY3MWhPMlHSAasCQVVfeXFMT3VteW9FLURwM1pMZnRfX2FnUGlrN2JNdzJGWUliSHhPS2JpQzZjWTVCcVZpMDhLc0xPQmNLUHdWVm9TT1I0MTgzeTNuaVp3MGIwZ3JGTU1tNEFRTGlfcnZ1aWQ3d0dya2FYb09CNW1Ccmt6RVotVVBPdHh3MXhIWWhYVTFuTERfeUhPd2dXcDBmT3FMb2JKSHZHOUZjdVJ0aFVxaUtzQ2lUX0xxa0ZBclBmRmhjMWhmRC1UZnRxWjlUaml4Z1luc2ZxUDhPcW1TaFhqZDl6cktVZHBYZjBBU1J3dUpnM1h4OGdWS1ZDY3JUSHZ0cnBzUGxuZUR6YUIxLUJ2XzhaWnl2U3hfRVNUTE14YW5CZmhyUmZ6Q0d4a1NMZVg3QmV0SW5VaVE?oc=5",
-          "publisher": "The Economic Times",
-          "published_at": "2026-11-27T09:51:52+05:00",
-          "topic": "economy"
         }
       ],
-      "fetched_at": "2026-11-28T09:20:50.133163+05:00"
+      "fetched_at": "2026-11-28T17:06:49.129097+05:00"
     },
     {
       "id": "business-2026-11-28",
@@ -174,19 +174,27 @@
       "context": "Company and industry developments can affect supply, stock availability and competition. Compare dated supplier offers before making a purchase decision.",
       "headlines": [
         {
-          "id": "bd276cde99971fe0",
+          "id": "948bc0e2aea94372",
           "title": "Privatisation drive gains momentum",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5sekRycTQ4NWZ3MGtvUTl3bnNUQXI4eEtEUTEtX2xJME0yTGg0Nnlld1dXZ0dtdWpfdW1yalRaS0NZbG90SjFMdFptLXVfckhNbk82aUNYbEQ2MmR4X0pSYldqM0dhTm9uZU8zd0k3T3RMTThvNE5R?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1GVHh0REM1VWd2cVd5dUJlaDc4UjRSQXRjdTlQZE93cFl6emJSejBLbnA3RzFRdHYycVV2UnpYNW42N1R1MDFoTA?oc=5",
           "publisher": "Dawn",
-          "published_at": "2026-11-28T07:51:33+05:00",
+          "published_at": "2026-11-28T05:02:58+05:00",
           "topic": "business"
         },
         {
-          "id": "d41157cb6ce7abd5",
-          "title": "GHNI Company Announcements - Ghandhara Industries Ltd",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5USWdZVlkyWHB5MmxGei1BVFlUWTNHMmpLSVkxV3h6N2RDWFg4LUE2VWUwSFZpY1diZ0J0MlRKOXNqTTRSaDRlTjU4WlVNcVB4cU0xa3pyMDE5dTRRQlNjUw?oc=5",
+          "id": "f9c54a1eab4b9fed",
+          "title": "Pakistan, Russia Target $5 Billion Bilateral Trade by 2030, PM Briefed on Cooperation Roadmap",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUFRJWlEtenNLNjZHcVppU3FEVkF6N1lnTko1aVhGdkVsRFdHNW1mMmVpZlBCVS1MZmZSaDhEbU50d29MYTUydmtMSWdkTWVUeEg5QmZNdkF5UnRBZFZPbkwxU0ZCUktZU1IzQ3FZaDFFODB2d20tU2R2NlFHV0ZEMVQzdWU3LUJmZmtHaGl6WVBTcXlHN3RvQzF0NFJxU2RIRHJfTDJtTTBJNVExWEtuV3NmSUxOYmVRaTR6OVFtLTQ?oc=5",
+          "publisher": "Energy Update",
+          "published_at": "2026-11-28T16:05:51+05:00",
+          "topic": "business"
+        },
+        {
+          "id": "95ae7e60bf5f829b",
+          "title": "FNEL Competitors - First National Equities Ltd",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8wbXFuc0dOSjQyeXk4Q1lsNU8xT3BQUEYyNW43Q0VidVR1aEZWZUUwWXpja2l1OUxxSUJjRWkwM1pmNlhQY0VvdmdnZzlkeVUxOS1VYVo0alJZV2s2cUE?oc=5",
           "publisher": "Investify",
-          "published_at": "2026-11-27T15:42:38+05:00",
+          "published_at": "2026-11-27T19:54:02+05:00",
           "topic": "business"
         },
         {
@@ -198,11 +206,19 @@
           "topic": "business"
         },
         {
-          "id": "f4020d5a27e9f6f1",
-          "title": "Ismail Industries expands solar capacity to 18 MW with Hub project",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWVZqSWNINXlXWEFlU2ZVTVRFSVc5a2V2NU9FMzZuWDlxYnJxU09tNHJ3N2VDZEJocXVHRE9kclEzNEFwam84LVIxZ1BmZGkzaXBhVUtHZWlUZl9DNkotNW5ycWViLUkzLUN0THFQUDhuN2lUXzhsdnV6RjV1OXBDODdzMW15dDlFOUhYVlQ5amE1SDJaZkROVUNzV2JwTmdZOGR0VGFLMmJyY1FLR3c?oc=5",
+          "id": "e329e17790c6323a",
+          "title": "Atta-ur-Rahman calls for greater investment in research, technology",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaExnRU5BcGFSdmdoWlY3N29LVnFKWkpxdzZzS3duZmtBSS1FLW1vMWFjRUNHWThIdl9xU3ktR0QzemQwcGtROXpTR0dKT0ZBTTVSWHAzSjRzTXVxVHhURjNmZExvU3UyVG1OSWt4TWNJUk44dVZSZlJ1VDFoeUxONFRzSloySEJrejJKeG0xVU9tSGM5VnIwLVNjalFvbUo5TTJKYk5TdTQtTi1CNXc?oc=5",
           "publisher": "Investify",
-          "published_at": "2026-11-27T16:44:17+05:00",
+          "published_at": "2026-11-27T06:40:44+05:00",
+          "topic": "business"
+        },
+        {
+          "id": "436c0576eab96ab3",
+          "title": "Who Is the Richest Man in Pakistan in 2026",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5UdU1GM1F1VjhDM01zMWlKLXdWeThiMFpFanFnWWhUVXVTamkyY1pWMVJGYmNmZmlKQVdycF9KTlQ5N1UxTHdEcWZmSDFTdXZKWEFQTk9hWUNxSVBFclVmRGs4M0VFdU03RXFPSllFQ1JCWGFmdE93aE9xbw?oc=5",
+          "publisher": "LiteFinance",
+          "published_at": "2026-11-26T19:29:12+05:00",
           "topic": "business"
         },
         {
@@ -214,31 +230,15 @@
           "topic": "business"
         },
         {
-          "id": "e329e17790c6323a",
-          "title": "Atta-ur-Rahman calls for greater investment in research, technology",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaExnRU5BcGFSdmdoWlY3N29LVnFKWkpxdzZzS3duZmtBSS1FLW1vMWFjRUNHWThIdl9xU3ktR0QzemQwcGtROXpTR0dKT0ZBTTVSWHAzSjRzTXVxVHhURjNmZExvU3UyVG1OSWt4TWNJUk44dVZSZlJ1VDFoeUxONFRzSloySEJrejJKeG0xVU9tSGM5VnIwLVNjalFvbUo5TTJKYk5TdTQtTi1CNXc?oc=5",
-          "publisher": "Investify",
-          "published_at": "2026-11-27T06:40:44+05:00",
-          "topic": "business"
-        },
-        {
           "id": "5cf2f50fe7cbb198",
           "title": "PIAHCLA Company Profile - PIA Holding Company Ltd",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8tNXBPX0ZSdTE5UUN2UFVBZzBFeTJxZnpjYXVFbGQybE5XTHA5N0tVZC14QU5YU0dyR2hlaVN4dzNpRnRKQ09PbGF5NEZ6RmQwSW4tYUpaYkRiamJF?oc=5",
           "publisher": "Investify",
           "published_at": "2026-11-26T20:24:48+05:00",
           "topic": "business"
-        },
-        {
-          "id": "24f795d4d4ce9cad",
-          "title": "HUBC Company Profile - Hub Power Company Ltd",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE12ZFhvMWs1QUNjQmVNNWU5LU5ZaEx3Vk9oaDBVQ2loN1BwM0JfWFNLUVJmU3lXZkVxVDVXZVcwZW9zYjNRSWtsYW10V0lRbUN2MjVTTEhfc28?oc=5",
-          "publisher": "Investify",
-          "published_at": "2026-11-27T18:43:02+05:00",
-          "topic": "business"
         }
       ],
-      "fetched_at": "2026-11-28T09:20:50.133163+05:00"
+      "fetched_at": "2026-11-28T17:06:49.129097+05:00"
     },
     {
       "id": "trade-2026-11-27",

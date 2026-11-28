@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-11-28T09:20:42.881189+05:00",
-  "quotes": 15836,
+  "checked_at": "2026-11-28T17:06:41.956637+05:00",
+  "quotes": 15842,
   "checks": [
     {
       "store": "Chase Value",
@@ -54,7 +54,7 @@
       "store": "Paklap",
       "url": "https://www.paklap.pk/daily-deals.html",
       "status": "parsed",
-      "offers": 7
+      "offers": 8
     },
     {
       "store": "Metro",
