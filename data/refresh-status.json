@@ -1,6 +1,6 @@
 {
-  "started_at": "2026-11-29T16:11:33.993709+00:00",
-  "completed_at": "2026-11-29T16:12:00.665460+00:00",
+  "started_at": "2026-11-29T22:13:00.244266+00:00",
+  "completed_at": "2026-11-29T22:13:25.482099+00:00",
   "status": "partial",
   "timezone": "Asia/Karachi",
   "scheduled_times": [
@@ -11,7 +11,7 @@
     {
       "name": "collect.py",
       "status": "completed",
-      "elapsed_seconds": 3.7,
+      "elapsed_seconds": 3.5,
       "detail": ""
     },
     {
@@ -23,37 +23,37 @@
     {
       "name": "ingest.py",
       "status": "completed",
-      "elapsed_seconds": 1.5,
+      "elapsed_seconds": 1.6,
       "detail": ""
     },
     {
       "name": "expand_fetch.py",
       "status": "completed",
-      "elapsed_seconds": 1.9,
+      "elapsed_seconds": 1.7,
       "detail": ""
     },
     {
       "name": "expand.py",
       "status": "completed",
-      "elapsed_seconds": 1.5,
+      "elapsed_seconds": 1.6,
       "detail": ""
     },
     {
       "name": "commerce.py",
       "status": "completed",
-      "elapsed_seconds": 9.9,
+      "elapsed_seconds": 9.3,
       "detail": ""
     },
     {
       "name": "partner_sources.py",
       "status": "completed",
-      "elapsed_seconds": 5.5,
+      "elapsed_seconds": 5.8,
       "detail": ""
     },
     {
       "name": "extra_sources.py",
       "status": "completed",
-      "elapsed_seconds": 1.8,
+      "elapsed_seconds": 1.2,
       "detail": ""
     }
   ],
@@ -252,7 +252,7 @@
       "url": "https://priceoye.pk/mobiles/oppo?page=4",
       "status": "verified",
       "detail": "parsed",
-      "quotes": 35
+      "quotes": 36
     },
     {
       "source": "https://priceoye.pk/mobiles/realme?page=1",
@@ -490,7 +490,7 @@
       "url": "https://priceoye.pk/trimmers-shavers?page=3",
       "status": "verified",
       "detail": "parsed",
-      "quotes": 35
+      "quotes": 29
     },
     {
       "source": "https://priceoye.pk/speakers?page=1",
@@ -679,7 +679,7 @@
       "url": "https://metro-online.pk/",
       "status": "verified",
       "detail": "parsed",
-      "quotes": 208
+      "quotes": 209
     },
     {
       "source": "Foodpanda / Kifayah",
@@ -731,9 +731,9 @@
       "quotes": 30
     }
   ],
-  "total_quotes": 26043,
-  "verified_quotes": 4894,
-  "changed_prices": 44,
-  "new_quotes": 3,
-  "retained_quotes": 21149
+  "total_quotes": 26047,
+  "verified_quotes": 4890,
+  "changed_prices": 61,
+  "new_quotes": 4,
+  "retained_quotes": 21157
 }
