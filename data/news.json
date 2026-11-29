@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-29T03:12:10.144416+05:00",
+  "checked_at": "2026-11-29T09:14:15.564653+05:00",
   "checks": [
     {
       "topic": "economy",
@@ -7,12 +7,12 @@
       "headlines": 8
     },
     {
-      "topic": "trade",
+      "topic": "business",
       "status": "updated",
       "headlines": 8
     },
     {
-      "topic": "business",
+      "topic": "trade",
       "status": "updated",
       "headlines": 8
     }
@@ -34,11 +34,11 @@
           "topic": "trade"
         },
         {
-          "id": "4e7117d4aa785ce8",
-          "title": "Thailand's October exports rise 27.5% on year, highest in 5 years",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTTRIWGtXNTNOVzF0dWRyS1FVS2RoSWlCdkNrWnVoZ0Foci1TWXAyZEdNNnBtZUxCMWVUS1RsY05NdFY2MjBiRjBsdmExdDFFclVXWlB6M3hSOFBTM0VkdkU5OFRaQ2w1WW1DM0FqMHNvaTB4aUZCYy1QREE0Vldjd19wYWRsNG5adjRWOV8xX2JKYlJrN0QtcHhQeGtvMGxQOHRJeWZXc1YtQQ?oc=5",
+          "id": "b191755924782fff",
+          "title": "Exports to China just 0.1% of its $3tr imports",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNnBwa3IwV1pzN3JNYmdOZ2tTbDRkVnlndkozOE10UGZQY3BkMXBTNW1nbEgzdm5LQjJ6R1JEelVSckxUME1tb0dLR0RuY1IydzYycmstcUx4ZHFFU1FXc3BmenVBbnJjeVVvekc1T19aQ0gyV25SMTE3MzNuNmxIUTJ1dTBsQ1liOGZTbHdQVUY?oc=5",
           "publisher": "Investify",
-          "published_at": "2026-11-27T11:13:27+05:00",
+          "published_at": "2026-11-29T07:26:14+05:00",
           "topic": "trade"
         },
         {
@@ -50,11 +50,19 @@
           "topic": "trade"
         },
         {
-          "id": "0015954353a3be98",
-          "title": "Brazil's main exports: top products, destinations and trends",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBZZGJqaEVTdmhYSm41dzFWN1pDZHJUZVd1MFM3dzVzeXpSQncwdGJCZmlmSFJ0ekRwN2tKQ2RKeDhLaGdackZ6b0NmOW52ZXZJT0dwZU9VY1J6a2hVNGg1NmpMbmlKcnEtalJFSl9mMV80ZEEtdXdGcHRzbw?oc=5",
+          "id": "681873dae6b67ec0",
+          "title": "Comex Stat Brazil: how to search export and import data to find a market",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9xOUxCS2t0b2N5SnFyamFMOHZnYkw3Sjd2NGljczh5UGpvWkl6bVdTc0lzVXh6Vl81YXJhbkc0cVJmeXM5eWZnVTNwSE5kb1VLQi1FQzhjNlc2eXAzRzFXcGtzdU8tSzdLQVBvVUVKRktqUlZjWXhPQQ?oc=5",
           "publisher": "DHL",
           "published_at": "2026-11-27T13:00:00+05:00",
+          "topic": "trade"
+        },
+        {
+          "id": "4e7117d4aa785ce8",
+          "title": "Thailand's October exports rise 27.5% on year, highest in 5 years",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTTRIWGtXNTNOVzF0dWRyS1FVS2RoSWlCdkNrWnVoZ0Foci1TWXAyZEdNNnBtZUxCMWVUS1RsY05NdFY2MjBiRjBsdmExdDFFclVXWlB6M3hSOFBTM0VkdkU5OFRaQ2w1WW1DM0FqMHNvaTB4aUZCYy1QREE0Vldjd19wYWRsNG5adjRWOV8xX2JKYlJrN0QtcHhQeGtvMGxQOHRJeWZXc1YtQQ?oc=5",
+          "publisher": "Investify",
+          "published_at": "2026-11-27T11:13:27+05:00",
           "topic": "trade"
         },
         {
@@ -80,17 +88,9 @@
           "publisher": "Prothom Alo English",
           "published_at": "2026-11-27T10:57:05+05:00",
           "topic": "trade"
-        },
-        {
-          "id": "38d5217847b21e8b",
-          "title": "Pakistan seeks duty-free access to Chinese market to narrow $19.6 billion trade gap",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTHhRTkNNLXd2WTZpOTRxUUFadlhqV2MtRFZ5YjRZM0YwWF9vOHQyUUo0THpwb1IxcDZ5Y29IdnNLREVFdEVNSHhwOFVqdG9KUXlSVkRURHhHTUZVSVBOb0VjbDdmd1JfejFSNmFYRkthRC1YanF0bmxOWk8yWWNoQ3NXOUpQdUpRNGlTYTZiNkg2RE9zXzA5dE1GMmxGdHRlMkdSZGk0eExNVWJhX2dwX3NXR2UzX3Z5d1oyUnY0aw?oc=5",
-          "publisher": "Arab News PK",
-          "published_at": "2026-11-27T17:55:11+05:00",
-          "topic": "trade"
         }
       ],
-      "fetched_at": "2026-11-29T03:12:10.144416+05:00"
+      "fetched_at": "2026-11-29T09:14:15.564653+05:00"
     },
     {
       "id": "economy-2026-11-29",
@@ -124,6 +124,14 @@
           "topic": "economy"
         },
         {
+          "id": "22256d034346ca8a",
+          "title": "Rupee seen firm on strong external position",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdjF0YjJ6X1p6bzhlZTJxR05pa24xblpaRGJlYVYtekd3T3BzVjFJYjhmOWgxTTBrSnM2dlQ3OUFWdC1rUE9ldk5QQ0RzSDc2MGVEbDJUYVRyaWt2cl9ndWtLSS1sT2Z6YnBUSm9ySXRkZTlUSW5mZjFVRy01dXlVRU1BeV9acUU?oc=5",
+          "publisher": "The News Pakistan",
+          "published_at": "2026-11-29T00:00:00+05:00",
+          "topic": "economy"
+        },
+        {
           "id": "db79624ea22ff44a",
           "title": "What the SBP Policy Rate Is, and How a Cut or Hike Hits Your Loans, Savings and Prices",
           "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9lc2R3MHB6eW05cUFzdWkxUDZUYzlxakF5T3dXRDlxV1NzYUZSdkRaUEtxRER2bzZqTjdySDdQSXN5WTN6TG1zRTlZSVB2QVFFTllELTA0TFZ5UjZudjRhdzR0aWlOWjFsaVhXT2ozdmV6SWYzcmJOcE4xTmJTQQ?oc=5",
@@ -154,17 +162,9 @@
           "publisher": "Invezz",
           "published_at": "2026-11-28T17:00:35+05:00",
           "topic": "economy"
-        },
-        {
-          "id": "d311601829d247c8",
-          "title": "Gold prices surge for second consecutive session in Pakistan",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeEQ5VkczRHVhdDlXTTVtdjhKZm9GR2E4clVyYWo3bVI5Vm5HM241b203SkdEUGhCVXotSnJSQTZsLS01VGJKU2pjWDdEMncwcGxxUWpkbE1sT3d5Y25pU3FTbzJZdmRIbTVLMHhRQkpxaHNOc21raW5DTHdqbzRjcDJOUUhyeFBNY2pLUFR3QVF1aXRQM1E?oc=5",
-          "publisher": "Hum News English",
-          "published_at": "2026-11-27T16:58:45+05:00",
-          "topic": "economy"
         }
       ],
-      "fetched_at": "2026-11-29T03:12:10.144416+05:00"
+      "fetched_at": "2026-11-29T09:14:15.564653+05:00"
     },
     {
       "id": "business-2026-11-29",
@@ -174,27 +174,19 @@
       "context": "Company and industry developments can affect supply, stock availability and competition. Compare dated supplier offers before making a purchase decision.",
       "headlines": [
         {
-          "id": "3befdbfa1788098b",
-          "title": "PIAHCLA Share Price Today - PIA Holding Company Ltd",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9pVG1rYURVbGpaaVVXYmNVVGRFdDVYWDJxOTE1VkxPUm1wUEhycjJFS1R3TGNiU2JfVHBmeGV1NzcyLXlYV21DQWJkQTY0cHNIdVVjQ1VVTVlZdw?oc=5",
-          "publisher": "Investify",
-          "published_at": "2026-11-28T13:27:53+05:00",
-          "topic": "business"
-        },
-        {
-          "id": "f9c54a1eab4b9fed",
-          "title": "Pakistan, Russia Target $5 Billion Bilateral Trade by 2030, PM Briefed on Cooperation Roadmap",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUFRJWlEtenNLNjZHcVppU3FEVkF6N1lnTko1aVhGdkVsRFdHNW1mMmVpZlBCVS1MZmZSaDhEbU50d29MYTUydmtMSWdkTWVUeEg5QmZNdkF5UnRBZFZPbkwxU0ZCUktZU1IzQ3FZaDFFODB2d20tU2R2NlFHV0ZEMVQzdWU3LUJmZmtHaGl6WVBTcXlHN3RvQzF0NFJxU2RIRHJfTDJtTTBJNVExWEtuV3NmSUxOYmVRaTR6OVFtLTQ?oc=5",
-          "publisher": "Energy Update",
-          "published_at": "2026-11-28T16:05:51+05:00",
-          "topic": "business"
-        },
-        {
           "id": "948bc0e2aea94372",
           "title": "Privatisation drive gains momentum",
           "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1GVHh0REM1VWd2cVd5dUJlaDc4UjRSQXRjdTlQZE93cFl6emJSejBLbnA3RzFRdHYycVV2UnpYNW42N1R1MDFoTA?oc=5",
           "publisher": "Dawn",
           "published_at": "2026-11-28T05:02:58+05:00",
+          "topic": "business"
+        },
+        {
+          "id": "ef30643ef0af8018",
+          "title": "DLL Company Profile - Dawood Lawrencepur Ltd",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9IV196OVpyYnc1Q2pWaEducnJyUU50SE1qRGlobHdPcUtMZGhRMElydDMxWHhJTmFES3lJZldqVTFmSmZSX0piZ1N5bEFiTXFYeDg0QmNUTQ?oc=5",
+          "publisher": "Investify",
+          "published_at": "2026-11-27T18:59:05+05:00",
           "topic": "business"
         },
         {
@@ -206,11 +198,27 @@
           "topic": "business"
         },
         {
-          "id": "e329e17790c6323a",
-          "title": "Atta-ur-Rahman calls for greater investment in research, technology",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaExnRU5BcGFSdmdoWlY3N29LVnFKWkpxdzZzS3duZmtBSS1FLW1vMWFjRUNHWThIdl9xU3ktR0QzemQwcGtROXpTR0dKT0ZBTTVSWHAzSjRzTXVxVHhURjNmZExvU3UyVG1OSWt4TWNJUk44dVZSZlJ1VDFoeUxONFRzSloySEJrejJKeG0xVU9tSGM5VnIwLVNjalFvbUo5TTJKYk5TdTQtTi1CNXc?oc=5",
+          "id": "d41157cb6ce7abd5",
+          "title": "GHNI Company Announcements - Ghandhara Industries Ltd",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5USWdZVlkyWHB5MmxGei1BVFlUWTNHMmpLSVkxV3h6N2RDWFg4LUE2VWUwSFZpY1diZ0J0MlRKOXNqTTRSaDRlTjU4WlVNcVB4cU0xa3pyMDE5dTRRQlNjUw?oc=5",
           "publisher": "Investify",
-          "published_at": "2026-11-27T06:40:44+05:00",
+          "published_at": "2026-11-27T15:42:38+05:00",
+          "topic": "business"
+        },
+        {
+          "id": "f4020d5a27e9f6f1",
+          "title": "Ismail Industries expands solar capacity to 18 MW with Hub project",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWVZqSWNINXlXWEFlU2ZVTVRFSVc5a2V2NU9FMzZuWDlxYnJxU09tNHJ3N2VDZEJocXVHRE9kclEzNEFwam84LVIxZ1BmZGkzaXBhVUtHZWlUZl9DNkotNW5ycWViLUkzLUN0THFQUDhuN2lUXzhsdnV6RjV1OXBDODdzMW15dDlFOUhYVlQ5amE1SDJaZkROVUNzV2JwTmdZOGR0VGFLMmJyY1FLR3c?oc=5",
+          "publisher": "Investify",
+          "published_at": "2026-11-27T16:44:17+05:00",
+          "topic": "business"
+        },
+        {
+          "id": "f9c54a1eab4b9fed",
+          "title": "Pakistan, Russia Target $5 Billion Bilateral Trade by 2030, PM Briefed on Cooperation Roadmap",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUFRJWlEtenNLNjZHcVppU3FEVkF6N1lnTko1aVhGdkVsRFdHNW1mMmVpZlBCVS1MZmZSaDhEbU50d29MYTUydmtMSWdkTWVUeEg5QmZNdkF5UnRBZFZPbkwxU0ZCUktZU1IzQ3FZaDFFODB2d20tU2R2NlFHV0ZEMVQzdWU3LUJmZmtHaGl6WVBTcXlHN3RvQzF0NFJxU2RIRHJfTDJtTTBJNVExWEtuV3NmSUxOYmVRaTR6OVFtLTQ?oc=5",
+          "publisher": "Energy Update",
+          "published_at": "2026-11-28T16:05:51+05:00",
           "topic": "business"
         },
         {
@@ -222,23 +230,15 @@
           "topic": "business"
         },
         {
-          "id": "95ae7e60bf5f829b",
-          "title": "FNEL Competitors - First National Equities Ltd",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8wbXFuc0dOSjQyeXk4Q1lsNU8xT3BQUEYyNW43Q0VidVR1aEZWZUUwWXpja2l1OUxxSUJjRWkwM1pmNlhQY0VvdmdnZzlkeVUxOS1VYVo0alJZV2s2cUE?oc=5",
+          "id": "3befdbfa1788098b",
+          "title": "PIAHCLA Share Price Today - PIA Holding Company Ltd",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9pVG1rYURVbGpaaVVXYmNVVGRFdDVYWDJxOTE1VkxPUm1wUEhycjJFS1R3TGNiU2JfVHBmeGV1NzcyLXlYV21DQWJkQTY0cHNIdVVjQ1VVTVlZdw?oc=5",
           "publisher": "Investify",
-          "published_at": "2026-11-27T19:54:02+05:00",
-          "topic": "business"
-        },
-        {
-          "id": "505dc11c59106bd7",
-          "title": "Industry Seeks Manufacturing Incentives, AI Funding and MSME Support Ahead of Union Budget 2027-28",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaW5mT3hvUDhkR0lDelZQRGJ3ZzMwVlFFZmF0cGVIZTdNbERLcHN5WVZzYzhZV0U2N2JXekJ3TWVnN2dVb2tBTThrcG00VGNzYzZ3MHc1NVptNHlib1g1UlA4Y2xPd2dnM3lVaWREWURiejVrWkpSenRrUkNQQWNTWVEtNXVGYlhLc1JhNUxhWjNXZDFnQmdhUEtKMjVkWi1LNC0yNmhuUHAxTFZ5dUx5ZXA5cmZCQXhzM1pWT180elJuTVlvemx0OA?oc=5",
-          "publisher": "boldnewsonline.com",
-          "published_at": "2026-11-28T10:32:13+05:00",
+          "published_at": "2026-11-28T13:27:53+05:00",
           "topic": "business"
         }
       ],
-      "fetched_at": "2026-11-29T03:12:10.144416+05:00"
+      "fetched_at": "2026-11-29T09:14:15.564653+05:00"
     },
     {
       "id": "trade-2026-11-28",
