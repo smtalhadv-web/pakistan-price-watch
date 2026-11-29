@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-29T17:20:28.895669+05:00",
+  "checked_at": "2026-11-29T21:11:53.232068+05:00",
   "quotes": 15850,
   "checks": [
     {
@@ -42,7 +42,7 @@
       "store": "Naheed",
       "url": "https://www.naheed.pk/groceries-pets/baking-cooking/flours-meals",
       "status": "parsed",
-      "offers": 31
+      "offers": 32
     },
     {
       "store": "Paklap",
@@ -60,7 +60,7 @@
       "store": "Metro",
       "url": "https://metro-online.pk/",
       "status": "parsed",
-      "offers": 207
+      "offers": 208
     },
     {
       "store": "Foodpanda / Kifayah",
