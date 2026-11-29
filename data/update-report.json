@@ -50,14 +50,14 @@
     ],
     [
       "appliances",
-      1199698
+      1182991
     ],
     [
       "pbs",
       345227
     ]
   ],
-  "checked_at": "2026-11-29T04:13:58.117703+00:00",
+  "checked_at": "2026-11-29T12:20:18.735941+00:00",
   "sources": [
     {
       "source": "PSO dated fuel archive",
@@ -79,7 +79,7 @@
     {
       "source": "PriceOye published listings",
       "status": "parsed",
-      "observed_records": 134,
+      "observed_records": 136,
       "new_records": 0
     },
     {
@@ -97,7 +97,7 @@
     {
       "source": "Additional mobile, laptop, watch and audio listings",
       "status": "parsed",
-      "new_records": 2
+      "new_records": 0
     },
     {
       "source": "Furniture and power-tool variant listings",
