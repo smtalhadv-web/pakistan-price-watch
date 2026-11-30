@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-30T03:13:26.979685+05:00",
+  "checked_at": "2026-11-30T09:20:57.309367+05:00",
   "checks": [
     {
       "topic": "economy",
@@ -7,12 +7,12 @@
       "headlines": 8
     },
     {
-      "topic": "trade",
+      "topic": "business",
       "status": "updated",
       "headlines": 8
     },
     {
-      "topic": "business",
+      "topic": "trade",
       "status": "updated",
       "headlines": 8
     }
@@ -26,35 +26,19 @@
       "context": "Trade and customs developments can affect landed costs and delivery times. Check the original notification, effective date and product classification before applying a reported change to an item.",
       "headlines": [
         {
+          "id": "dfb60e45a360173d",
+          "title": "Uraan Pakistan: the long road ahead",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE15a3pWQWZudHZaZ2s1bUQyaVZiU3FnNHVVSUNoWkdvMjE0QUp0TUhlOWwyV29OTTBGZ25CRzJiY0dBSXFVemJNWmUyYTEwSEdDYWI4cTZyNXJSTFlkdW1KQWtlNUxlS0tsZm5SYjVUV2Z4MHRqSGlj?oc=5",
+          "publisher": "Dawn",
+          "published_at": "2026-11-30T06:04:28+05:00",
+          "topic": "trade"
+        },
+        {
           "id": "1aa79a5c2d3b622a",
           "title": "Bangladesh, Pakistan sign G2G deal on essential commodities",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOS2t2QnAxSlNnT19Kb0VtbVkzaklIU3VoR0lScU9OdmxJUnI4M1cyU1cweWRUUjdFQ1dxbDhuMktUSmtTUTUtRWFSUDJiV1NxR2hBS3c5dEtCYlh4MUVRODB5RmZwZDNNUDV4VlF6MDdsdWhDQ3BhX2cydE1kQmpQUkdoaHNZOGlnV2xpcDdKY3JFY3JSRUhGZlp3YV9TeElHYUFxLVBWVQ?oc=5",
           "publisher": "Anadolu Ajansı",
           "published_at": "2026-11-29T17:45:05+05:00",
-          "topic": "trade"
-        },
-        {
-          "id": "767d6c5ddfe0b083",
-          "title": "Bangladesh signs 5-year trade deal with Pakistan to import rice, onions, potatoes, oil",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8tdWwzUUNmWHpwSGR2VXJmbGpzTTh1cVI5aG91aWRVcHdmYVZtcm5WRzNIOG1OYzlrcTF3TExCaU5TYUdXelpweU56NU9vajk1dFR5Ty1wOENHZTIwUzhRONIBbkFVX3lxTFBsTF9QS040UUV5cExOVDRGekd6WS1OOGNxSXpaam5ucURjUWpPamFxMVZQQ0NHcWZGeGRaY1FHTHRhNEU5WWYyU2xIUW50LTRlakM5Xy1QM1RGQzhCVEI0NVhXcXlrVUxrOTl4dXpR?oc=5",
-          "publisher": "Prothom Alo English",
-          "published_at": "2026-11-29T18:30:46+05:00",
-          "topic": "trade"
-        },
-        {
-          "id": "23b2b37687b6be9d",
-          "title": "Bangladesh, Pakistan sign five-year deal to boost essential goods trade",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOT19nNlpYZ0wtS0xTMVBUSGsydlRNQ1RjRHRXdGhZZ3c2VmltUDZhLWh0Wi1tSEI5Zm5JRjNJQU1WeTFnS1AwQ25lOGo5OFZJaXFrcVc4TFQtR0kwdmhIbHlJME5FQTB1N21nODRMd0hGcDdUdkNqY24zQmpPZnp0VmpsckVxUWdOU3RvNHp1NXNQdzNONUNOLUk5MFl5X2lCbk80YXp5SjF0b1B4ams4N1dR?oc=5",
-          "publisher": "Daily Sun",
-          "published_at": "2026-11-29T11:55:34+05:00",
-          "topic": "trade"
-        },
-        {
-          "id": "c5d5946a3f3b1536",
-          "title": "‘Forget past and look to future’: Bangladesh, Pakistan deepen ties with five-year trade agreement amid re",
-          "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxObkJYTWR1cTRUVTYtUGlIWGlUMU81M2JXZWQ5YXhtRnhwQV93MkVHdXhsVzRWVjZxd1NlV3pHcjdHWS1IU2FubVByNnM3THBDcDRyOGZfdVU0SG1iQTBZemgzUXJEWlpKMXZzOGpyVFpUUmZQeUtHYUZoNGFpOUxFcjZIc0ptVi1xUW9zQzhZdTlEaXlCaDBJZ2d1NlV4NWluQ2V0OWNkVkVJQ2RNYmdxenZTN3lCSGs4ekx6VUpZRFhYTTQ3QnItcDNqemR5VWxCQWJyOG9sLXhFaFhHRXFlNHFVMG1ZOVZNVkFUdGV6QjBqOS1wZ0FBdlZnblVrZVRVQzhIU0Q5bTRJUWVkT2FpQ05fTkk2TExpOGlud2JfT3JzZ9IBpwJBVV95cUxON3I4QUY2b1NtR3ZkdGI0eDVYOER0N2pMeHlvN3pjckZ5U0RrS0w2cnhvMkxLeXBuNDc4UHFiNjhvOFYtRFh1MFBoeXlaU3BHYVFRTzdiUDZsUE5VTkRtUUloc0xUOTlzRHp0SlhIN1JMRjVRZHl5RHdzcFVqS0FUb0M1SEZ3eGtIXzB0b0pYdmdqT0l3RHp3cjJ6Sk96eGpXZE5ZOGpoNVE3MUhhaUlud1ZFV2VkNk5zR1kxbWZ0T3lTNnRncG1HSzFYUHNLTDJuY1JUNlczSDNzOExxYi1SdFVzOXZBYTVyY1prbEpYaXNRQ0tLX2pqWUxldnlKTUljejBqaEhHVVpCOVBTLWh3VTd1Nk12YUctTENwb3hYaTJWd0gteTZ3?oc=5",
-          "publisher": "The Times of India",
-          "published_at": "2026-11-29T21:51:00+05:00",
           "topic": "trade"
         },
         {
@@ -66,14 +50,6 @@
           "topic": "trade"
         },
         {
-          "id": "c98c3791bf08f66e",
-          "title": "Bangladesh, Pakistan sign 5-year MoU to stabilise essential commodity market",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBYU0N5SktGRU1oVGdYNDVnTGZZMERUOHAteVdtYkhsc2p6aXpjV0J0dEdHTFZOQ3BGSWxiaHpTYXluQXg1djVhQVhVUQ?oc=5",
-          "publisher": "Bangladesh Sangbad Sangstha (BSS)",
-          "published_at": "2026-11-29T12:53:56+05:00",
-          "topic": "trade"
-        },
-        {
           "id": "89d52f37ded3e09f",
           "title": "Bangladesh and Pakistan Sign Five-Year Government-to-Government Deal for Essential Commodities",
           "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPcU9uQ2lVdHZEak1jODdIekQtWU0xQzR5X2tzeF9ZM3dHamczRm5YZnZvTjJZRGp4SExSWTZYR19RZEs0ZlpDenAzaElfekFCWjYyc09VWjdFZGFORm5jQWd2amJ2ck1NSTItUGwxcmNkNk1GS19YV2JIR00tUUR4b0xOWjVfVENVb0tkYmZ2NWNfRXI5OGptbDRCc3VMQ1dfUng0RGFFR21TeWo0czBrXzJLWUgzb1VXTVJUemN0cWgyc2stbExQekVRY2pFZzFrVk85WHF1NzBBb0QxLU44SWl1bENqdFVNRFE?oc=5",
@@ -82,15 +58,39 @@
           "topic": "trade"
         },
         {
-          "id": "02f9aff011d8a62a",
-          "title": "TCB signs MoU with Pakistani counterpart",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5JdFhSR01VTGFDb0ZpSUtublhTMS1EZnFzelMtRXZVSXpqX0xOdnNINGk3dlUwNkRyU3NwZnVzNmQ2alJNdXBGdlFlcHZwWXFOSFluYQ?oc=5",
-          "publisher": "bdnews24.com",
-          "published_at": "2026-11-29T13:09:00+05:00",
+          "id": "767d6c5ddfe0b083",
+          "title": "Bangladesh signs 5-year trade deal with Pakistan to import rice, onions, potatoes, oil",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8tdWwzUUNmWHpwSGR2VXJmbGpzTTh1cVI5aG91aWRVcHdmYVZtcm5WRzNIOG1OYzlrcTF3TExCaU5TYUdXelpweU56NU9vajk1dFR5Ty1wOENHZTIwUzhRONIBbkFVX3lxTFBsTF9QS040UUV5cExOVDRGekd6WS1OOGNxSXpaam5ucURjUWpPamFxMVZQQ0NHcWZGeGRaY1FHTHRhNEU5WWYyU2xIUW50LTRlakM5Xy1QM1RGQzhCVEI0NVhXcXlrVUxrOTl4dXpR?oc=5",
+          "publisher": "Prothom Alo English",
+          "published_at": "2026-11-29T18:30:46+05:00",
+          "topic": "trade"
+        },
+        {
+          "id": "c5d5946a3f3b1536",
+          "title": "‘Forget past and look to future’: Bangladesh, Pakistan deepen ties with five-year trade agreement amid re",
+          "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxObkJYTWR1cTRUVTYtUGlIWGlUMU81M2JXZWQ5YXhtRnhwQV93MkVHdXhsVzRWVjZxd1NlV3pHcjdHWS1IU2FubVByNnM3THBDcDRyOGZfdVU0SG1iQTBZemgzUXJEWlpKMXZzOGpyVFpUUmZQeUtHYUZoNGFpOUxFcjZIc0ptVi1xUW9zQzhZdTlEaXlCaDBJZ2d1NlV4NWluQ2V0OWNkVkVJQ2RNYmdxenZTN3lCSGs4ekx6VUpZRFhYTTQ3QnItcDNqemR5VWxCQWJyOG9sLXhFaFhHRXFlNHFVMG1ZOVZNVkFUdGV6QjBqOS1wZ0FBdlZnblVrZVRVQzhIU0Q5bTRJUWVkT2FpQ05fTkk2TExpOGlud2JfT3JzZ9IBpwJBVV95cUxON3I4QUY2b1NtR3ZkdGI0eDVYOER0N2pMeHlvN3pjckZ5U0RrS0w2cnhvMkxLeXBuNDc4UHFiNjhvOFYtRFh1MFBoeXlaU3BHYVFRTzdiUDZsUE5VTkRtUUloc0xUOTlzRHp0SlhIN1JMRjVRZHl5RHdzcFVqS0FUb0M1SEZ3eGtIXzB0b0pYdmdqT0l3RHp3cjJ6Sk96eGpXZE5ZOGpoNVE3MUhhaUlud1ZFV2VkNk5zR1kxbWZ0T3lTNnRncG1HSzFYUHNLTDJuY1JUNlczSDNzOExxYi1SdFVzOXZBYTVyY1prbEpYaXNRQ0tLX2pqWUxldnlKTUljejBqaEhHVVpCOVBTLWh3VTd1Nk12YUctTENwb3hYaTJWd0gteTZ3?oc=5",
+          "publisher": "The Times of India",
+          "published_at": "2026-11-29T21:51:00+05:00",
+          "topic": "trade"
+        },
+        {
+          "id": "f45af71d32d302ed",
+          "title": "Selling more, earning less",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE01ZU82S1huVFh5VmFxMjZlODhVVl8zLW1FN0N6Wk1Penc3bjJGLVc0UFlVRnhFYWRVZXVDRzd6RWZsZUNjc2JTWHdncVNzZjRiYkdkSFBucERLbWEzVENUb3RGVGZjSnlhNThr?oc=5",
+          "publisher": "Dawn",
+          "published_at": "2026-11-30T06:04:28+05:00",
+          "topic": "trade"
+        },
+        {
+          "id": "d3a26378061aaa8d",
+          "title": "Uraan Pakistan: the long road ahead",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNa2kyNmhXZmdiS0gtcGpiczE0d1VEZUxIQlNwX3M2a1dxcDN0TTBSNXY1eXh3Z0pBZk43Q0FJcWoxUjZ5akRDbVdia3huUnBCYmp1cW1GbTd1aGoyT3Y2SjNEc183SGxuSEVsd1pvaGZTQ3NCNG9XS1NJb3VHc09QMkdZNA?oc=5",
+          "publisher": "Investify",
+          "published_at": "2026-11-30T07:50:03+05:00",
           "topic": "trade"
         }
       ],
-      "fetched_at": "2026-11-30T03:13:26.979685+05:00"
+      "fetched_at": "2026-11-30T09:20:57.309367+05:00"
     },
     {
       "id": "economy-2026-11-30",
@@ -105,6 +105,14 @@
           "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVWZZb1JSb1JvaW4yYUU3RHk2ckd4MG4wWENFUlZibm91R2d3Sk40MnZzY2Q5cUFKcS1HRmVORHc2WXBFMlNOOGhTMHhBOG5TRnpkZmVlSTdDOWVZMlkxWEJ0cXRQdmlObVBpZmtZeUJKUGxZTTRLX2VqLWdncEJNXzVjS0ZnR0JqN1JZbXVjUks4QnBfUTlj?oc=5",
           "publisher": "Investify",
           "published_at": "2026-11-28T14:24:02+05:00",
+          "topic": "economy"
+        },
+        {
+          "id": "14a9905d3c9cfb6f",
+          "title": "November rebound offers only temporary relief",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQjBwenNtZFlucGx5cnJzaU1HdUVud244VnFsWGhzVWNqV20xdmxwYXNod2RiR0ZOU21kQWI0SVIyeDUydi1SSUNkV3lrU1VkRklibzFzQlc0UGIySGtLbGdtUHczWUtZLTMxaGFCOTFzT1JLVHlqdG0wUU5LVExUNER0Q0FjNVJFVWdfZmx3ODdtUy1IRkZoVUtrNkc4TGs2VmluWWJ0UmRjZVBFNndaYmRtQWJlQdIBvAFBVV95cUxQekRZS2k5U3lrSTZEdXhaLWhuU1lhdU9xaDYxdmcwTE5pQnpmTENtcUdUMVhDX090MWg2YUNhWTJLdDZxTHZTbE1iWnpEdkdLTlNmWTVTOEg1SVJXd2x0TWwtQ2w5cTFBSVhTQS1kZ3J2WXR3NlpxMFlqZHNNZ2NPVEVqRUJ3a2MxVDNhd1QtR3RlbmE3VXBBMHEzaVRuTndXYjJWQ3gxblM0bUl3NUhMdkFNTlpOQjRIT2VNbQ?oc=5",
+          "publisher": "The Indian Express",
+          "published_at": "2026-11-30T05:30:26+05:00",
           "topic": "economy"
         },
         {
@@ -140,14 +148,6 @@
           "topic": "economy"
         },
         {
-          "id": "289607f5fc7bdb38",
-          "title": "How Sales Tax Works in Pakistan, and Why 18% Sits Inside the Price of Most Things You Buy",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZWxsaTNBMER4bEFKLUV5ckpmUUxKZ0pOWHc0ckU1OUdVbkcyY2JHaGh3TXdHZUhVUHl2d1AtR1FRMWRDb2RKdFQyMjZpX0dKSm1UaXhEZEFlVmJhQ0dtSFBlcHpkN1pxNzFHMWdoZWxwc2d1dTE5WjJ0Q3J3TjNrbUNJMmIydXEt?oc=5",
-          "publisher": "UrduPoint",
-          "published_at": "2026-11-29T16:45:30+05:00",
-          "topic": "economy"
-        },
-        {
           "id": "6fc83ff896d38350",
           "title": "What a Eurobond Is, and What Pakistan's Cheaper Dollar Borrowing Really Costs",
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdmY0RkFsTmstX2RFMktXRDV2Tzdqa2NOVG1LOEI4TkQzMGVMN3k3eWl6SW1nMEdPLXRmYmJjV2VDcnE4czNCdVFteDlUcFdSWWwzWjVCcnpYZGNqWndhOHp0WVBVem9DLUpRY0JtUEhxX2dQZGszdkVyYWhuVUVSYTRBMWFfZjVPdERtcU11Z2RYaDBYZHdkUmM3TTdEM3hVel8zWGF1LXFTMF8yTmdRZkRQU1RRd3Ny?oc=5",
@@ -156,15 +156,15 @@
           "topic": "economy"
         },
         {
-          "id": "d66a8ccd24989aa2",
-          "title": "Indian shares rallied in November as FIIs returned, but will the revival sustain?",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbzZxYXRlTHpYTmFteGJjdmRJQUxLeUFBWUM5bGR6RkVkWThqSE8yb3FMdk1kTDdzZ0ZTTFc3ZDJaUEtZcW1Dc2d1RDFvUjViMFQzbHNtdHo3YXpoTlNDblhkQ2FzOUZLNGpRUjdJVlE1WGtZdkNWcmpVSEpCWGw0NXNBRm5UVVdOWGIweDZydTlJbGh4YzBrNC1aVmlacmdBYlFIbzVLelM5U3VjamtNZmpQMXpGbzJBcXc?oc=5",
-          "publisher": "Invezz",
-          "published_at": "2026-11-28T17:00:35+05:00",
+          "id": "289607f5fc7bdb38",
+          "title": "How Sales Tax Works in Pakistan, and Why 18% Sits Inside the Price of Most Things You Buy",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZWxsaTNBMER4bEFKLUV5ckpmUUxKZ0pOWHc0ckU1OUdVbkcyY2JHaGh3TXdHZUhVUHl2d1AtR1FRMWRDb2RKdFQyMjZpX0dKSm1UaXhEZEFlVmJhQ0dtSFBlcHpkN1pxNzFHMWdoZWxwc2d1dTE5WjJ0Q3J3TjNrbUNJMmIydXEt?oc=5",
+          "publisher": "UrduPoint",
+          "published_at": "2026-11-29T16:45:30+05:00",
           "topic": "economy"
         }
       ],
-      "fetched_at": "2026-11-30T03:13:26.979685+05:00"
+      "fetched_at": "2026-11-30T09:20:57.309367+05:00"
     },
     {
       "id": "business-2026-11-30",
@@ -173,6 +173,14 @@
       "title": "Business news briefing · 2026-11-30",
       "context": "Company and industry developments can affect supply, stock availability and competition. Compare dated supplier offers before making a purchase decision.",
       "headlines": [
+        {
+          "id": "ee8592111cd40767",
+          "title": "Pakistan IT Firms' Entry Strategy: Tackling the 'Untapped Frontier' with 'Push' and 'Pull'",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVXJOdDFtUzU5QXgxSU9UMUhYQ0JZVnRucXVfVEduejRUNlV2VXloLXVJOFpubms1dmxsWjFrZGJNenc4X082czh4UnRIUzd1QkVGMzNqd3dRdVdHU2NwUWQ2SC1jNktVOGJ0X0hfN1FWZFN3SnVLR0IwQjFuOE10d245Q240VXhyUVJObnpB?oc=5",
+          "publisher": "Iolite（アイオライト）",
+          "published_at": "2026-11-30T06:00:00+05:00",
+          "topic": "business"
+        },
         {
           "id": "8aa429018dc00904",
           "title": "Khyber Pakhtunkhwa expands Mohmand Economic Zone operations with Rs1.4 billion food processing investment",
@@ -190,19 +198,19 @@
           "topic": "business"
         },
         {
-          "id": "948bc0e2aea94372",
-          "title": "Privatisation drive gains momentum",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1GVHh0REM1VWd2cVd5dUJlaDc4UjRSQXRjdTlQZE93cFl6emJSejBLbnA3RzFRdHYycVV2UnpYNW42N1R1MDFoTA?oc=5",
-          "publisher": "Dawn",
-          "published_at": "2026-11-28T05:02:58+05:00",
+          "id": "6d78d249b4e36b4a",
+          "title": "Pakistan Raises Concern Over Slow Progress on $22 Billion Chinese Investment Projects",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQkdORW5SS1BtaTA4Mk9uNkJfaVBWczVSY0hiQ3dGOTdIRzdXTG1XdE9sY01nTVhJR214NzQ3MGNRSU5tVWlmRGdrVlBtRTFlOVRWWFMtZzNnRW1LUzN4VzJqcGFzMUJQbXNhaFNES0JENkduS1ZDakdZd0s3Uk5TbzRUWnYySndWcEZrWEZvc0xOOU8yZ1RJb05aRzFvVXFyc0xQVXQ0dTZ0WXlpRS1ZT056cFJyaHZk?oc=5",
+          "publisher": "Energy Update",
+          "published_at": "2026-11-28T15:14:38+05:00",
           "topic": "business"
         },
         {
-          "id": "f9c54a1eab4b9fed",
-          "title": "Pakistan, Russia Target $5 Billion Bilateral Trade by 2030, PM Briefed on Cooperation Roadmap",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUFRJWlEtenNLNjZHcVppU3FEVkF6N1lnTko1aVhGdkVsRFdHNW1mMmVpZlBCVS1MZmZSaDhEbU50d29MYTUydmtMSWdkTWVUeEg5QmZNdkF5UnRBZFZPbkwxU0ZCUktZU1IzQ3FZaDFFODB2d20tU2R2NlFHV0ZEMVQzdWU3LUJmZmtHaGl6WVBTcXlHN3RvQzF0NFJxU2RIRHJfTDJtTTBJNVExWEtuV3NmSUxOYmVRaTR6OVFtLTQ?oc=5",
-          "publisher": "Energy Update",
-          "published_at": "2026-11-28T16:05:51+05:00",
+          "id": "8b9494a1e7a5a9e2",
+          "title": "Senator Aurangzeb lays out six-point path from stabilization to growth",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVk5ER05FQ2tLZVkxMi1keGUwOEtWRjUzbExybENNckhyMHBmcXFzV0VUV2pNZGVqLTFIRk52a09nSTQ1b2NzaVk3b0UxZkxmdzVxUFhERXdCQ0xxYmlWcFJXOWZDajBibExuZmNiRk1OMVZJcDRXQ2tfOXNWRUlnSDR6WW00R054cGlSOEt5M0RBa3gtaTd0d3R1UkduNDNXc01fYXNGZXltbU4wNTVidFRUbw?oc=5",
+          "publisher": "Investify",
+          "published_at": "2026-11-29T07:24:06+05:00",
           "topic": "business"
         },
         {
@@ -214,31 +222,23 @@
           "topic": "business"
         },
         {
-          "id": "d245642450640cad",
-          "title": "MCBIM Share Price Today - MCB Investment Management Ltd",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE54a3N1eV82b1hlNk1aRzhvOFowRnFUQS1BQndId2hMenlUbGRXSHRtdndTQWp4YU1YcXdkblZ1dU16UHZmUjBRMWlEbjhsYldQMVBBN2w5WQ?oc=5",
-          "publisher": "Investify",
-          "published_at": "2026-11-28T14:41:32+05:00",
+          "id": "f9c54a1eab4b9fed",
+          "title": "Pakistan, Russia Target $5 Billion Bilateral Trade by 2030, PM Briefed on Cooperation Roadmap",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUFRJWlEtenNLNjZHcVppU3FEVkF6N1lnTko1aVhGdkVsRFdHNW1mMmVpZlBCVS1MZmZSaDhEbU50d29MYTUydmtMSWdkTWVUeEg5QmZNdkF5UnRBZFZPbkwxU0ZCUktZU1IzQ3FZaDFFODB2d20tU2R2NlFHV0ZEMVQzdWU3LUJmZmtHaGl6WVBTcXlHN3RvQzF0NFJxU2RIRHJfTDJtTTBJNVExWEtuV3NmSUxOYmVRaTR6OVFtLTQ?oc=5",
+          "publisher": "Energy Update",
+          "published_at": "2026-11-28T16:05:51+05:00",
           "topic": "business"
         },
         {
-          "id": "2bc85c55d44782da",
-          "title": "HWQS Company Profile - Haseeb Waqas Sugar Mills Ltd",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB2YmFUWVAzLUZMQUZKaHdEclg3dXNHSmdVZVR5Njd4NjUyV1IxemIwblc5VjNJRUFhSk5Sdzl0NUNCOFZ0N182UGZoNExYOU5jODNacFJxUWQ?oc=5",
-          "publisher": "Investify",
-          "published_at": "2026-11-28T13:54:52+05:00",
-          "topic": "business"
-        },
-        {
-          "id": "b138b006501c5fd5",
-          "title": "Cyprus businesses make big profits, pay big taxes but invest the least in EU",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOU0lQcXpVWHc5SzVlaEJQdWQ4Q3BfT1BmR0RrUXM2d3luWHplR0VBZEFOZmRaVXFmbXpZb1p4dk1sSGlBcHZPY29wemVBX29jZ1FnNFhRNk1OdzlaYWFjN1hDc2FVM2NoUnoxRHF0a0p6RThLUlRFOFA2NW1lamdoMmZnNzhYTFBzczlUOXBfcTdIN2k3NU5hbHZXZGd4dXBIQjIwSmZobVNHdmhLR1VZ?oc=5",
-          "publisher": "Cyprus Mail",
-          "published_at": "2026-11-29T09:00:00+05:00",
+          "id": "d7a812f8579c2391",
+          "title": "Pakistan–Russia Relations: Can Strategic Convergence Deliver $5 Billion in Trade?",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNUN0TDJXLWd6Q1dwWURzWTJGVmhHd1c3djViQV80dmJwWTF0WEJCYlZXRkNHQlYzY2pXY3h2a2RiUmVtZU50UWpRR0ItM0k4MzJlQW5BaHVjWDI0dFZuTC1zU0FqcHk0VHZOYWJSMzZDWkJYQld3U1hQRHo4WFgzYkZlM21Ddlk1Nks3bzBSbnN3akpOaFFTMzFn0gGYAUFVX3lxTE80VG5hbjVkallTSlE0MzZrZTJVNlhmZlpIWF9xSG9iZ3gzVWdlZlVCUTFIaHRZZjdUeklwLXJ2X0xpbVM4WVRJQjhoN2NxNXd2VlBnV2F1dXV0OTVVcHMwdEFubDQtOTdzVTAzaE5BWDJLUHhnQU9OUF94Q3ZRV21ZOEdpdGNhUE84eDBKU3h0aGNTeXcxUDFI?oc=5",
+          "publisher": "Modern Ghana",
+          "published_at": "2026-11-28T15:58:00+05:00",
           "topic": "business"
         }
       ],
-      "fetched_at": "2026-11-30T03:13:26.979685+05:00"
+      "fetched_at": "2026-11-30T09:20:57.309367+05:00"
     },
     {
       "id": "trade-2026-11-29",
