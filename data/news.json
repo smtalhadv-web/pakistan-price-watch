@@ -1,6 +1,11 @@
 {
-  "checked_at": "2026-11-30T09:20:57.309367+05:00",
+  "checked_at": "2026-11-30T19:10:18.021433+05:00",
   "checks": [
+    {
+      "topic": "trade",
+      "status": "failed — previous dated posts retained",
+      "reason": "HTTP Error 429: Too Many Requests"
+    },
     {
       "topic": "economy",
       "status": "updated",
@@ -8,11 +13,6 @@
     },
     {
       "topic": "business",
-      "status": "updated",
-      "headlines": 8
-    },
-    {
-      "topic": "trade",
       "status": "updated",
       "headlines": 8
     }
@@ -100,11 +100,11 @@
       "context": "Watch how inflation, currency movements and borrowing costs may affect household budgets and import costs. A headline alone does not establish that a retail price has changed.",
       "headlines": [
         {
-          "id": "16b589e6523b2b65",
-          "title": "Key Pakistan Market Stats and Economic Indicators",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVWZZb1JSb1JvaW4yYUU3RHk2ckd4MG4wWENFUlZibm91R2d3Sk40MnZzY2Q5cUFKcS1HRmVORHc2WXBFMlNOOGhTMHhBOG5TRnpkZmVlSTdDOWVZMlkxWEJ0cXRQdmlObVBpZmtZeUJKUGxZTTRLX2VqLWdncEJNXzVjS0ZnR0JqN1JZbXVjUks4QnBfUTlj?oc=5",
-          "publisher": "Investify",
-          "published_at": "2026-11-28T14:24:02+05:00",
+          "id": "1779024571adf675",
+          "title": "Growing India shows strength while finance ministry cautions on inflation risks",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOT213OFBWVGY4NFpNSnA0X0JBN1hiZE1iR0pQaDJvcUlpR2puaUw0NldVT2tWN281WHA2Nmd2NURkT1Yyc3pVcUlaYnNXMzVwTm5RT1lXU05RdXB3MS1FNkpJTDdzVUstOFNHNl9CcTZudmpTdjd0MFBFV3lqdXhCMmN2bE5ySnJRS0YxREdHNlA1RVRtSXZSYllvRHVYLTFaN3kwbk1R?oc=5",
+          "publisher": "The Pamphlet",
+          "published_at": "2026-11-30T14:48:36+05:00",
           "topic": "economy"
         },
         {
@@ -132,11 +132,19 @@
           "topic": "economy"
         },
         {
-          "id": "bbd876aa9adcf27e",
-          "title": "Why Pakistan Still Runs on Cash Even Though Most Payments Are Now Digital",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQejgtNEFVazhuYjdFUDdmS04tcGxzd2Y0cnhRcVF5NXJOTFpGZGd3LXNuekFlV0RfY0lMb2lvNWt6dWtSY1J4anllSklNWUt5S0ZqQ1RVeU9DZDBrcUlXZTRBb0ZkR08xdzJxeXpKcUprcU1Od3ZFaTBRT19RanlpY0lZTTg0ajktakZ0NXVmcGNTTVl5emprMkZueDhfLW8xU3dfbGdSRVR0dw?oc=5",
+          "id": "09f344f8feeb79cf",
+          "title": "Wait or send? UAE expats eye rupee, peso slide",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcjNvMURkY3RBTHB4Z3ZzZE9qdERETzVkQlR0ME50YjBGOEVRenQ5bkhmRmNjMlMweHhJSEt3R2FYR2U2N0JNZm1QVlFENVY1S1AzT0NuWTN1eVhraU9KckZFR1RGWnFkMXB3SGVhM2RLNXhWUlFySEdmQXItSWZoMGthZHg3VlZ3dk9qSXVoWnRwOW91TEhEQzZvZHp3UThnaEFyVkFhSFpzQdIBvAFBVV95cUxPQ0xjbmNnSXNYdFoyY0ppVmxUWHVOUnhLT2I1YmV4LVRYTTJaQjJhUjZVbElTb3hXOWtyRTRnQTR3b2JRU19PVHgtUG85SUxJMlNKR0FqTEJHdlJ2RE9sR0JYRGlILXpnOGcyeV9yNkwxTkhtNzVvbDFIQUJ2X19RX2pGMkRaS2p2bUNQUDJGbld2VzViZWNUcnFsRFpnVmUzNHpZQk9yd1ctMWFYQjJlT3Z4cVJlV2swNFRIdg?oc=5",
+          "publisher": "Gulf News",
+          "published_at": "2026-11-30T09:40:53+05:00",
+          "topic": "economy"
+        },
+        {
+          "id": "de050b6bbd95911d",
+          "title": "How the State Bank's Yearly Profit Reaches the Budget, and Why It Turns July–September Into a Surplus",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYmxlbTJ4dVBhOUFDY29XdkpDS1FKWjBNak1EZUladHN3RFlnazNYb1dWVjhNQmZtTjJJNHNmRE1mVlVUZ2hRSl9aVjd1ejNqT1JMcWdQR29KYkp3TmpLUWdEQmx1R2tFakw4S2VyNVJkR1J5M3lNYTdLQ3RDUUs3dHd6SVpNcFc4VkVJMDdNcG80S1NUaHBidU82R0tjR2h4Tm9iZjJaUjE2T3VCSzRzNXRwWVdVdXM5QUdWVl9fR1BYUmlXZzNDT3Z0aHpubTQ?oc=5",
           "publisher": "UrduPoint",
-          "published_at": "2026-11-29T13:31:46+05:00",
+          "published_at": "2026-11-30T13:37:30+05:00",
           "topic": "economy"
         },
         {
@@ -148,23 +156,15 @@
           "topic": "economy"
         },
         {
-          "id": "6fc83ff896d38350",
-          "title": "What a Eurobond Is, and What Pakistan's Cheaper Dollar Borrowing Really Costs",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdmY0RkFsTmstX2RFMktXRDV2Tzdqa2NOVG1LOEI4TkQzMGVMN3k3eWl6SW1nMEdPLXRmYmJjV2VDcnE4czNCdVFteDlUcFdSWWwzWjVCcnpYZGNqWndhOHp0WVBVem9DLUpRY0JtUEhxX2dQZGszdkVyYWhuVUVSYTRBMWFfZjVPdERtcU11Z2RYaDBYZHdkUmM3TTdEM3hVel8zWGF1LXFTMF8yTmdRZkRQU1RRd3Ny?oc=5",
+          "id": "a613215275aa496e",
+          "title": "What Pakistan's Trade Deficit Is, Why It Buys Twice What It Sells, and How the Gap Is Paid For",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZmIyRlVhaGxoNkhmc2k5M1Q1RHQ0Q0F3eTYwQUEyWmI3UXdvaWJmSUM2OGh6dUlzQXZSMFIwVlNhR3JkT2w5eHdDWTlJYzFUWmxTRS1HRmprVFAzQWNzUlVLZmw3cUZuV3VRaGZ3Nkd2N2Zla3JqN3NmMkN1RmdNSVZTNVZWNWp5VlY2Sk81VmIwam9BUFFyTEdNaHk1YUdDeUtTV3Z2OWxtRlZmMFE?oc=5",
           "publisher": "UrduPoint",
-          "published_at": "2026-11-29T01:04:16+05:00",
-          "topic": "economy"
-        },
-        {
-          "id": "289607f5fc7bdb38",
-          "title": "How Sales Tax Works in Pakistan, and Why 18% Sits Inside the Price of Most Things You Buy",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZWxsaTNBMER4bEFKLUV5ckpmUUxKZ0pOWHc0ckU1OUdVbkcyY2JHaGh3TXdHZUhVUHl2d1AtR1FRMWRDb2RKdFQyMjZpX0dKSm1UaXhEZEFlVmJhQ0dtSFBlcHpkN1pxNzFHMWdoZWxwc2d1dTE5WjJ0Q3J3TjNrbUNJMmIydXEt?oc=5",
-          "publisher": "UrduPoint",
-          "published_at": "2026-11-29T16:45:30+05:00",
+          "published_at": "2026-11-30T10:02:16+05:00",
           "topic": "economy"
         }
       ],
-      "fetched_at": "2026-11-30T09:20:57.309367+05:00"
+      "fetched_at": "2026-11-30T19:10:18.021433+05:00"
     },
     {
       "id": "business-2026-11-30",
@@ -174,11 +174,59 @@
       "context": "Company and industry developments can affect supply, stock availability and competition. Compare dated supplier offers before making a purchase decision.",
       "headlines": [
         {
-          "id": "ee8592111cd40767",
-          "title": "Pakistan IT Firms' Entry Strategy: Tackling the 'Untapped Frontier' with 'Push' and 'Pull'",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVXJOdDFtUzU5QXgxSU9UMUhYQ0JZVnRucXVfVEduejRUNlV2VXloLXVJOFpubms1dmxsWjFrZGJNenc4X082czh4UnRIUzd1QkVGMzNqd3dRdVdHU2NwUWQ2SC1jNktVOGJ0X0hfN1FWZFN3SnVLR0IwQjFuOE10d245Q240VXhyUVJObnpB?oc=5",
-          "publisher": "Iolite（アイオライト）",
-          "published_at": "2026-11-30T06:00:00+05:00",
+          "id": "64d9a0d7c5b84e35",
+          "title": "Pakistani PM to begin four-day Russia visit today, due to meet Putin",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPb2JKaGlrZXdEa0tYbnVBcmRld1lOVEg1WVVKc1hoVXgyd2o4ZnZFV1M5bHg4Nm1yZzc1MWpya3Y4ZEJHQy1JTTU4VWwwT3JnZWJhRkwwVm1zYk4zYXJHRWtGdlk2LUV5aTBvS0xJc1htY2ZuazdaYjV6aUJLdTBYRlV3RTB4amxqNTRobFI3N0RidUZXcUJVX25zVUlXT2RDZWdUNDBDZHZRZVBt?oc=5",
+          "publisher": "Arab News PK",
+          "published_at": "2026-11-30T14:38:24+05:00",
+          "topic": "business"
+        },
+        {
+          "id": "08d8d10d30b4cbff",
+          "title": "Siemens appoints Faisal Kazi to lead expanded Middle East Region, including Pakistan operations",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNak9UQnpZbmp1US13Q0JrT2RVbDRGclNMeXF6Wm5jYjNRalkwWkF0eFF6ZUdobGZRd0JyRkRvUzNTWUZCWHdjVnU4bXVNc29wOWdiWFZVel9VX25mdUowWUtCSG9CZVRRbVRvQXRYZUFGMGtnMW5VTmdiUWV0cEdWX3hNX2NBanJ1ZkRDejk1V1V5aXdGVXBXTzBMRWpJZlRMRWFUUjRxWDg1eHVYMlhyRmNUS2ctb2xDQi1XemlYbXVONGtjR0lPNjcyNlQ?oc=5",
+          "publisher": "Biz Today",
+          "published_at": "2026-11-30T17:00:00+05:00",
+          "topic": "business"
+        },
+        {
+          "id": "3befdbfa1788098b",
+          "title": "PIAHCLA Share Price Today - PIA Holding Company Ltd",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9pVG1rYURVbGpaaVVXYmNVVGRFdDVYWDJxOTE1VkxPUm1wUEhycjJFS1R3TGNiU2JfVHBmeGV1NzcyLXlYV21DQWJkQTY0cHNIdVVjQ1VVTVlZdw?oc=5",
+          "publisher": "Investify",
+          "published_at": "2026-11-30T13:24:57+05:00",
+          "topic": "business"
+        },
+        {
+          "id": "b65e42f90a9f0d72",
+          "title": "Sindh Seeks Chinese Investment in Agriculture and Food Processing",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeklOOXNrdGF5Q1gwc2taRXBSazNrMFlLbzNhdkhQNHNKZEhubTZ3dWpMeDVaTXdhNGl4Q1NGbElvcFVnNE95YUYtakFpc1pOWjI4Y2w5R0pwUTdMazBoVWVib2dVYk90dUo2QmtpTi1LZzJCS1o2TkN5d2tJbm4wTW9BUVp0TDFkczhBVFlIVGhjektIMUE?oc=5",
+          "publisher": "The Daily CPEC",
+          "published_at": "2026-11-30T10:18:13+05:00",
+          "topic": "business"
+        },
+        {
+          "id": "bf3ac671b5a9f76d",
+          "title": "Finance Minister meets IFC delegation to discuss private investment and job creation",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUkItZ2xIb1lfZkQ0em9YeldkeVdTcGxIRE5WdW1sTGpVVDFnNElKTW9lencxX0hyM0w4QThvcmhYSkpWdWJOdlNXVlpYdFRZVUlaSGExSDRmSVoxVllxMVdyT3BJdWRuazZUcnFaSnBVWjJhWWllcGxnM2RscnNBV0dERHlfQjh6b3R5Y1ZHNHVZQ3dxV1o2MUtQSldIdFpaOXdULUlBaHk5VDFnXzJMQllOOGJqeUR4?oc=5",
+          "publisher": "| Associated Press Of Pakistan",
+          "published_at": "2026-11-30T18:46:36+05:00",
+          "topic": "business"
+        },
+        {
+          "id": "9136e0b1275997ce",
+          "title": "A new digital powerhouse: How AI could transform telecom networks across the Middle East",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOLVJEQnd4X2ExSkZCRTRWNF9lM0lNQkZRS3dsRUxLNW9QMXpJMl9DOElEOWJzZTVfS2hQaG9Mb3FmNW5nbGhYTGFSZzk0WU9wSE9lNkFVQjFDNGxfNFlicmt1SnJFMmJfUk45a2xjckdORnJlbUtoQmFmcGJ5X1pMNUoxb3JySHVJSzNOLTRyWjBvcUR5U1Y0YTNlZjFVLXdIZDhpR0ttaWNncHVKWjlEeVZaaGNZeHIwRHo4R1BSTGY4MDR4NTF4NHRn?oc=5",
+          "publisher": "Gulf Business",
+          "published_at": "2026-11-30T18:22:28+05:00",
+          "topic": "business"
+        },
+        {
+          "id": "159395cbc20faccd",
+          "title": "When money trumps morals",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5jTThMQzFTRlJTVmJUNmFpTjZMaHdYaXkxSUUzaXFHdkx0UU13TngyTlI3M3VvRExVU0FtZ0ozLS1SN3NqejJUZQ?oc=5",
+          "publisher": "Dawn",
+          "published_at": "2026-11-30T06:32:06+05:00",
           "topic": "business"
         },
         {
@@ -188,57 +236,9 @@
           "publisher": "Traders Union",
           "published_at": "2026-11-29T16:27:31+05:00",
           "topic": "business"
-        },
-        {
-          "id": "3befdbfa1788098b",
-          "title": "PIAHCLA Share Price Today - PIA Holding Company Ltd",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9pVG1rYURVbGpaaVVXYmNVVGRFdDVYWDJxOTE1VkxPUm1wUEhycjJFS1R3TGNiU2JfVHBmeGV1NzcyLXlYV21DQWJkQTY0cHNIdVVjQ1VVTVlZdw?oc=5",
-          "publisher": "Investify",
-          "published_at": "2026-11-28T13:27:53+05:00",
-          "topic": "business"
-        },
-        {
-          "id": "6d78d249b4e36b4a",
-          "title": "Pakistan Raises Concern Over Slow Progress on $22 Billion Chinese Investment Projects",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQkdORW5SS1BtaTA4Mk9uNkJfaVBWczVSY0hiQ3dGOTdIRzdXTG1XdE9sY01nTVhJR214NzQ3MGNRSU5tVWlmRGdrVlBtRTFlOVRWWFMtZzNnRW1LUzN4VzJqcGFzMUJQbXNhaFNES0JENkduS1ZDakdZd0s3Uk5TbzRUWnYySndWcEZrWEZvc0xOOU8yZ1RJb05aRzFvVXFyc0xQVXQ0dTZ0WXlpRS1ZT056cFJyaHZk?oc=5",
-          "publisher": "Energy Update",
-          "published_at": "2026-11-28T15:14:38+05:00",
-          "topic": "business"
-        },
-        {
-          "id": "8b9494a1e7a5a9e2",
-          "title": "Senator Aurangzeb lays out six-point path from stabilization to growth",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVk5ER05FQ2tLZVkxMi1keGUwOEtWRjUzbExybENNckhyMHBmcXFzV0VUV2pNZGVqLTFIRk52a09nSTQ1b2NzaVk3b0UxZkxmdzVxUFhERXdCQ0xxYmlWcFJXOWZDajBibExuZmNiRk1OMVZJcDRXQ2tfOXNWRUlnSDR6WW00R054cGlSOEt5M0RBa3gtaTd0d3R1UkduNDNXc01fYXNGZXltbU4wNTVidFRUbw?oc=5",
-          "publisher": "Investify",
-          "published_at": "2026-11-29T07:24:06+05:00",
-          "topic": "business"
-        },
-        {
-          "id": "7e12fe9d36e9839f",
-          "title": "Pioneer Cement seeks policy intervention over Pakistan solar storage duty dispute",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMFlUcFNvVTUxVmlwSmZ5ZmRaYndJYWhYMk9mTFhGQmowTUlXSDV2Y0FXUGwxejNBS1lPNFpoc3hWS1RsMjltOVBBb3d6OGV3THpMb2lyQ2tpcnNnXzlvZ1FEeHI2bGktX19YQl9nVzNOX09aeHRXbUlpdWZZS1V0dVBxX3N3UVl6X0FPMWlHQ24?oc=5",
-          "publisher": "Traders Union",
-          "published_at": "2026-11-29T16:27:24+05:00",
-          "topic": "business"
-        },
-        {
-          "id": "f9c54a1eab4b9fed",
-          "title": "Pakistan, Russia Target $5 Billion Bilateral Trade by 2030, PM Briefed on Cooperation Roadmap",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUFRJWlEtenNLNjZHcVppU3FEVkF6N1lnTko1aVhGdkVsRFdHNW1mMmVpZlBCVS1MZmZSaDhEbU50d29MYTUydmtMSWdkTWVUeEg5QmZNdkF5UnRBZFZPbkwxU0ZCUktZU1IzQ3FZaDFFODB2d20tU2R2NlFHV0ZEMVQzdWU3LUJmZmtHaGl6WVBTcXlHN3RvQzF0NFJxU2RIRHJfTDJtTTBJNVExWEtuV3NmSUxOYmVRaTR6OVFtLTQ?oc=5",
-          "publisher": "Energy Update",
-          "published_at": "2026-11-28T16:05:51+05:00",
-          "topic": "business"
-        },
-        {
-          "id": "d7a812f8579c2391",
-          "title": "Pakistan–Russia Relations: Can Strategic Convergence Deliver $5 Billion in Trade?",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNUN0TDJXLWd6Q1dwWURzWTJGVmhHd1c3djViQV80dmJwWTF0WEJCYlZXRkNHQlYzY2pXY3h2a2RiUmVtZU50UWpRR0ItM0k4MzJlQW5BaHVjWDI0dFZuTC1zU0FqcHk0VHZOYWJSMzZDWkJYQld3U1hQRHo4WFgzYkZlM21Ddlk1Nks3bzBSbnN3akpOaFFTMzFn0gGYAUFVX3lxTE80VG5hbjVkallTSlE0MzZrZTJVNlhmZlpIWF9xSG9iZ3gzVWdlZlVCUTFIaHRZZjdUeklwLXJ2X0xpbVM4WVRJQjhoN2NxNXd2VlBnV2F1dXV0OTVVcHMwdEFubDQtOTdzVTAzaE5BWDJLUHhnQU9OUF94Q3ZRV21ZOEdpdGNhUE84eDBKU3h0aGNTeXcxUDFI?oc=5",
-          "publisher": "Modern Ghana",
-          "published_at": "2026-11-28T15:58:00+05:00",
-          "topic": "business"
         }
       ],
-      "fetched_at": "2026-11-30T09:20:57.309367+05:00"
+      "fetched_at": "2026-11-30T19:10:18.021433+05:00"
     },
     {
       "id": "trade-2026-11-29",

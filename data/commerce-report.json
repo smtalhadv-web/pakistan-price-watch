@@ -1,6 +1,6 @@
 {
   "checked_at": "2026-11-30",
-  "observed_offers": 2515,
+  "observed_offers": 2520,
   "sources": [
     {
       "url": "https://www.zahcomputers.pk/shop/",
@@ -14,7 +14,7 @@
     {
       "url": "https://priceoye.pk/mobiles/samsung?page=1",
       "status": "parsed",
-      "observed_offers": 29
+      "observed_offers": 30
     },
     {
       "url": "https://priceoye.pk/mobiles/samsung?page=2",
@@ -89,7 +89,7 @@
     {
       "url": "https://priceoye.pk/mobiles/oppo?page=4",
       "status": "parsed",
-      "observed_offers": 35
+      "observed_offers": 36
     },
     {
       "url": "https://priceoye.pk/mobiles/realme?page=1",
@@ -249,12 +249,12 @@
     {
       "url": "https://priceoye.pk/trimmers-shavers?page=1",
       "status": "parsed",
-      "observed_offers": 27
+      "observed_offers": 28
     },
     {
       "url": "https://priceoye.pk/trimmers-shavers?page=2",
       "status": "parsed",
-      "observed_offers": 34
+      "observed_offers": 36
     },
     {
       "url": "https://priceoye.pk/trimmers-shavers?page=3",
