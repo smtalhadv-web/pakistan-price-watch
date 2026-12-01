@@ -1,13 +1,13 @@
 {
-  "checked_at": "2026-12-01T09:15:56.720438+05:00",
+  "checked_at": "2026-12-01T10:58:56.003081+05:00",
   "checks": [
     {
-      "topic": "economy",
+      "topic": "business",
       "status": "updated",
       "headlines": 8
     },
     {
-      "topic": "business",
+      "topic": "economy",
       "status": "updated",
       "headlines": 8
     },
@@ -58,6 +58,14 @@
           "topic": "trade"
         },
         {
+          "id": "b97b48f6b2fe81f4",
+          "title": "KCCI, Uzbek exporters ink MoU to expand bilateral trade, economic cooperation",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOEptd2lqXzNVWjZKMm1EaEFhZFZtMnA5WUx4V09kOURaMHo0NEZiTV9JU3VRbVlQanZjWEdTbU1DaWtuZ1U0Q0Y2M2J3QzBQWTRZS0J5cW0ySktreVFFTmRTRVpvSmQxeTNyMm13TTAwT3kxY2gtZlBPenlHckU1WmM4YmJ1YWFaeUpiMDd4SXMxZktqeU00N2hnYWlEMjJBQzdZLUdPLXFIMVF6?oc=5",
+          "publisher": "| Associated Press Of Pakistan",
+          "published_at": "2026-11-30T22:10:53+05:00",
+          "topic": "trade"
+        },
+        {
           "id": "ba4eb6fd83b1d7cf",
           "title": "Selling more, earning less",
           "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5vTmM0aWtPanBURmtSelhJekRzNW40ang3OVEtNHdCdUl3el92azVSaU9CbUk5N01kTnIyV1RWQ0xlZV9LYW5Lag?oc=5",
@@ -80,17 +88,9 @@
           "publisher": "The Daily Star",
           "published_at": "2026-11-29T17:41:57+05:00",
           "topic": "trade"
-        },
-        {
-          "id": "89d52f37ded3e09f",
-          "title": "Bangladesh and Pakistan Sign Five-Year Government-to-Government Deal for Essential Commodities",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPcU9uQ2lVdHZEak1jODdIekQtWU0xQzR5X2tzeF9ZM3dHamczRm5YZnZvTjJZRGp4SExSWTZYR19RZEs0ZlpDenAzaElfekFCWjYyc09VWjdFZGFORm5jQWd2amJ2ck1NSTItUGwxcmNkNk1GS19YV2JIR00tUUR4b0xOWjVfVENVb0tkYmZ2NWNfRXI5OGptbDRCc3VMQ1dfUng0RGFFR21TeWo0czBrXzJLWUgzb1VXTVJUemN0cWgyc2stbExQekVRY2pFZzFrVk85WHF1NzBBb0QxLU44SWl1bENqdFVNRFE?oc=5",
-          "publisher": "NewsCord",
-          "published_at": "2026-11-29T22:36:09+05:00",
-          "topic": "trade"
         }
       ],
-      "fetched_at": "2026-12-01T09:15:56.720438+05:00"
+      "fetched_at": "2026-12-01T10:58:56.003081+05:00"
     },
     {
       "id": "economy-2026-12-01",
@@ -100,19 +100,19 @@
       "context": "Watch how inflation, currency movements and borrowing costs may affect household budgets and import costs. A headline alone does not establish that a retail price has changed.",
       "headlines": [
         {
-          "id": "14a9905d3c9cfb6f",
-          "title": "November rebound offers only temporary relief",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQjBwenNtZFlucGx5cnJzaU1HdUVud244VnFsWGhzVWNqV20xdmxwYXNod2RiR0ZOU21kQWI0SVIyeDUydi1SSUNkV3lrU1VkRklibzFzQlc0UGIySGtLbGdtUHczWUtZLTMxaGFCOTFzT1JLVHlqdG0wUU5LVExUNER0Q0FjNVJFVWdfZmx3ODdtUy1IRkZoVUtrNkc4TGs2VmluWWJ0UmRjZVBFNndaYmRtQWJlQdIBvAFBVV95cUxQekRZS2k5U3lrSTZEdXhaLWhuU1lhdU9xaDYxdmcwTE5pQnpmTENtcUdUMVhDX090MWg2YUNhWTJLdDZxTHZTbE1iWnpEdkdLTlNmWTVTOEg1SVJXd2x0TWwtQ2w5cTFBSVhTQS1kZ3J2WXR3NlpxMFlqZHNNZ2NPVEVqRUJ3a2MxVDNhd1QtR3RlbmE3VXBBMHEzaVRuTndXYjJWQ3gxblM0bUl3NUhMdkFNTlpOQjRIT2VNbQ?oc=5",
-          "publisher": "The Indian Express",
-          "published_at": "2026-11-30T05:30:26+05:00",
-          "topic": "economy"
-        },
-        {
           "id": "1779024571adf675",
           "title": "Growing India shows strength while finance ministry cautions on inflation risks",
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOT213OFBWVGY4NFpNSnA0X0JBN1hiZE1iR0pQaDJvcUlpR2puaUw0NldVT2tWN281WHA2Nmd2NURkT1Yyc3pVcUlaYnNXMzVwTm5RT1lXU05RdXB3MS1FNkpJTDdzVUstOFNHNl9CcTZudmpTdjd0MFBFV3lqdXhCMmN2bE5ySnJRS0YxREdHNlA1RVRtSXZSYllvRHVYLTFaN3kwbk1R?oc=5",
           "publisher": "The Pamphlet",
           "published_at": "2026-11-30T14:48:36+05:00",
+          "topic": "economy"
+        },
+        {
+          "id": "14a9905d3c9cfb6f",
+          "title": "November rebound offers only temporary relief",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQjBwenNtZFlucGx5cnJzaU1HdUVud244VnFsWGhzVWNqV20xdmxwYXNod2RiR0ZOU21kQWI0SVIyeDUydi1SSUNkV3lrU1VkRklibzFzQlc0UGIySGtLbGdtUHczWUtZLTMxaGFCOTFzT1JLVHlqdG0wUU5LVExUNER0Q0FjNVJFVWdfZmx3ODdtUy1IRkZoVUtrNkc4TGs2VmluWWJ0UmRjZVBFNndaYmRtQWJlQdIBvAFBVV95cUxQekRZS2k5U3lrSTZEdXhaLWhuU1lhdU9xaDYxdmcwTE5pQnpmTENtcUdUMVhDX090MWg2YUNhWTJLdDZxTHZTbE1iWnpEdkdLTlNmWTVTOEg1SVJXd2x0TWwtQ2w5cTFBSVhTQS1kZ3J2WXR3NlpxMFlqZHNNZ2NPVEVqRUJ3a2MxVDNhd1QtR3RlbmE3VXBBMHEzaVRuTndXYjJWQ3gxblM0bUl3NUhMdkFNTlpOQjRIT2VNbQ?oc=5",
+          "publisher": "The Indian Express",
+          "published_at": "2026-11-30T05:30:26+05:00",
           "topic": "economy"
         },
         {
@@ -124,11 +124,11 @@
           "topic": "economy"
         },
         {
-          "id": "09f344f8feeb79cf",
-          "title": "Wait or send? UAE expats eye rupee, peso slide",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcjNvMURkY3RBTHB4Z3ZzZE9qdERETzVkQlR0ME50YjBGOEVRenQ5bkhmRmNjMlMweHhJSEt3R2FYR2U2N0JNZm1QVlFENVY1S1AzT0NuWTN1eVhraU9KckZFR1RGWnFkMXB3SGVhM2RLNXhWUlFySEdmQXItSWZoMGthZHg3VlZ3dk9qSXVoWnRwOW91TEhEQzZvZHp3UThnaEFyVkFhSFpzQdIBvAFBVV95cUxPQ0xjbmNnSXNYdFoyY0ppVmxUWHVOUnhLT2I1YmV4LVRYTTJaQjJhUjZVbElTb3hXOWtyRTRnQTR3b2JRU19PVHgtUG85SUxJMlNKR0FqTEJHdlJ2RE9sR0JYRGlILXpnOGcyeV9yNkwxTkhtNzVvbDFIQUJ2X19RX2pGMkRaS2p2bUNQUDJGbld2VzViZWNUcnFsRFpnVmUzNHpZQk9yd1ctMWFYQjJlT3Z4cVJlV2swNFRIdg?oc=5",
-          "publisher": "Gulf News",
-          "published_at": "2026-11-30T09:40:53+05:00",
+          "id": "f45918f795feb7b8",
+          "title": "Stock market outlook: RBI policy, GDP data, crude oil prices to drive Dalal Street this week",
+          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOaGNMempPaFl3Z0tERkJqX2p4dmM4eUVDV19JaGN0MWV6aWJQVnN2b3NYWXNEQVAtS2VuS1Bldms1Y3BRdWFfT2k1Yld1OHBVNGF6bnM3ejc3UVc1UDRYcnoxbWlrUU9udXVqSFFqN0dFU05pdnlWVS11V21pOG5TRFdjTmJGLXdWWXlPbHoyTWJrUXB6Y0FzQ1IwNHpYOXF5RDNjNmZDeXo4Z3ZINk9XYW1lZFNlZUpQMkZlLXNIM0ZkRldaaC1jbVphbTZOSzMxQU41OUJHZFhpWWJCMmEzcUdIYlRLVllsUEtvZTdYSHhZbk1ibmV3cV81U01YQjZPTVp1T1VB0gGLAkFVX3lxTFBUWW5pR3lTcThyN0VfZGwtSFhVRmk2c2xDaGl6bnU5NXQ5d3F3dTVfeHloWHJpdVNHME1ubnNfUGptdjJFUTg1SzlOdUpMUUZWN2FwQlNfV1Z2Z0oxdk9EUDZrRDZRVlNkcWxDbFhtRVFGel9fZUVvRHFybV9aOUhNa2FsVnZKR0ZDMGkyV284bTNFSmpZMXp5YXNwd0pkdTV5MHU2M0NYZFlzVDUtVFBXOXNObDB0ZGpmeVFlMEd6cmcySFZPN1ZYM0xocmF3QnBjNl9SejZ6VGt1S2FnaDFMbDVsUmluWHdYZUE4NDhndTNyUEMwOTRxMmF4ZU4tWEt4cDljU3pPR1F6WQ?oc=5",
+          "publisher": "The Times of India",
+          "published_at": "2026-11-29T15:35:00+05:00",
           "topic": "economy"
         },
         {
@@ -140,31 +140,31 @@
           "topic": "economy"
         },
         {
+          "id": "09f344f8feeb79cf",
+          "title": "Wait or send? UAE expats eye rupee, peso slide",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcjNvMURkY3RBTHB4Z3ZzZE9qdERETzVkQlR0ME50YjBGOEVRenQ5bkhmRmNjMlMweHhJSEt3R2FYR2U2N0JNZm1QVlFENVY1S1AzT0NuWTN1eVhraU9KckZFR1RGWnFkMXB3SGVhM2RLNXhWUlFySEdmQXItSWZoMGthZHg3VlZ3dk9qSXVoWnRwOW91TEhEQzZvZHp3UThnaEFyVkFhSFpzQdIBvAFBVV95cUxPQ0xjbmNnSXNYdFoyY0ppVmxUWHVOUnhLT2I1YmV4LVRYTTJaQjJhUjZVbElTb3hXOWtyRTRnQTR3b2JRU19PVHgtUG85SUxJMlNKR0FqTEJHdlJ2RE9sR0JYRGlILXpnOGcyeV9yNkwxTkhtNzVvbDFIQUJ2X19RX2pGMkRaS2p2bUNQUDJGbld2VzViZWNUcnFsRFpnVmUzNHpZQk9yd1ctMWFYQjJlT3Z4cVJlV2swNFRIdg?oc=5",
+          "publisher": "Gulf News",
+          "published_at": "2026-11-30T09:40:53+05:00",
+          "topic": "economy"
+        },
+        {
+          "id": "909f3a1b51628f19",
+          "title": "Indian rupee rally takes a hit as AI trade revival dents shares",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVkJsb1ZvdXlMOGphanFwZ3ZZN0NhS3llUHRrdUpTWGFKdkRRNldFOUFEZXZVQVlOSkZENXhFQzVhRzZEUEJ5LS15R3F2Q3BYUUZVTTlDV1FUaE5fMlVKZS1WSExoRDluMG5WUjU1ZEwxR25lUW5ZbmZHOGRNaEloVGhaR29TLTU1c2FqSEZ4aDBrWUZscDkySjMxV0xUZXozbzEzMEJn0gFWQVVfeXFMUHk4czQ4bTRvZHRGVWRoVmNKM0dhdUNCV1NVajY4VlVwa1BJb09ydDZNblZUekVoWVVqY3lETnVtTTFGcUNZMVJiTlJqdlNYcGdIY0lqZnc?oc=5",
+          "publisher": "Business Recorder",
+          "published_at": "2026-11-30T23:38:30+05:00",
+          "topic": "economy"
+        },
+        {
           "id": "ed2dd7f2075b2fe8",
           "title": "Why Interest Payments Take the Biggest Share of Pakistan's Budget, and How the Policy Rate Drives Them",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVk1QV3BBRk5aUV9xZUsxT0ZJNXZkbEFaREVSeVNJMDRJck9GRlk5dy05MWVMc0FfWVVTLUt2MXdWajR2VUFQTU1xV2NYWkFqUHU0UUxFdmhBOVdRTm5GMlZROUNXcVd2Yi15LTRJUmxQMFc2S01MMWlxS0hqb29mZ2dpRjJNbW9oWHYtRDRWazlWYno3ek9MN0JJNEoyaHhrb0d2LU9oV3RHY2hoT21HcXRqQ0Y?oc=5",
           "publisher": "UrduPoint",
           "published_at": "2026-12-01T04:44:43+05:00",
           "topic": "economy"
-        },
-        {
-          "id": "526063a8ca59a809",
-          "title": "USD/INR forecast: death cross could push rupee higher as RBI prepares rate hike",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOLXBaVEtoenZtUUZ6dEVzT01PeU5kRUFVR1FJWXRsdGJlb3hJcXNIZXprd18yY0JZNWRsV1ZiY29uaFlIU2F1anlLODBqVXJRMm9sbThqT196MlNicG9GQjd5anJjUXBvQUoyOWZwalZfOTZlR293U3dHaTNySlZUakZzNHpSbzZNLUdBY0lEQU1UaFBVc0J5LTJKcUpyNjhYM21VMjdBUENmR3NMSV9BSmtvT0V4OUh0cVNz?oc=5",
-          "publisher": "Invezz",
-          "published_at": "2026-11-30T23:32:52+05:00",
-          "topic": "economy"
-        },
-        {
-          "id": "de050b6bbd95911d",
-          "title": "How the State Bank's Yearly Profit Reaches the Budget, and Why It Turns July–September Into a Surplus",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYmxlbTJ4dVBhOUFDY29XdkpDS1FKWjBNak1EZUladHN3RFlnazNYb1dWVjhNQmZtTjJJNHNmRE1mVlVUZ2hRSl9aVjd1ejNqT1JMcWdQR29KYkp3TmpLUWdEQmx1R2tFakw4S2VyNVJkR1J5M3lNYTdLQ3RDUUs3dHd6SVpNcFc4VkVJMDdNcG80S1NUaHBidU82R0tjR2h4Tm9iZjJaUjE2T3VCSzRzNXRwWVdVdXM5QUdWVl9fR1BYUmlXZzNDT3Z0aHpubTQ?oc=5",
-          "publisher": "UrduPoint",
-          "published_at": "2026-11-30T13:47:18+05:00",
-          "topic": "economy"
         }
       ],
-      "fetched_at": "2026-12-01T09:15:56.720438+05:00"
+      "fetched_at": "2026-12-01T10:58:56.003081+05:00"
     },
     {
       "id": "business-2026-12-01",
@@ -190,30 +190,6 @@
           "topic": "business"
         },
         {
-          "id": "6b8c2f7319cd6adb",
-          "title": "Beyond the AI spending spree: Qatar bets on skills, smarter regulation and technology to unlock digital returns",
-          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQOHJMN1JfR29BTFl2QUpRNGxueWlTQTBlN2VUNFlPWHlvZzFKVXItaTlac05CZ0UxM3VJZEEyVVczRTRiU1JYQVVPUjJjTlJYd05XUE5NcUoxYUZDVzZzNG5zd1QtRmlJYzNaMVhLR2xpSmgxSjA4X0RHM01LWW9vLTh4MnlsWS1IdTBxQmtoXzhaQlhkZE53dXpaQ292eFpDeXh2dHJqZ0dwMW8tYm9XeXJ3YTJ1SEktcWZSOFdyR2pmM2VQR0l4R1FFcFlnN1ppR1Y2MUcxN0daaDZhdVk0a2xEWU9sa3FRN2VBb2hSRFhiS2FaTW9jN05zaw?oc=5",
-          "publisher": "Gulf Business",
-          "published_at": "2026-11-30T18:17:24+05:00",
-          "topic": "business"
-        },
-        {
-          "id": "79f02bee18dc23f3",
-          "title": "Pakistan, IFC discuss avenues to unlock private investment",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQmhQRC05aGV3bTVaQUlWRDdDVUlxQzFCUlRVUWRkMDJfcFRCVFpZeGUxbnpRQV9JSklINnNQYnk2cjMtOHJuYXA0YmlVTHJJcUhCeWdhb3B3ZTBSRWd1QkRrdTdIcGdjSVJUalZvX3hIUmNteU5vY2JULUVIYU4wZDllQzF3TW9xejZscHBWMXdId0MtLXlWcjNXRmJ1NjVxZEE?oc=5",
-          "publisher": "Investify",
-          "published_at": "2026-11-30T17:24:06+05:00",
-          "topic": "business"
-        },
-        {
-          "id": "e092bb4e5f95ece0",
-          "title": "In Moscow, PM and CDF look to melt the ice",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeFVXUVQ2NjU5aDlla1J6ZGhXTXBXMjJJMTRIUk9xWTJrdFdlZFJkN255SUZ6eGJrNWszX25nbml0dnByejZySk53V0lwT1dNTVY4TGRTaEpjUEhzZXhUQm52Z2NsN2pfeVpsQmpGR3JYZHdyRnN1dC1MMTViazZTUg?oc=5",
-          "publisher": "Dawn",
-          "published_at": "2026-12-01T06:45:02+05:00",
-          "topic": "business"
-        },
-        {
           "id": "08d8d10d30b4cbff",
           "title": "Siemens appoints Faisal Kazi to lead expanded Middle East Region, including Pakistan operations",
           "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNak9UQnpZbmp1US13Q0JrT2RVbDRGclNMeXF6Wm5jYjNRalkwWkF0eFF6ZUdobGZRd0JyRkRvUzNTWUZCWHdjVnU4bXVNc29wOWdiWFZVel9VX25mdUowWUtCSG9CZVRRbVRvQXRYZUFGMGtnMW5VTmdiUWV0cEdWX3hNX2NBanJ1ZkRDejk1V1V5aXdGVXBXTzBMRWpJZlRMRWFUUjRxWDg1eHVYMlhyRmNUS2ctb2xDQi1XemlYbXVONGtjR0lPNjcyNlQ?oc=5",
@@ -230,6 +206,30 @@
           "topic": "business"
         },
         {
+          "id": "6b8c2f7319cd6adb",
+          "title": "Beyond the AI spending spree: Qatar bets on skills, smarter regulation and technology to unlock digital returns",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQOHJMN1JfR29BTFl2QUpRNGxueWlTQTBlN2VUNFlPWHlvZzFKVXItaTlac05CZ0UxM3VJZEEyVVczRTRiU1JYQVVPUjJjTlJYd05XUE5NcUoxYUZDVzZzNG5zd1QtRmlJYzNaMVhLR2xpSmgxSjA4X0RHM01LWW9vLTh4MnlsWS1IdTBxQmtoXzhaQlhkZE53dXpaQ292eFpDeXh2dHJqZ0dwMW8tYm9XeXJ3YTJ1SEktcWZSOFdyR2pmM2VQR0l4R1FFcFlnN1ppR1Y2MUcxN0daaDZhdVk0a2xEWU9sa3FRN2VBb2hSRFhiS2FaTW9jN05zaw?oc=5",
+          "publisher": "Gulf Business",
+          "published_at": "2026-11-30T18:17:24+05:00",
+          "topic": "business"
+        },
+        {
+          "id": "79f02bee18dc23f3",
+          "title": "Pakistan, IFC discuss avenues to unlock private investment",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQmhQRC05aGV3bTVaQUlWRDdDVUlxQzFCUlRVUWRkMDJfcFRCVFpZeGUxbnpRQV9JSklINnNQYnk2cjMtOHJuYXA0YmlVTHJJcUhCeWdhb3B3ZTBSRWd1QkRrdTdIcGdjSVJUalZvX3hIUmNteU5vY2JULUVIYU4wZDllQzF3TW9xejZscHBWMXdId0MtLXlWcjNXRmJ1NjVxZEE?oc=5",
+          "publisher": "Investify",
+          "published_at": "2026-11-30T17:24:06+05:00",
+          "topic": "business"
+        },
+        {
+          "id": "0c3547f7d03d2055",
+          "title": "In Moscow, PM and CDF look to melt the ice",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1WMUUzWENMbGFmNDVjejdiZzRNQ0JUVjR1UkJITlFzZndOUmo3eUxSQUZJWDQ4S0dwemt2UGZ4OVZUbGhlTHVDTg?oc=5",
+          "publisher": "Dawn",
+          "published_at": "2026-12-01T06:45:02+05:00",
+          "topic": "business"
+        },
+        {
           "id": "b65e42f90a9f0d72",
           "title": "Sindh Seeks Chinese Investment in Agriculture and Food Processing",
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeklOOXNrdGF5Q1gwc2taRXBSazNrMFlLbzNhdkhQNHNKZEhubTZ3dWpMeDVaTXdhNGl4Q1NGbElvcFVnNE95YUYtakFpc1pOWjI4Y2w5R0pwUTdMazBoVWVib2dVYk90dUo2QmtpTi1LZzJCS1o2TkN5d2tJbm4wTW9BUVp0TDFkczhBVFlIVGhjektIMUE?oc=5",
@@ -238,7 +238,7 @@
           "topic": "business"
         }
       ],
-      "fetched_at": "2026-12-01T09:15:56.720438+05:00"
+      "fetched_at": "2026-12-01T10:58:56.003081+05:00"
     },
     {
       "id": "trade-2026-11-30",
