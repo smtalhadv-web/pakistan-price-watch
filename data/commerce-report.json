@@ -1,6 +1,6 @@
 {
   "checked_at": "2026-12-01",
-  "observed_offers": 2516,
+  "observed_offers": 2522,
   "sources": [
     {
       "url": "https://www.zahcomputers.pk/shop/",
@@ -14,7 +14,7 @@
     {
       "url": "https://priceoye.pk/mobiles/samsung?page=1",
       "status": "parsed",
-      "observed_offers": 31
+      "observed_offers": 32
     },
     {
       "url": "https://priceoye.pk/mobiles/samsung?page=2",
@@ -249,12 +249,12 @@
     {
       "url": "https://priceoye.pk/trimmers-shavers?page=1",
       "status": "parsed",
-      "observed_offers": 26
+      "observed_offers": 28
     },
     {
       "url": "https://priceoye.pk/trimmers-shavers?page=2",
       "status": "parsed",
-      "observed_offers": 33
+      "observed_offers": 36
     },
     {
       "url": "https://priceoye.pk/trimmers-shavers?page=3",
