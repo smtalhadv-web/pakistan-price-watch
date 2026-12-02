@@ -6,15 +6,15 @@
     ],
     [
       "forex",
-      114616
+      114602
     ],
     [
       "gold",
-      117220
+      117613
     ],
     [
       "silver",
-      134155
+      134985
     ],
     [
       "pso-history",
@@ -50,14 +50,14 @@
     ],
     [
       "appliances",
-      790496
+      777329
     ],
     [
       "pbs",
       345652
     ]
   ],
-  "checked_at": "2026-12-02T04:20:46.159646+00:00",
+  "checked_at": "2026-12-02T13:11:52.532932+00:00",
   "sources": [
     {
       "source": "PSO dated fuel archive",
@@ -74,12 +74,12 @@
       "source": "Published currency tables",
       "status": "parsed",
       "observed_records": 36,
-      "new_records": 0
+      "new_records": 4
     },
     {
       "source": "PriceOye published listings",
       "status": "parsed",
-      "observed_records": 138,
+      "observed_records": 141,
       "new_records": 0
     },
     {
@@ -97,7 +97,7 @@
     {
       "source": "Additional mobile, laptop, watch and audio listings",
       "status": "parsed",
-      "new_records": 0
+      "new_records": 2
     },
     {
       "source": "Furniture and power-tool variant listings",
@@ -115,7 +115,7 @@
       "new_records": 0
     }
   ],
-  "quotes": 6083,
+  "quotes": 6090,
   "manual_queue": [
     "Verify new image rates before transcribing; source sheets refresh automatically",
     "Unsupported sources retain their dated quotes"

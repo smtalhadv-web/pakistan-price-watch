@@ -1,17 +1,17 @@
 {
-  "checked_at": "2026-12-02T04:21:04.191902+00:00",
+  "checked_at": "2026-12-02T13:12:11.699612+00:00",
   "checks": [
     {
       "store": "Al-Fatah",
       "url": "https://alfatah.pk/products.json?limit=100",
-      "quotes": 100,
+      "quotes": 113,
       "status": "updated",
       "error": null
     },
     {
       "store": "Shophive",
       "url": "https://www.shophive.com/mobile-phones",
-      "quotes": 13,
+      "quotes": 15,
       "status": "updated",
       "error": null
     },
