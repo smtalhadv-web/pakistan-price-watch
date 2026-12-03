@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-03T21:15:05.912072+05:00",
+  "checked_at": "2026-12-03T22:24:56.111611+05:00",
   "checks": [
     {
       "topic": "economy",
@@ -90,7 +90,7 @@
           "topic": "trade"
         }
       ],
-      "fetched_at": "2026-12-03T21:15:05.912072+05:00"
+      "fetched_at": "2026-12-03T22:24:56.111611+05:00"
     },
     {
       "id": "economy-2026-12-03",
@@ -116,9 +116,9 @@
           "topic": "economy"
         },
         {
-          "id": "78eca29b9f7215af",
+          "id": "21046166fa9bcd5b",
           "title": "Rupee registers gain against US dollar",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLXY4WlM1Slktb2doY192STlMMWRTTWVtZUg2M2ktVHprOHhJbkIzamZUaEs2bi1PbmpTTUlLS1dTWmhlN3ZkcDBiTWdvYnlkT2hhRExhdF9NTHlXNTAzWHNUQlltVGp5cGlPMzF1aWI4bGFRRE5GcVlucmNWT3loTi0zMUN6TjQxWmw4Vk4yMWlmYzNxalRoQdIBVkFVX3lxTE1kb0xHVHZZU0gzYkN5WUdtLVNYMWE2bFRUNEo1ZXpkVU1TcWdLZFp6aXFGWVozM1BVamI2My1sM3pjbVAxSmExc3Nya2Fycm8tU3hfQ19n?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1kb0xHVHZZU0gzYkN5WUdtLVNYMWE2bFRUNEo1ZXpkVU1TcWdLZFp6aXFGWVozM1BVamI2My1sM3pjbVAxSmExc3Nya2Fycm8tU3hfQ19n0gFWQVVfeXFMTWRvTEdUdllTSDNiQ3lZR20tU1gxYTZsVFQ0SjVlemRVTVNxZ0tkWnppcUZZWjMzUFVqYjYzLWwzemNtUDFKYTFzc3JrYXJyby1TeF9DX2c?oc=5",
           "publisher": "Business Recorder",
           "published_at": "2026-12-03T15:55:57+05:00",
           "topic": "economy"
@@ -140,14 +140,6 @@
           "topic": "economy"
         },
         {
-          "id": "21046166fa9bcd5b",
-          "title": "Rupee registers gain against US dollar",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1kb0xHVHZZU0gzYkN5WUdtLVNYMWE2bFRUNEo1ZXpkVU1TcWdLZFp6aXFGWVozM1BVamI2My1sM3pjbVAxSmExc3Nya2Fycm8tU3hfQ19n0gFWQVVfeXFMTWRvTEdUdllTSDNiQ3lZR20tU1gxYTZsVFQ0SjVlemRVTVNxZ0tkWnppcUZZWjMzUFVqYjYzLWwzemNtUDFKYTFzc3JrYXJyby1TeF9DX2c?oc=5",
-          "publisher": "Business Recorder",
-          "published_at": "2026-12-03T15:55:57+05:00",
-          "topic": "economy"
-        },
-        {
           "id": "d310f2ad17440443",
           "title": "US inflation and Fed uncertainty put emerging-market currencies under pressure-INP",
           "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeXM3eGZ6WG1OX01hYXRZNndqc19qVHNPbGRlbkNHRG11M3hHNm0yT21qU2pkYThWR1VfQnBWQVJnaHNMME1Cb2RnMWZkU21mNU1FdkVVaXVlcEYzTWtBdUZpc1hfRHl1WmM4NXB2TTF4eHJ1d2FQM0hvSTVJX2l6eko0anZhUHl1NE9YM2ZpaUpPNV9Mek1ib3V4UUtLNG95QUwwN242TVdrUVdNWEpjQ28zYW9FUUpkLWk3Y19mVmFmOGozVklYNQ?oc=5",
@@ -162,9 +154,17 @@
           "publisher": "Pakistan Observer",
           "published_at": "2026-12-02T18:06:08+05:00",
           "topic": "economy"
+        },
+        {
+          "id": "35c22e0eebcf4687",
+          "title": "Why Inflation Is Running Higher in Pakistan's Villages Than in Its Cities",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTEZreVFmRG5kNFZfdjNybGU3bWVKbFNXTVNVV0JFbTVma3pWUmQxUTB1MWVBVDhjMHVBMTJHajI2SloweUk1S3dpQlBTYVlacU5CSWFwZGtzWmtfSlBOQnFpVlRiaFh2SzQtdjh2S18yUmpSYkJxVDlqTDRmTXl3ejlGSnBuQjJMT0JSM1FIY29wUHo1WFd6dGhzaVNWWF9jN1E?oc=5",
+          "publisher": "UrduPoint",
+          "published_at": "2026-12-03T10:06:25+05:00",
+          "topic": "economy"
         }
       ],
-      "fetched_at": "2026-12-03T21:15:05.912072+05:00"
+      "fetched_at": "2026-12-03T22:24:56.111611+05:00"
     },
     {
       "id": "business-2026-12-03",
@@ -238,7 +238,7 @@
           "topic": "business"
         }
       ],
-      "fetched_at": "2026-12-03T21:15:05.912072+05:00"
+      "fetched_at": "2026-12-03T22:24:56.111611+05:00"
     },
     {
       "id": "trade-2026-12-02",

@@ -50,14 +50,14 @@
     ],
     [
       "appliances",
-      777671
+      776377
     ],
     [
       "pbs",
       345652
     ]
   ],
-  "checked_at": "2026-12-03T16:14:48.900386+00:00",
+  "checked_at": "2026-12-03T17:24:35.332653+00:00",
   "sources": [
     {
       "source": "PSO dated fuel archive",
@@ -80,7 +80,7 @@
       "source": "PriceOye published listings",
       "status": "parsed",
       "observed_records": 142,
-      "new_records": 1
+      "new_records": 0
     },
     {
       "source": "PBS weekly city prices",
@@ -102,7 +102,7 @@
     {
       "source": "Furniture and power-tool variant listings",
       "status": "parsed",
-      "new_records": 2
+      "new_records": 0
     },
     {
       "source": "Suzuki manufacturer vehicles and marine engines",
@@ -115,7 +115,7 @@
       "new_records": 0
     }
   ],
-  "quotes": 6103,
+  "quotes": 6105,
   "manual_queue": [
     "Verify new image rates before transcribing; source sheets refresh automatically",
     "Unsupported sources retain their dated quotes"

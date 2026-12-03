@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-03T21:14:58.674882+05:00",
+  "checked_at": "2026-12-03T22:24:46.831192+05:00",
   "quotes": 17804,
   "checks": [
     {
@@ -42,7 +42,7 @@
       "store": "Naheed",
       "url": "https://www.naheed.pk/groceries-pets/baking-cooking/flours-meals",
       "status": "parsed",
-      "offers": 32
+      "offers": 31
     },
     {
       "store": "Paklap",
