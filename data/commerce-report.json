@@ -1,6 +1,6 @@
 {
   "checked_at": "2026-12-03",
-  "observed_offers": 2518,
+  "observed_offers": 2480,
   "sources": [
     {
       "url": "https://www.zahcomputers.pk/shop/",
@@ -8,8 +8,7 @@
     },
     {
       "url": "https://www.galaxy.pk/laptops",
-      "status": "parsed",
-      "observed_offers": 15
+      "status": "fetch failed; previous quote retained"
     },
     {
       "url": "https://priceoye.pk/mobiles/samsung?page=1",
@@ -54,7 +53,7 @@
     {
       "url": "https://priceoye.pk/mobiles/vivo?page=1",
       "status": "parsed",
-      "observed_offers": 15
+      "observed_offers": 14
     },
     {
       "url": "https://priceoye.pk/mobiles/vivo?page=2",
@@ -94,7 +93,7 @@
     {
       "url": "https://priceoye.pk/mobiles/realme?page=1",
       "status": "parsed",
-      "observed_offers": 10
+      "observed_offers": 9
     },
     {
       "url": "https://priceoye.pk/mobiles/realme?page=2",
@@ -249,17 +248,17 @@
     {
       "url": "https://priceoye.pk/trimmers-shavers?page=1",
       "status": "parsed",
-      "observed_offers": 24
+      "observed_offers": 28
     },
     {
       "url": "https://priceoye.pk/trimmers-shavers?page=2",
       "status": "parsed",
-      "observed_offers": 33
+      "observed_offers": 36
     },
     {
       "url": "https://priceoye.pk/trimmers-shavers?page=3",
       "status": "parsed",
-      "observed_offers": 35
+      "observed_offers": 36
     },
     {
       "url": "https://priceoye.pk/speakers?page=1",
@@ -279,7 +278,7 @@
     {
       "url": "https://mistore.pk/products.json?limit=250&page=1",
       "status": "parsed",
-      "observed_offers": 396
+      "observed_offers": 397
     },
     {
       "url": "https://mistore.pk/products.json?limit=250&page=2",
@@ -312,8 +311,7 @@
     },
     {
       "url": "https://www.galaxy.pk/monitors",
-      "status": "parsed",
-      "observed_offers": 15
+      "status": "fetch failed; previous quote retained"
     },
     {
       "url": "https://www.galaxy.pk/processors",
@@ -337,8 +335,7 @@
     },
     {
       "url": "https://www.galaxy.pk/printers",
-      "status": "parsed",
-      "observed_offers": 15
+      "status": "fetch failed; previous quote retained"
     }
   ]
 }
