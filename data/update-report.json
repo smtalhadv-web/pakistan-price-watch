@@ -6,15 +6,15 @@
     ],
     [
       "forex",
-      114643
+      114640
     ],
     [
       "gold",
-      117613
+      117856
     ],
     [
       "silver",
-      134985
+      134947
     ],
     [
       "pso-history",
@@ -22,7 +22,7 @@
     ],
     [
       "samsung",
-      630582
+      630448
     ],
     [
       "xiaomi",
@@ -30,11 +30,11 @@
     ],
     [
       "vivo",
-      457949
+      457807
     ],
     [
       "oppo",
-      476202
+      476060
     ],
     [
       "realme",
@@ -50,14 +50,14 @@
     ],
     [
       "appliances",
-      777341
+      809672
     ],
     [
       "pbs",
       345652
     ]
   ],
-  "checked_at": "2026-12-02T16:12:28.905452+00:00",
+  "checked_at": "2026-12-03T04:14:57.922176+00:00",
   "sources": [
     {
       "source": "PSO dated fuel archive",
@@ -79,8 +79,8 @@
     {
       "source": "PriceOye published listings",
       "status": "parsed",
-      "observed_records": 144,
-      "new_records": 3
+      "observed_records": 140,
+      "new_records": 0
     },
     {
       "source": "PBS weekly city prices",
@@ -115,7 +115,7 @@
       "new_records": 0
     }
   ],
-  "quotes": 6093,
+  "quotes": 6094,
   "manual_queue": [
     "Verify new image rates before transcribing; source sheets refresh automatically",
     "Unsupported sources retain their dated quotes"
