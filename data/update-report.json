@@ -6,19 +6,19 @@
     ],
     [
       "forex",
-      114640
+      113663
     ],
     [
       "gold",
-      116253
+      116500
     ],
     [
       "silver",
-      134934
+      134897
     ],
     [
       "pso-history",
-      231481
+      231480
     ],
     [
       "samsung",
@@ -34,7 +34,7 @@
     ],
     [
       "oppo",
-      476238
+      476239
     ],
     [
       "realme",
@@ -50,14 +50,14 @@
     ],
     [
       "appliances",
-      776377
+      804514
     ],
     [
       "pbs",
       345652
     ]
   ],
-  "checked_at": "2026-12-03T17:24:35.332653+00:00",
+  "checked_at": "2026-12-04T04:14:17.911189+00:00",
   "sources": [
     {
       "source": "PSO dated fuel archive",
@@ -79,7 +79,7 @@
     {
       "source": "PriceOye published listings",
       "status": "parsed",
-      "observed_records": 142,
+      "observed_records": 138,
       "new_records": 0
     },
     {

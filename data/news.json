@@ -1,13 +1,13 @@
 {
-  "checked_at": "2026-12-03T22:24:56.111611+05:00",
+  "checked_at": "2026-12-04T09:14:37.944607+05:00",
   "checks": [
     {
-      "topic": "economy",
+      "topic": "trade",
       "status": "updated",
       "headlines": 8
     },
     {
-      "topic": "trade",
+      "topic": "economy",
       "status": "updated",
       "headlines": 8
     },
@@ -18,6 +18,228 @@
     }
   ],
   "posts": [
+    {
+      "id": "trade-2026-12-04",
+      "topic": "trade",
+      "date": "2026-12-04",
+      "title": "Trade news briefing · 2026-12-04",
+      "context": "Trade and customs developments can affect landed costs and delivery times. Check the original notification, effective date and product classification before applying a reported change to an item.",
+      "headlines": [
+        {
+          "id": "c4d0e95ee05f52a3",
+          "title": "India-US trade talks: The challenge for India's textile exporters goes beyond tariffs",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOSmZTRC0yX1ZMcHY1bklZSjhfZm9ab0ZhQnA1MzgxVGdHdF9VeWpfYkp4UVdUSFR6N1dnTTJYbDdLMzhvdjNLRFhDeHZKd3d5WWlkbUxxMFV6LXNhZzZ5VENNUkgzV0RuRjc4MTVSX0h0Nlk1Y0gxeXVpblRPczRtZGdVZGtNdVFVQU5IZTMzYWdxYlpmUzFaWlNUNU8ycmdLdVdkNjdTQnZvaDNTQzFvYlAwX0hjVW1fS3pnZkRKUmhmeFVMenlLUms4RHE2QXhtaC0tclRqZmo5VTdBTmdiUTdTNVU1NnRKZmpMNktkUm5aVlk4RTd5ZTdDRXNvd9IBgwJBVV95cUxPZnp4c3R6RlptbmdFTTliSE1pOFNyZWlxNmplYWRHQ0NTX1J5UFFlemR3djNRZmttYnZadTJYOTZwc0MxUlcxazRWYktURE9HWGFXM2JPYmh3UGJ3d0NuOEhCM2VIN3Ezc29CUnZ6ZC1td0JFVmpoV0RMWDd4V1pQTUs2TFAwOVByQ2lVd3hvSWlFUTJ6MENwMkZIZU5JWG05ZTVoUXlGcXVuUng4RUFzbmtuSG1ZcDIzREs0TEprUzdOUU9sT0NiaWlCVmxNcHFZTl80eG40VlRiSG5RUlZCNFU1UFVRaFFITEJ3SlR5M0R5blFNdFBGODlvRUNLOXZoa0lB?oc=5",
+          "publisher": "The Times of India",
+          "published_at": "2026-12-03T14:55:00+05:00",
+          "topic": "trade"
+        },
+        {
+          "id": "b44fda0d89f79f18",
+          "title": "US trade deal may leave Indian textile exporters less competitive than 52 economies: GTRI",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdUR2N2dyOHRrSkttdHpISGhEeVJTUHBnWlhvQmJWd3pYTjdwU3E2dDktZV8wYzFRTzJRNk1zMmVnRGhzMFRmLXdYWV9HWjJZMnpPZXB3bVlpMVFzMVJuNExrMmNVNlVSQlVqUTdnaENJaWdLQjN4WG4xY1BpSDRIRC00TjJDTkt4NHk1Q3NaVV82amswNEZlUk9jRjNMemNBWnJhc1IzUlRpS1Y4bi1vMWl0eG94QlEzRzZjZkJuQ3QycGVlbm1FRmtTTElEWWZpa0ZBMUJn?oc=5",
+          "publisher": "ANI News",
+          "published_at": "2026-12-03T10:01:00+05:00",
+          "topic": "trade"
+        },
+        {
+          "id": "2a754648c27368e8",
+          "title": "AD/CVD News: Disposable Pans, Pressure Washers, Pulp, Steel Pipe, Request Reviews",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQbVJJWFF6NGpLSVVkalpvRHJxMmlLazd0cXQzd3Z5TUdaSXdrblRUbTVIUkI3TmdmZTVES04wMDFzSHVVYlFyS212NGZWajBfLWRhLWkyVG1RUm9xem9mdDEyeHo0eU9ySllBajNFSWd5Zm4wYjlSY2Z4QVNiaEJhZ0k2bjNEblBRa1RSNmpHX1FkNk1UTHZ1UXBLY0dKQTNVcGtmendKeUVic1lxbHNOOHNaalNNa01RRmx3VnhfelJUckVyN1dWQ0tqZ2hyYzd0a3J6YUZWQVJJaW1OU3NjREpR?oc=5",
+          "publisher": "Sandler, Travis & Rosenberg, P.A.",
+          "published_at": "2026-12-03T01:15:11+05:00",
+          "topic": "trade"
+        },
+        {
+          "id": "0b1e4ac5efca2b01",
+          "title": "Dates Price India, 3 Dec 2026: EUR 12.9/kg FOB",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYnFZWXYzMWFZamZ5QzlXeEN6NVJBZ05Sei1QQWtsb2dVcDdXaEdOZ2VQUDlaSGtmUXZySWZpak9tR2tIOXhWNzJWZEhoZDhFWk1QQUkwZjFFeVFUSHZDMDFDZHU5eldrNDZFMzRPckVIb0ZNWVkySDVlYUlUdm9yS3hlczdqX19tTFBkemJfVG52NmFUSmRFTVFB?oc=5",
+          "publisher": "CMB News",
+          "published_at": "2026-12-03T10:41:24+05:00",
+          "topic": "trade"
+        },
+        {
+          "id": "d9c8aabc8c3d85c8",
+          "title": "Eurostat Refreshes Quarterly Export and Import Data by Counterpart Area - News and Statistics",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRGloMWlrbndhbktwMWxyQnUzU0ZjMnB6S1MyUE5JZnZIa0R1M2hOdUJiLXFod2pldklYSE1YeEFJTDRsOXZjZ0xpOGQtMkZJZzdqNzdNXzJ1Szd2OTVlMUtieDNXcXVRUWtyVVZtUFoyTnBMckd5SmFjSlRiajhNaTh2NE9ac2JnSFJmd3lLOFRLN1pWcG00?oc=5",
+          "publisher": "IndexBox",
+          "published_at": "2026-12-04T03:50:32+05:00",
+          "topic": "trade"
+        },
+        {
+          "id": "21faf6b12e7eafed",
+          "title": "India-US trade deal: Why a 17% tariff could leave Indian exporters behind 52 economies, GTRI explains",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPOHRkbXdGN1dZNUswb1VIWDl2RGRibEtxeDZ1U19Sb25ic2NvelpvMWlNX1lVaDluZ3VpWE9sbkhJVHVtYU8wTW16LUg1UUUzVkJIdVlNUldxOXNSeEZpLWVLN0MzaFJ3Z3drcTBOa0Y2M1JUMnNFTk45a21NejZLdldqczM2SzRUb1BpOTc4QXEtUHdpOEktMi1kZGJtR1ZlT1h6am85MUdhN2lTcmlraVJIR1BoV0hBdkJSMnlYa3JUc05xOFlTZm45clY?oc=5",
+          "publisher": "India Business Trade",
+          "published_at": "2026-12-03T17:53:01+05:00",
+          "topic": "trade"
+        },
+        {
+          "id": "1658ea8117ce0166",
+          "title": "The 17% US Tariff Deal May Leave Indian Garments Costlier",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPLXFkM1N6MWhLN0RTb2pnd2h4amdfSi1oU2ZYYy1fbTZYZFdSOHloOUQ2bVFXaHpPY09kNHBlWnM2bUJqNUpQZ1hnVUltdGpVZ3dYR0lFV1pxdXNlM0lYcXJ4Vnh5ck8xSDVfMWVtc1ZDSTl4ZkpsVkZLTzJ3QXJDYTZ4Ykg5MnRmb0ZMUXpQWjktWmpka05XeXBuQQ?oc=5",
+          "publisher": "The Core",
+          "published_at": "2026-12-03T11:45:47+05:00",
+          "topic": "trade"
+        },
+        {
+          "id": "de3964ccfbef0215",
+          "title": "GSP+ opens route for auto parts",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBqZDdXYjBRWVJXb0dFUzUwYTBqdzhzN01FbVZzaFJ3bEExcFJEaEZMVkJIaUtGSXU5RnZOSGp3WE4zSFNVU2dsWElCN29MQ0NfWmtXaWN6NXZ5c2NJWnh1dEhXX29RVVJYd2ZHTmlUeVd5UzhNcGfSAX5BVV95cUxON0FWNkZrQkNzSzJucGNnSnhSMXlyMmV4U1JCOGZBMmo1X3hoMXVrWXU0UWljR1BkbEp5TGZEeEFWeTVxNTNJak1aa3ZiRnYxeW9EZl96SlE1bGZpcG1rTFVBR3ZOSGNYaGI5UVJBVkZvcVY0Q0hvbTNuTFg2YlE?oc=5",
+          "publisher": "The Express Tribune",
+          "published_at": "2026-12-04T05:22:30+05:00",
+          "topic": "trade"
+        }
+      ],
+      "fetched_at": "2026-12-04T09:14:37.944607+05:00"
+    },
+    {
+      "id": "economy-2026-12-04",
+      "topic": "economy",
+      "date": "2026-12-04",
+      "title": "Economy news briefing · 2026-12-04",
+      "context": "Watch how inflation, currency movements and borrowing costs may affect household budgets and import costs. A headline alone does not establish that a retail price has changed.",
+      "headlines": [
+        {
+          "id": "93a9d3883cbad54f",
+          "title": "Indian rupee to hold near 93 with traders weighing RBI hike size, support measure",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeWdYSG5GQWpRTmVVZ0hwNGtrM25wenFGeEdFRVBnMFBhQWFReHRSU0RBWjQ5R19DWC1pUnlkb2xISHQtSE0ySHk1VjVZYnJKekl1YjNnaExSeFhoSXBCNzFmcG1vN0NnSWlzVGItVHVFN05iZTZyM1VnUFYtX2RXYmV5RW5vVHNtZzE0WnlUblJjS2J0Y2hJQzc3OW11b0Rmek1vdGlrSEZsVk56THpvT3FXU0pseGE3c29wTNIBVkFVX3lxTFBzVmRxNTlDZk9TNnpveWdkZG1yVmV4WHpVX09QRUpxdTNGcjBLbjJsLVM0WV9LTWJYUXN0X0MwalBfTHU0QXpSQnd3clNaQkJQSjN5MjZR?oc=5",
+          "publisher": "Business Recorder",
+          "published_at": "2026-12-04T08:15:59+05:00",
+          "topic": "economy"
+        },
+        {
+          "id": "f3c7eff12e5ab695",
+          "title": "Why Share Prices and Interest Rates Pull in Opposite Directions, and What It Means for Your Savings",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWmxGbHhJNjZLOGxhUTN3cTdSeEU2X0F0YXA5V2VKZ3dDWjV4YTFKLUNJUk8tZkxfQmFhSGZjdUlEYTctR1JkU2pYTUlpSndEcElqaG9QSWp4b2dpZHNVRnNqX2JQQ295d3VpSnFTR0NjalRmeXBkNTljd2ptUkxSMWJDTHp4cm5FWjNwTzVDZnBRUncyVkxRT3g4Q1VwVUVtdUdnRGRyTlUyekVyUGZ2TVFYRQ?oc=5",
+          "publisher": "UrduPoint",
+          "published_at": "2026-12-03T13:36:25+05:00",
+          "topic": "economy"
+        },
+        {
+          "id": "244dea5aeefd585d",
+          "title": "Currency exchange rates in Pakistan today: Dollars, Riyal, Dirham & Euro 4 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUDJqXzdxai1RN21pX1VFRVNXSnhBLWhLLVgtT2JLb3NzZG9SLWVPd3VQQThCRUt3V0YwN2ZtNnFpRHhvajJqTVlQMVV2TnFmTDVzYnc1YmF0eGFScFNuQzBsMktsSVNJMEltcXN5TFdvVlEybjd5b21ZUFNIZFhHZGVXcGIzZVJKUTRCYmtTMHBTZi1OdXM4QS1yYXljdE9tMk1SUXh4aUNrQlVS?oc=5",
+          "publisher": "Pakistan Observer",
+          "published_at": "2026-12-04T08:45:54+05:00",
+          "topic": "economy"
+        },
+        {
+          "id": "7cc9d940e5fef8cd",
+          "title": "Rupee registers gain against US dollar",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE95WFRyd2NPNThwZk52SDFFWEpLZ1k3SXBBTTdsV1A4NlRJTHpBR3hlbFBOYmtGamtZSEFvaXloeXVpM2VBZXNOVFZldHJEd3pu0gFWQVVfeXFMTWRvTEdUdllTSDNiQ3lZR20tU1gxYTZsVFQ0SjVlemRVTVNxZ0tkWnppcUZZWjMzUFVqYjYzLWwzemNtUDFKYTFzc3JrYXJyby1TeF9DX2c?oc=5",
+          "publisher": "Business Recorder",
+          "published_at": "2026-12-03T15:55:57+05:00",
+          "topic": "economy"
+        },
+        {
+          "id": "3302f2a7a30ed9c2",
+          "title": "Global borrowing costs face uncertainty ahead of US, European rate decisions-INP",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPT2tsT0tkV2luRVF2eEdxcmMyX3NCQk1GWHZWbVJicFRCblRuV2hHUVlBblN6VHJacXRIRWRLMjU0WUxCOGNOcDNITVM3eXRSeFlVMEVCbEJNYUlwVExFMXpTNThCeEEwdmtack1lcGVPWWx1UWthZXgxaWp0Zjlhd1ZIcFlhSnVOdUVqZXR0SGhEVlhobFBOdmRrTUZNRGJjSHVCQ0t0MGhNUENIa1FXTzhhM1JuNEl6UldyZW5BNm4xaDUy?oc=5",
+          "publisher": "Independent News Pakistan",
+          "published_at": "2026-12-03T16:26:41+05:00",
+          "topic": "economy"
+        },
+        {
+          "id": "762160399216c897",
+          "title": "Pakistani Rupee Strengthens to 276.36 Against US Dollar",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPY0hseUg4dVFIVHllRkhPT3BMc0hURFBvM1E2ZHEzWFBjQ2JJT1JSNHpLZXdHeVl1MThENEpZbUV3ZERKLUFwRGJnQkZDTE1QdlZPX1N5QTdpbzhLenhHVVJ5THNUcFh3TGREb3VJbEFycmVHaVZSQ295Q3lmZThZQkJVVDVfanA5R3c?oc=5",
+          "publisher": "Bloom Pakistan",
+          "published_at": "2026-12-03T16:18:37+05:00",
+          "topic": "economy"
+        },
+        {
+          "id": "ee4fe2f96edf7749",
+          "title": "How Pakistan's Development Budget Works, and Why Only a Tenth Was Spent by October",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQOWJCdWxZRi0xMTM2TUJFSEh6Vk5zOE9VeVZjWFJrQWFPSEZ5UGViUkxJcWZRX0c4aWZtYnNjNW9oMTBCTkJQTUpGVnpIZGd4bTloV2I2VWRlemU1Y1dHdWtBNjJTeDh3ZE9ycVZGUVluT0lTWU92NERzTmh3UmlqaFBmeS1MMDVOQ3FyemxzZVJUazFnc0hHeDJObG50NG40ZEhXWGJwZ1FHRTRsVE0wdkNwSjNjckYxUlNkcjJDTQ?oc=5",
+          "publisher": "UrduPoint",
+          "published_at": "2026-12-03T16:41:28+05:00",
+          "topic": "economy"
+        },
+        {
+          "id": "126874e052d4c2b9",
+          "title": "RBI MPC Meeting: Big interest rate hike day today?",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxONHpIT0tpN091eXd2cWFJU1pBckpxVW9OQ3VNeDRxZDRXNTc0SVVmcVFXTFVzelZQbGhaMVlxVHlqazRRVHlxeHNJdkRSQVlPSVlncXdqZGlfbW9PY0l6aDhNWlNDamstZGZRWDZLOU9RZThFaE1QaVBCYjAwUlBCYlFfVEVFdTZYZkJmcjFzMmxZd3VfOVBpdHp3X1R4bkRCWnhlVjRCUWlqSHBmeDlrcVlacGxHSlBMWWxFMlJ3R1FwZVVzUmlVUlJGS1NHU0hkSG9DT0xXNHotbmY1bTRTeXBjRGE1ckpuWUJlaG1HU1ZWbklSLWhkZUlLdzVuSnPSAYQCQVVfeXFMTUJGWDV3TkZ3M3hpcUJ3MG9CN2JuVFFLMVlXaHZ4cEdTTWJsUmVxS2xNZnFHZzF0SDZib244aGRFc1EzZzVkNDh1Sk14TENKNkRzLU96WDU5b3lLajFGRVljTHlNd0YwMklBc0NDLUItWjdIUGhLV0Qyb19BLWRPNFVjR3ZzejdLc0hMVThtZUNyV0hrRkctcUNwWXVMZXNra0JDSFlwSHdFWlI2RllERThLeDZUN3ZfczV4Z0FnZENUdEtrdEZVMF9IQV9qWjFkT25yRDN6RG1JZGFNelNoNEVBZXhpUHdQQ1k4WmZCWks1ZW5IbEhyUm5aczRfVmNuclBjZGo?oc=5",
+          "publisher": "The Economic Times",
+          "published_at": "2026-12-03T22:55:48+05:00",
+          "topic": "economy"
+        }
+      ],
+      "fetched_at": "2026-12-04T09:14:37.944607+05:00"
+    },
+    {
+      "id": "business-2026-12-04",
+      "topic": "business",
+      "date": "2026-12-04",
+      "title": "Business news briefing · 2026-12-04",
+      "context": "Company and industry developments can affect supply, stock availability and competition. Compare dated supplier offers before making a purchase decision.",
+      "headlines": [
+        {
+          "id": "e9fe608b636f7d26",
+          "title": "Pakistan, China agree to further cooperation, increase investment in digital infrastructure",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNS0poLWxZUHBFMk92UVVmSWNBSDNHRnQxUUcwTDc0Ml9PU00wQktnOERJYlV5aHRpNGVQVGY1TS1FYkFXcVItVk14eTdGa0otYWdkc3pvVWc5YnJxMUowLWpsN2hlS3hrbTRVWUpZMlhjSEZoYmt2NU5VbXVJWFd3eHY1LXYwQk9WVXdSN0NvYkpxZWZ3andOZTgweEdQVnJzR2RlSFdfUnpLS2VCeUh4NHFwTHRmSU1rWndfUGtfM01HeWkya0RnaUx3?oc=5",
+          "publisher": "Arab News PK",
+          "published_at": "2026-12-03T20:50:42+05:00",
+          "topic": "business"
+        },
+        {
+          "id": "5c3dfc7156c9fa34",
+          "title": "Aurangzeb, Bessent Discuss Pakistan's Economic Reforms and Prospects for US Investment",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQLVJZR2tkdVBybFR0NzgtVXd1UHZXdFdnWDFGcU5CS1RKS2dhRTdsUUdYV0tQdEp3SlJ0T2JUWElTNS03Um05WjZKbHFHeDBHNVI5VVotMW04OVc4ajVoaS1DcmNtRFhxREJBVkY2cTBGcWlRdGRyOXZObXV4MDlOM0tCYzJEb09YUFR1aUxJWQ?oc=5",
+          "publisher": "The Diplomatic Insight",
+          "published_at": "2026-12-03T10:56:52+05:00",
+          "topic": "business"
+        },
+        {
+          "id": "04b0b69dcf8bda85",
+          "title": "Pakistan, KSA discuss investment opportunities in maritime sector",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaUYxZUVBV2swdlM2NnhNMHNuWlF3VExtSzlHV2RrMUpMRF9zTWhiMC01UGhjME5UcVpkOHRGLUFrazMtczFPQi13cnpGM1BMODg4d1VJdm9tWnZRWGtjbGViWmlPcWxRbHJ6X0djS3VLc3h0SmE3bUEtcWxzcUg4NGZ2TFo5LW5yc0VhcEduSDUwaGlucWFkeGw0NWVBYktIMFBnZVY2Vm9OeDg?oc=5",
+          "publisher": "Investify",
+          "published_at": "2026-12-03T11:18:25+05:00",
+          "topic": "business"
+        },
+        {
+          "id": "97db8a6249d0a428",
+          "title": "Trade liberalisation",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE91LVpEY2h0Uktzdk5JWURhb01mZDhuQjFfT0ZHZncyOWJreDNuYkRGQTJvZ3dUOXU5SG10dHRqNGxneEU3XzVRWg?oc=5",
+          "publisher": "Dawn",
+          "published_at": "2026-12-03T06:50:35+05:00",
+          "topic": "business"
+        },
+        {
+          "id": "f4666b55ee10aa43",
+          "title": "All roads lead to Tashkent: TITF 2026 to welcome 300, tourism companies from 20 countries",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOai1NeU9yM2NBTlZoenJfOThxWlRsYUF6ZWs3bloyZEsxQld1UEMxcG5ua3lZdWZGa2NtcG5maVI4TUZUNkZYSnhiX0pnbXVPaVhudk9Gcm5mUlFRZlF5OWRJYVk2MENPN09wS0k0aS1reC1OX2tMdWJuX3VQVU5SNFhDQXFkal9mNkpaazFHNV9mM2tuUjZQdWpHZjVvNWdpV3pwWEdiWE1ZREQxcUNHdDFEU3VMUUF1RmR4ZA?oc=5",
+          "publisher": "| Associated Press Of Pakistan",
+          "published_at": "2026-12-03T21:00:29+05:00",
+          "topic": "business"
+        },
+        {
+          "id": "45ca5cc48287eb50",
+          "title": "Vietnam and Pakistan strengthen business connections and promote trade and tourism cooperation.",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNU1MwdmpyYXMwUjVZRkVsNC0zTEFNUUV2WEdMQVkxUEJBZkZsTzd3ZVdHZlp0SGp1LW4tVTZPZ2NaTEw1bXgwVTFDaTRBRnloM1ZLTGlwckFnRHB1THRyYjhpYWgzVElvNFBjOWpWT180RllvYXl0YzBuQ01kU3Zyc0lJSzNWMkVLa0txbWszcUoxQXVxQ3p1V1laMk1aTU5ybjYyaGdGWlo2SWdLb01TTnR6VHc?oc=5",
+          "publisher": "Vietnam.vn",
+          "published_at": "2026-12-03T15:04:04+05:00",
+          "topic": "business"
+        },
+        {
+          "id": "91623680a033a71d",
+          "title": "Domestic production, export growth top govt priorities",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPU0hkcmhLNDJ1SWs0VGZqZGlOVVZPel8yMV9FUnEzMFR3dk9USC1mU254QjhGcHFnNFNDQkoxQVJxTWwza1pOblZPYl9VQWdhUEZtMGpn?oc=5",
+          "publisher": "The Rising Nepal",
+          "published_at": "2026-12-04T05:12:50+05:00",
+          "topic": "business"
+        },
+        {
+          "id": "3befdbfa1788098b",
+          "title": "PIAHCLA Share Price Today - PIA Holding Company Ltd",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9pVG1rYURVbGpaaVVXYmNVVGRFdDVYWDJxOTE1VkxPUm1wUEhycjJFS1R3TGNiU2JfVHBmeGV1NzcyLXlYV21DQWJkQTY0cHNIdVVjQ1VVTVlZdw?oc=5",
+          "publisher": "Investify",
+          "published_at": "2026-12-03T12:44:03+05:00",
+          "topic": "business"
+        }
+      ],
+      "fetched_at": "2026-12-04T09:14:37.944607+05:00"
+    },
     {
       "id": "trade-2026-12-03",
       "topic": "trade",
@@ -6119,220 +6341,6 @@
         }
       ],
       "fetched_at": "2026-11-05T21:21:32.830241+05:00"
-    },
-    {
-      "id": "trade-2026-11-04",
-      "topic": "trade",
-      "date": "2026-11-04",
-      "title": "Trade news briefing · 2026-11-04",
-      "context": "Trade and customs developments can affect landed costs and delivery times. Check the original notification, effective date and product classification before applying a reported change to an item.",
-      "headlines": [
-        {
-          "id": "e6e2f2e6eb53d0d3",
-          "title": "Government to simplify machinery import rules for exporters under EFS",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMnM5NEhVVFI1SUROdGdpNlBkckZnT2lJQzk4Yjhyak1kM2lPOWhndEZObTI1dXFoMzdUajNUVE9aOFFIRWpBM25seDJVMDNweGRUTWNyaDVIMnlydmhYMkFkSVRsN1pUenBJcnlkaWZHNDZJT29ab2hsbDk3VEJtSVQtU2ZlaEVQRnFSaVFaa0ZFU3AtaVNtT1dMczhGVDRSSi05QjFwS21iRXhQcFZWRmxB?oc=5",
-          "publisher": "Investify",
-          "published_at": "2026-11-04T13:10:00+05:00",
-          "topic": "trade"
-        },
-        {
-          "id": "33ad7c54f3e35b03",
-          "title": "| Pakistan's $1 bn textile trade gain: Can it last beyond FY2026?",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOd2VkXzl1VVBUQTQ1UGVEU2duTVVfcFdBNGJOWkJDMGJITzZHaFdGYXB5MnNxeEJtNXJwRTNMSXVpZXZWbTM2NHRpb2taV0ZMb3FUanRjeUhPSGVMRTByaTlhM0dNaW9KZ3NmMnZ5VnlCZEtuUXFXbTBsTGVRWFlMNERqbTZBUTJINHpxQzdWc0dUa1lYZWRMSTJiZEVUVkxrdTdkQUNjMENHLWtuSHVKNk9fWlMzY193MXg4VHlrTmNYR3poSlJPZXZMajBRTkVHYzFlVTRhdGNQdHotYlZj?oc=5",
-          "publisher": "Fibre2Fashion",
-          "published_at": "2026-11-04T18:42:52+05:00",
-          "topic": "trade"
-        },
-        {
-          "id": "8532f8dfbe2f15a5",
-          "title": "Devaluation – The Pakistani Predicament",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaDR3ckREMlRzRTkyYVZnMGhzQkhFMmpDWWQzbzktTERVazg4SlNNbUdhZTRPdWRKcjhQbTh6a3Z3SmNTMUxqUWRabzBqSGZpQm9xcXFXNWdjRGJ1YUFrVk1iRENWWlpNYnRFQ1AxX1dGMW1kM1hNTndHME0zUEI4U1FB?oc=5",
-          "publisher": "The Friday Times",
-          "published_at": "2026-11-04T15:00:00+05:00",
-          "topic": "trade"
-        },
-        {
-          "id": "c97a9e17e44701de",
-          "title": "Pakistan seeks to expand export financing through EXIM Bank, digital platforms",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPX3U1ODlHZXg4eFYyUkpCLXVJOFNHbFFTX0l4angxc1JXLTdGWUwzSGNBQ2ZTTTZGeE1rU0JqYTQ3c0J5WHp6REx6WEJaTGE0dTU2emFkXzdpOE91cVl5ZGlBSHNDMDFYQkxtNVdMdmVlaUVEQnlDRW9IYTNKY3hEX3RUZ2RqNEw2N0FkaHg5MDhWTzBDTnJsRDZqQnZMMWdDVWd3cThDbzZXNkhLSFpaSEtkSVY1MkhL0gFWQVVfeXFMUEgzdXNEVFptMlFzMmV5S21wenlwSC01NDVrUHpOV0JCYVdRTHJIRTVVN1dSeDdjVjk2Q2NpT1hRYzRGaktoWm9TVm4zVlRBM0N1b1gzb2c?oc=5",
-          "publisher": "Business Recorder",
-          "published_at": "2026-11-03T10:37:02+05:00",
-          "topic": "trade"
-        },
-        {
-          "id": "734d2bbdd9bf706e",
-          "title": "Jam Kamal urges OIC countries to strengthen trade financing and digital cooperation",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQV0RKelVJMFJ5VENuNDYxTlYyR0syblRybm5oSktSa182ZHZZcEQwSV9YdkVuMmt2b2pmRjlNUGdUYkVmMkVXN1VLc3VxWXMtMm9SaXNTcGw0MFZ6M2lhbThVQ3VFVnByeDNTcTBvWjV6MUk1dllETHlMSHAzR1o1YURFTDBUSGNWMHJRaHVUWURUR0dSZ0FJZUVpOElyWHFXbXJqVkpGYi05dUI0eFNJUmtoZnY?oc=5",
-          "publisher": "The Nation (Pakistan )",
-          "published_at": "2026-11-03T12:29:40+05:00",
-          "topic": "trade"
-        },
-        {
-          "id": "901ee07561e54ac8",
-          "title": "Deputy PM calls for export-import market diversification, better trade governance",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPU1RBV2V3Vi0yTVgzYVVhM2xyenZiTW4zMEY3d1R3ejVvNU5iVFB3OHR2NTloa0NBcXQ4dkZ6c2pqZzgzZXNyV05LcDdIQTN1aWVyZDRnNGxEVWp6SE5MaldOYy1qcnBsR1RBOVhZTHlxY053MWMtSVEyWXd0UllqaHJmZ2NVM3JpWnNFVkhfTjFqc0dieHNyUUsxdzlkbWQtNkZlQkRIU3hRUk02RC03eXFPejRLVWhoRGN2M1RxRDNURHpEZ3J3UFFR?oc=5",
-          "publisher": "VOV.VN",
-          "published_at": "2026-11-04T07:44:12+05:00",
-          "topic": "trade"
-        },
-        {
-          "id": "4526ca8481ad8a41",
-          "title": "| Pakistan's $1 bn textile trade gain: Can it last beyond FY2026?",
-          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOR0o4U3BsNWlBdnZvUUVVWlhtY2lnczFqcWNXbC12TThuMy00OXNYVDB2dHZIcnkzWVpmODA3SjBhWHg5ZHVPTjctdXJHbTdHMGRmRFJRVmhCY1BpOEtEZ3BNTnM1eVRfUHFZZThPMW11U29XWDFWRjhacGVPZXJvMkU3VWhvNjJ1X1pUSkYzd056d3ZzNVFwajh6UF9vaXhZNFpKR19OeldDOWdqTk00OXREakx4SnBtZ2RDQkpGdmhZci05d1pBX1JCODBWSmU4QUdQQi0zaW1VN2p1bS1CQ29WbTVacVVla0l5OTg4dE1nM0ZnV2diVw?oc=5",
-          "publisher": "Fibre2Fashion",
-          "published_at": "2026-11-04T15:14:47+05:00",
-          "topic": "trade"
-        },
-        {
-          "id": "454c932efd4631e2",
-          "title": "Europe’s Polyamide Market Faces Trade Uncertainty as EU Weighs Chemical Import Quotas",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRWpKUHZmZnFGa3ZsR195bzBxLW9iejRoNVNvMklNM1p1TkJ4ZVdKMlBDMERxUnU2UFVrem1OZVk5dVRaLWxxenpDUXRsMjdwdjZrOHcyOWlyaXpKQkZsTGdWajY5OU1TcTBsOGNnREpGR05SRERxSW1Jc2NEMVh2NWpTYWRXblkwZFNIMzNCbXlkcGM2UVVxVFhWdzhhWFF6RjY5YTJxMWtTMmhsdVdv?oc=5",
-          "publisher": "ChemAnalyst",
-          "published_at": "2026-11-04T18:39:47+05:00",
-          "topic": "trade"
-        }
-      ],
-      "fetched_at": "2026-11-04T21:16:22.884292+05:00"
-    },
-    {
-      "id": "economy-2026-11-04",
-      "topic": "economy",
-      "date": "2026-11-04",
-      "title": "Economy news briefing · 2026-11-04",
-      "context": "Watch how inflation, currency movements and borrowing costs may affect household budgets and import costs. A headline alone does not establish that a retail price has changed.",
-      "headlines": [
-        {
-          "id": "8532f8dfbe2f15a5",
-          "title": "Devaluation – The Pakistani Predicament",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaDR3ckREMlRzRTkyYVZnMGhzQkhFMmpDWWQzbzktTERVazg4SlNNbUdhZTRPdWRKcjhQbTh6a3Z3SmNTMUxqUWRabzBqSGZpQm9xcXFXNWdjRGJ1YUFrVk1iRENWWlpNYnRFQ1AxX1dGMW1kM1hNTndHME0zUEI4U1FB?oc=5",
-          "publisher": "The Friday Times",
-          "published_at": "2026-11-04T15:00:00+05:00",
-          "topic": "economy"
-        },
-        {
-          "id": "d64ed496f252d83c",
-          "title": "Pakistan’s Rebound Masks Deeper Problems Weighing on Economy",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUHFSdFVCbGVzcFY0X2IyQUdUbTVqNzZlcjVVQnBNUzJETTlSczhra1hVb3JJVVZWS2l3MXdvRE91WDU5Ui1GZUpnYzF2VVlDM0IyTnhnRFdqaWtLdG1rTkdRZkJTNDVLWUlmZzBLeWhCREhZY0tnNDFjbno1ZW5SU1F3TWUtYVZodGd6bFVhbFRDSDBfYURBYzV5NGVBWEZkWm9YZjJjNnh2Q1h0aU9Heg?oc=5",
-          "publisher": "Bloomberg.com",
-          "published_at": "2026-11-03T08:31:00+05:00",
-          "topic": "economy"
-        },
-        {
-          "id": "e18a28a13dec759b",
-          "title": "'Fuel of the poor' LPG soars in Pakistan, forcing rickshaw drivers to cut meals",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE55WktnVER4cm0yTVM4alk4ejBSWUt6ZmM4RHZHVTZUV21LQjdiVjgtZ2drSmZ2MHNKOGdYZTBzNGJJb1BXZDc1MUdUZlJCRFZPdXB2UU130gFWQVVfeXFMTnlaS2dURHhybTJNUzhqWTh6MFJZS3pmYzhEdkdVNlRXbUtCN2JWOC1nZ2tKZnYwc0o4Z1hlMHM0YklvUFdkNzUxR1RmUkJEVk91cHZRTXc?oc=5",
-          "publisher": "Business Recorder",
-          "published_at": "2026-11-03T13:16:39+05:00",
-          "topic": "economy"
-        },
-        {
-          "id": "bad23dc69e2386ab",
-          "title": "Pakistan's economic rebound masks deeper problems despite market rally",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQa1BfNFhZZXQtUm9oTDVOOVlNQWwyLWJsQU04UEtzeEN3SjQ3dmhSZWZ6Q2pocFZjU0RROUpKTmdVRTFuSTN4NXdGVnNUel9OVFZ1Y3A0OUxibk1kVVp1aEdQU2ZlazNkT1prclMwdVJHV1VROHh6bFNvU3NTSzYyalVhOUJCWDFnMFV4MzVjbXhMVmQ3My1kcVRWSzJxSWp3TW5wV2Z4MGFuT3h4UWxaRWY4dmlOeTB2NlZOdjZ6QlAxYWhYV2ZqSE90RE1VOTdJZFIzTDdB0gHWAUFVX3lxTFBrUF80WFlldC1Sb2hMNU45WU1BbDItYmxBTThQS3N4Q3dKNDd2aFJlZnpDamhwVmNTRFE5SkpOZ1VFMW5JM3g1d0ZWc1R6X05UVnVjcDQ5TGJuTWRVWnVoR1BTZmVrM2RPWmtyUzB1UkdXVVE4eHpsU29Tc1NLNjJqVWE5QkJYMWcwVXgzNWNteExWZDczLWRxVFZLMnFJandNbnBXZngwYW5PeHhRbFpFZjh2aU55MHY2Vk52NnpCUDFhaFhXZmpIT3RETVU5N0lkUjNMN0E?oc=5",
-          "publisher": "Business Standard",
-          "published_at": "2026-11-03T07:29:10+05:00",
-          "topic": "economy"
-        },
-        {
-          "id": "5596cd770953e669",
-          "title": "No water to sow, no respite at the grocery store: India's prolonged food inflation worry",
-          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQaThTM1FwOEtJMHpKdFlsYjZuNFZQQkI5YlVoazNDeENzc0EwNEtTUW4zcWdEVVp3dWM2V3M3ZUQycWxWdWFKNnJyMEFkRGhWSzBldjh0MjhGT0d5elNibHpzMGtuY3ZSejE5WE4tbjQwbk1rQmlDbFBoUWFoWlEtRFNiSUtWclhnSkVUOExRWGJBSWVNV3oyS0RScmNJZ2tBT19PRG5FZWtHOThNNEZLbm9OYkRBSUt1OXA3RnFmMDJuMV9TQkU0NlgxcEd4Uy1BNnl5eW5ReDJWZ2pkaUcxclF1MzIzN2dxbkFKQ2kxeHJnY3BDSHfSAfsBQVVfeXFMTkRLcGp3WUwydGtGYnpyelRQd1F0WGstbk9BUDZmdGV3TVBVWVlaLUtXdGN3RTl3SzkzQmRvZ1BxNy1WZWZJaWZQWkF1RVlEQUVNXzlCS2diTHlWVG5HLXZYX0lHU2xkTGw2QkplYVRldGNXTjA3Umwzc2RZQ01MUUZoMldDUGc0b3Q0WWtwTmdwZUtrc3Bkb0hWWUZMTV9POXNHNVpBM0VXNTY5VW9jd0tMS3dtY3BtVkNnaE8xOXBReUFyR2p6U3R2T3B1R3FfakxwNzU2WWppU21yWm82MUxvRGdySHIzTTVxY3V4REVPQTRJeW55NHY4ZXc?oc=5",
-          "publisher": "The Economic Times",
-          "published_at": "2026-11-03T11:38:44+05:00",
-          "topic": "economy"
-        },
-        {
-          "id": "073a9c411b7cd4de",
-          "title": "ETMarkets Smart Talk | Bond markets have priced in nearly four rate hikes. Where should investors invest n",
-          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQd3ZvaFI4YlBjRW1kekJ1RVRFVGZhLUl2enBmcFFCdEk4YzdrTGhIcXRXR1RwOFZWTmV4VmxmWHJmVms1c25iYVpCRGNUR3Bzc0JVaFFwa0xPb0FRbzc2VGpTeW9nZnFSTnYxZkxMa0NqejZObkRtVXpHTkNwZUVKcWZuQU5DcVV6WVZCaE1GMGdqaW43YzZNNHprbkVmZGFja2JvODhDVFhfSkN4a0FWOGhkSHdPeDlhTHFxbWR2UEIyYzc1NjFORkdLcUZrZFp4Nm9kcEZLNF9wc0RSeFZkQUZLU2xhUjZNZXJHa0dvRE1vbk1xYjZrbUdjRFpzMklWTE1R0gGIAkFVX3lxTE8za0hrZ2tXbHdxZDlaakR6ZzhZX3Q5cDFWdUo4N1FENldhUkpQdUd4N2liQmhYaWlqbVB6NVBMb28tSFhuNGx6VUhicjU4WUdyTWMzaXp3N3lHcnZVdVhSQmYzMlVUY2dqc1E5bjBwWjQyQ3MxVlkyb0R6MWdSTkJDVElHSXkwdnVqNWsyUm02MWtvbGFqZUtBczlZc2hFcVNYVzRCQUpTRms3X3lyeFkxX2tDWGZuY3hBMW9vTW9QRHlINXlqTktNSFpsS2x3QzBBX1Q2dlpSdkVreGR1Q0NWQWRpaDZKRFo3LVV2TkVnSVhTRjN0M0tBdk5kZjNBTDBkLV8zUWVvMw?oc=5",
-          "publisher": "The Economic Times",
-          "published_at": "2026-11-03T08:19:24+05:00",
-          "topic": "economy"
-        },
-        {
-          "id": "9b557e83d296b5cc",
-          "title": "From grains to chicken and milk, India faces prolonged food inflation",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZXFXc0xXWFR4NmlfVER5MjBYN0g0WmlQR3RLZVRrd1c1eURIMjh0Qm5fZFdPT21qeVZoTkdFVmxtR1R6NGZVRlhseDFqYW5YYjM2NmlwVnFGUERQRnFzcENrTWJ3c1VSQ21wNEVDTXhrZnFxRDJfYmpad1AwcDBfNlo2VEEzSWxyS0duSWJIdWE3UDI5ZlpTSl9WSlZNbzdaMFlzeERrT2FmOWU2QUxfRUR2RC1QQQ?oc=5",
-          "publisher": "Profit by Pakistan Today",
-          "published_at": "2026-11-03T14:15:02+05:00",
-          "topic": "economy"
-        }
-      ],
-      "fetched_at": "2026-11-04T21:16:22.884292+05:00"
-    },
-    {
-      "id": "business-2026-11-04",
-      "topic": "business",
-      "date": "2026-11-04",
-      "title": "Business news briefing · 2026-11-04",
-      "context": "Company and industry developments can affect supply, stock availability and competition. Compare dated supplier offers before making a purchase decision.",
-      "headlines": [
-        {
-          "id": "dea29b95921dcfa6",
-          "title": "MCB Competitors - MCB Bank Ltd",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE95SGxjX0tDVUluYi1ZVmNhRlJoTEUzRXlBcmhVZHhqRUFYU3VLOVZTVVMwbHFfYVRfUTIwV25VMVBRZEk1UUh1T3kwRFdqd01uZlVhT0xRU3ZoWFE2?oc=5",
-          "publisher": "Investify",
-          "published_at": "2026-11-04T17:33:05+05:00",
-          "topic": "business"
-        },
-        {
-          "id": "8624ded01d081d6c",
-          "title": "Pakistan Completes First-Ever SPAC Transaction as Ningbo Green Light Energy Joins PSX Main Board",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZWpnd1ZTTEhDQXQyWGZGWFYtRktSZlQya3Z4bjh5M1p4TmUwWnpmZmhPZGZqV250dHc3dFdpWU1LVnJXcmZhNjZBbEgtRl9FcVg0WFFFd2lBZHNaRmRvbXVwRnM2eENFQkRxTFN0aHdDUHBJVXV2NnBJTG9qNXBMeDNsVUJEVG1RT1JfZEtyLXFKS3hIV2hpLXhWN1NYOTJDeVRieHdZdXp1QjNlenlEQ25CWTBnRTI3dE1Yc0J3VUtJaXFxM092Rg?oc=5",
-          "publisher": "Energy Update",
-          "published_at": "2026-11-04T13:42:55+05:00",
-          "topic": "business"
-        },
-        {
-          "id": "365f94fc637865d6",
-          "title": "The circus",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE40TUdhNk1JVk9ENlo5bG84NFY0THMya1lhdDJ3Vm5GbDVfOXg2cXhxNTB1bWk2SUpHNHlHSlhFb1VUamNaTnJVMU5XdDl6T1Q2OVFkT24ySEx1LTFUZ0lF0gFWQVVfeXFMTkx2TFlnejQ3bGhMT2RvMTZrOEx4U09hNzJxOGtSNUhTQmpCZ1d6eFBCUHRnWmxEQ2tTdDQ4TjdiQmNuS19LT2llZHJ5Ykh4MEJZZEZYcGc?oc=5",
-          "publisher": "Business Recorder",
-          "published_at": "2026-11-04T05:25:11+05:00",
-          "topic": "business"
-        },
-        {
-          "id": "adbd55dbd5f52aaf",
-          "title": "Pakistan calls for better data to unlock trade opportunities among OIC nations",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOXFsSlpxQXpkZDZodjJ5QlhqZUpxRHZIcUsyMjRRb2d5c1ljVEF5MkpkSHNoeWFVNHdKelU5SjlFNjQtMWFfaTJtbE1IUE9OR2Q5aHpFdWpjTTdjTTNaT2dOTl95ckV1THE0OC0tUUVaejNYX2ZxY09VZkhCeHFodHVrdEJWLVRjenhHNWxDeG9tR3RtVWxkTlZHYlhObDE3QVRiS3E1WmNkcE5hazBaa080N3BZSm1HY0NJ?oc=5",
-          "publisher": "Arab News PK",
-          "published_at": "2026-11-04T19:44:33+05:00",
-          "topic": "business"
-        },
-        {
-          "id": "433f91565c086864",
-          "title": "QUICE Company Announcements - Quice Food Industries Ltd",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9kbVdUa2VibVhaM1llLUZBaXlQRzNaWU5SVHlRTlh1eEJSMjEwNFc2UHlRaExFdzFvUm1iel9oTEdudjdQVTBXMnZfQU5DV1hKbTc4cVlrUjlqaUpWTFpYZlFn?oc=5",
-          "publisher": "Investify",
-          "published_at": "2026-11-04T08:48:51+05:00",
-          "topic": "business"
-        },
-        {
-          "id": "413dd123b6909aa9",
-          "title": "Pakistan BRICS Membership Could Strengthen Its Strategic Ties with China",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBoTTk3OHFqZnpod0ZBNXBoQzRkZHFybExNYkpiUU1MQWlPRDN5UTlOanJSVHB6ZmtrTDA0SlA2T3QxS256dXNwSkVFT194R0ZsZEZJakdIc3pydTZfdzBEbA?oc=5",
-          "publisher": "The Daily CPEC",
-          "published_at": "2026-11-04T19:44:52+05:00",
-          "topic": "business"
-        },
-        {
-          "id": "52186befddb36c5f",
-          "title": "HBL expects investment yields to rise as floating-rate securities reprice",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOU1cyMks5ZDFtWXAtYUJsV0ZmcjZORG5kdER3NkNDU2RpUzlzQTE4akYzRXlWanhJdmZCb0xDWVV4MEJielVxeXJaQ0pvNGVHdlljYURLTWtLVUhtMDU3WUNyYVM0QndibTBIaE1kNThRN3lVRGcyaXF0aDA2V0k1UkgzRkdBcUcwRUFhakVWbS11QnZIcWsxUnVSRy05QnVBNTEzbmdIRG05MUJKV19PUmxmVdIBVkFVX3lxTFBHZGlBbmpVYUhxX3A4VU01X19NUXhTbzk3ckdsSDdQWjhMYnhoZ0FWZlRoVlZ2OHhkRW80Y2R4RzkzV09BWHJMcjVlR25yRUEzazFRUjFn?oc=5",
-          "publisher": "Business Recorder",
-          "published_at": "2026-11-04T17:17:10+05:00",
-          "topic": "business"
-        },
-        {
-          "id": "7ffa3b94458f3a1f",
-          "title": "UAE investors invited into eight sectors",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcFEzX2JaQzZENnF0d2FpOFMtMHFtTWhWemR3MHlGM2JCcGVSNFoxckk3bTZxVzZ3SHpOUlowSWQzcnJXbVdBZUMtMlJUWkEyakdJdXRDR2RxODJUQ3NORG9zUkt2RlVaaXZOVXZfZVZqTWJVdkpEaG9sZTBjZ0xVelp5TGZnQVMxM3lz?oc=5",
-          "publisher": "Investify",
-          "published_at": "2026-11-04T02:08:51+05:00",
-          "topic": "business"
-        }
-      ],
-      "fetched_at": "2026-11-04T21:16:22.884292+05:00"
     }
   ]
 }
