@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-04T09:14:29.928975+05:00",
-  "quotes": 17804,
+  "checked_at": "2026-12-04T18:48:43.161393+05:00",
+  "quotes": 17810,
   "checks": [
     {
       "store": "Chase Value",
@@ -65,8 +65,8 @@
     {
       "store": "Foodpanda / Kifayah",
       "url": "https://www.foodpanda.pk/shop/a036/kifayah-supermarket-pechs",
-      "status": "no verified quotes",
-      "offers": 0
+      "status": "parsed",
+      "offers": 90
     },
     {
       "store": "OLX",
