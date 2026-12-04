@@ -53,7 +53,7 @@
     {
       "url": "https://priceoye.pk/mobiles/vivo?page=1",
       "status": "parsed",
-      "observed_offers": 14
+      "observed_offers": 15
     },
     {
       "url": "https://priceoye.pk/mobiles/vivo?page=2",
@@ -258,7 +258,7 @@
     {
       "url": "https://priceoye.pk/trimmers-shavers?page=3",
       "status": "parsed",
-      "observed_offers": 36
+      "observed_offers": 35
     },
     {
       "url": "https://priceoye.pk/speakers?page=1",
