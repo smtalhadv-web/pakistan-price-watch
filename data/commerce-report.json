@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-04",
-  "observed_offers": 2481,
+  "checked_at": "2026-12-05",
+  "observed_offers": 2482,
   "sources": [
     {
       "url": "https://www.zahcomputers.pk/shop/",
@@ -258,7 +258,7 @@
     {
       "url": "https://priceoye.pk/trimmers-shavers?page=3",
       "status": "parsed",
-      "observed_offers": 35
+      "observed_offers": 36
     },
     {
       "url": "https://priceoye.pk/speakers?page=1",
