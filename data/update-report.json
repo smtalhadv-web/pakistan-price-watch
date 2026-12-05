@@ -6,15 +6,15 @@
     ],
     [
       "forex",
-      114638
+      114647
     ],
     [
       "gold",
-      114757
+      114952
     ],
     [
       "silver",
-      134912
+      134877
     ],
     [
       "pso-history",
@@ -50,14 +50,14 @@
     ],
     [
       "appliances",
-      777731
+      772911
     ],
     [
       "pbs",
       346038
     ]
   ],
-  "checked_at": "2026-12-05T16:17:55.159339+00:00",
+  "checked_at": "2026-12-05T22:25:56.239793+00:00",
   "sources": [
     {
       "source": "PSO dated fuel archive",
@@ -115,7 +115,7 @@
       "new_records": 0
     }
   ],
-  "quotes": 6125,
+  "quotes": 6126,
   "manual_queue": [
     "Verify new image rates before transcribing; source sheets refresh automatically",
     "Unsupported sources retain their dated quotes"
