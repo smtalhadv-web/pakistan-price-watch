@@ -1,18 +1,18 @@
 {
-  "checked_at": "2026-12-05T09:14:54.030201+05:00",
-  "quotes": 17963,
+  "checked_at": "2026-12-05T17:23:58.255863+05:00",
+  "quotes": 18342,
   "checks": [
     {
       "store": "Chase Value",
       "url": "https://chasevalue.pk/products.json?limit=100&page=1",
       "status": "parsed",
-      "offers": 796
+      "offers": 353
     },
     {
       "store": "Chase Value",
       "url": "https://chasevalue.pk/products.json?limit=100&page=2",
       "status": "parsed",
-      "offers": 602
+      "offers": 769
     },
     {
       "store": "Naheed",
@@ -36,7 +36,7 @@
       "store": "Naheed",
       "url": "https://www.naheed.pk/groceries-pets/baking-cooking/rice",
       "status": "parsed",
-      "offers": 23
+      "offers": 24
     },
     {
       "store": "Naheed",

@@ -10,15 +10,15 @@
     ],
     [
       "gold",
-      114931
+      114763
     ],
     [
       "silver",
-      134882
+      134881
     ],
     [
       "pso-history",
-      231480
+      231477
     ],
     [
       "samsung",
@@ -50,14 +50,14 @@
     ],
     [
       "appliances",
-      800802
+      784813
     ],
     [
       "pbs",
       346038
     ]
   ],
-  "checked_at": "2026-12-05T04:14:39.780747+00:00",
+  "checked_at": "2026-12-05T12:23:46.849599+00:00",
   "sources": [
     {
       "source": "PSO dated fuel archive",
@@ -79,7 +79,7 @@
     {
       "source": "PriceOye published listings",
       "status": "parsed",
-      "observed_records": 140,
+      "observed_records": 143,
       "new_records": 0
     },
     {
@@ -97,7 +97,7 @@
     {
       "source": "Additional mobile, laptop, watch and audio listings",
       "status": "parsed",
-      "new_records": 0
+      "new_records": 1
     },
     {
       "source": "Furniture and power-tool variant listings",
@@ -115,7 +115,7 @@
       "new_records": 0
     }
   ],
-  "quotes": 6114,
+  "quotes": 6124,
   "manual_queue": [
     "Verify new image rates before transcribing; source sheets refresh automatically",
     "Unsupported sources retain their dated quotes"
