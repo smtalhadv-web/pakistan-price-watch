@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-05T03:40:15.123764+05:00",
+  "checked_at": "2026-12-05T09:14:54.030201+05:00",
   "quotes": 17963,
   "checks": [
     {
@@ -36,7 +36,7 @@
       "store": "Naheed",
       "url": "https://www.naheed.pk/groceries-pets/baking-cooking/rice",
       "status": "parsed",
-      "offers": 24
+      "offers": 23
     },
     {
       "store": "Naheed",
@@ -60,7 +60,7 @@
       "store": "Metro",
       "url": "https://metro-online.pk/",
       "status": "parsed",
-      "offers": 210
+      "offers": 208
     },
     {
       "store": "Foodpanda / Kifayah",
