@@ -1,13 +1,13 @@
 {
-  "checked_at": "2026-12-06T17:21:05.634471+05:00",
+  "checked_at": "2026-12-06T21:19:19.314433+05:00",
   "checks": [
     {
-      "topic": "trade",
-      "status": "failed — previous dated posts retained",
-      "reason": "HTTP Error 429: Too Many Requests"
+      "topic": "economy",
+      "status": "updated",
+      "headlines": 8
     },
     {
-      "topic": "economy",
+      "topic": "trade",
       "status": "updated",
       "headlines": 8
     },
@@ -26,59 +26,27 @@
       "context": "Trade and customs developments can affect landed costs and delivery times. Check the original notification, effective date and product classification before applying a reported change to an item.",
       "headlines": [
         {
-          "id": "d0650e74b86aeafd",
-          "title": "Analysis: Policy missteps, import delays fuel wheat crisis",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5FVlFpVWF0WnIyaXJxSS1pQ0NMQ0VtTjUxMXgtTlROdThlelprM1I0YlNnUjA1Um1rLXpvVllRSHFxZkVlcG52Ug?oc=5",
-          "publisher": "Dawn",
-          "published_at": "2026-12-06T07:54:06+05:00",
+          "id": "4370fd6b9bac5b34",
+          "title": "Pakistan eyes up to $600 million in exports as Japanese giant among 15 firms expand portfolio",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdnNvOUFlWFVGeWFOTUQ0REVLTF9IZTdTZElxNXdabU5FSnVJeGQ0akpQOFdMZ2RaX3FiSWNQeDNXOTk1Q3c1dHdwRDY1LUgwbjM2RFJIZE0zWDRYTUszbkthLXZGSDcyWnBLazZoTzV4ZGljTzBIR1VXeVZfV2RMUER5NWI4QmFaMnBtZG5KeWNTTVBBekZNX3lXOElUWVdtMU1pNmR4VzN1UTJtX1NPYTFoSzY2ZDlaRUFtRE15UEZ4WFBPQnFOYUVpY3VYdw?oc=5",
+          "publisher": "Arab News PK",
+          "published_at": "2026-12-06T09:30:43+05:00",
           "topic": "trade"
         },
         {
-          "id": "48efd0863df00127",
-          "title": "Government leaves 18 of 57 Chemical import responses pending",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcVpKN21FMXlMMWlVMDJUSm51cVFod0VHMW5nU0g0R3VSanFQUFQzeGtyY2NTU2NVVW5YbUJHM0RYUXQxbmJrTnFxS3hOMFhsS181X2g3UTB4V3J4MGxHQU9LWUlnanp0NVpJUXZaQnFlR25oSWdvVFdnNlY0WGQ4ZUt0cTRlODMtRzhNcllVY2lSUlVZNjR6a1ZkQkE?oc=5",
-          "publisher": "Minute Mirror",
-          "published_at": "2026-12-05T20:21:05+05:00",
+          "id": "ed5ac01a3e03d935",
+          "title": "Iranian Imports From Afghanistan Rise by Around 850 Percent",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1rbDhCemNBMld5a2hTRDl0ZkVSSlNrRG1NeUtyUXZRdnJrZ0dDQ2FsV05fLTZMMFA4YlZrLVRZT1AxWmF2STBLLVFhazYtQlVMSkE?oc=5",
+          "publisher": "TOLOnews",
+          "published_at": "2026-12-05T00:42:36+05:00",
           "topic": "trade"
         },
         {
-          "id": "8cec3aeb9761636e",
-          "title": "Wheat Price UA FCA, 4 Dec 2026: EUR 0.14/kg FCA",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSmpWTGJDcVdXU29zdTY4b21IS2JLeUZpcU53ckZ3dDVGaDRzeHlSWWR5bEcxTEJfSTRwNVlfUVdYcGp2NXFRY3pvU2VZUGxLdHBUUVNIcFZ6YTFZWTdySHNGQ2Zfd1MxbFFOS1pTNi1XYTdhaW1KR0FKWWpQMDVILVA1Q3hrSEN1NTZ6aw?oc=5",
-          "publisher": "CMB News",
-          "published_at": "2026-12-04T11:19:57+05:00",
-          "topic": "trade"
-        },
-        {
-          "id": "074beb12e329d867",
-          "title": "Pakistan receives initial offers in its 1.5 mln tons wheat import tender",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSXJBUnJRNENYSmxrNXFVQmNpUEQwQ2VPdktiYjBvVjh2NWVKcTRMVGFnYlBTX2tXMU9PN1BZLVZqSUduaWVZOWpqYkppRlJSS1h1ZkttNUg5NzAyeXdSN1FsM2I3VXlyMTFpUXZqa0luZ1Vfc0JKLVZBVnRoSUxfQlRMNk5NM1pqOW1iX1J6ckRheTRyd0hSOUVJSFNTcVpnYkxlSGhzZ20zTnBq?oc=5",
-          "publisher": "УкрАгроКонсалт",
-          "published_at": "2026-12-04T17:20:38+05:00",
-          "topic": "trade"
-        },
-        {
-          "id": "26426b482fbbe693",
-          "title": "Viet Nam, Pakistan strengthen business connectivity, promote trade and tourism cooperation",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZjNiR1gwWGlJNmFkS3NUcEYxY3NyZUlKenBoQTF1eFJJVTc4RFVrSU5ydjVuN0xOR3pwX3hWNENQX2dLTmVXMHpqSzRkNjZjSmtLVGRuNldkaE1PM09PZmJuUGtzd05ZZFREeGFXX3ItZUhqcExuQTI5MndaQVp4dlNiQkFJZ3o2elhQdFd6ZXpQeWFMTEhXbllSeE9kajdrVzBWejBESkQyMVVUaE1GQ1U0cVRqZVJENFFUTy1USUNqem5n?oc=5",
-          "publisher": "Nhan Dan Online",
-          "published_at": "2026-12-04T09:20:43+05:00",
-          "topic": "trade"
-        },
-        {
-          "id": "b65284adb9ee294b",
-          "title": "Eliminate paratariffs to enhance export competitiveness",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQLTh1dzVSVkZPb3FaYmRLUnFSNFpQU1dfOW14R1dTelVKdkN5bkxsVThPQ25kUWdLTldaYU9ZRDlsazlBUUNqVGVTMXhGdTJRREU3WmJmTGhxYUtBZ3ZtS3NpQ1o0aTBHTV8xMEJiaVh5Q3pFTy1SbmZfVnpTMld1QjYzbi1ZODdzbDRHNHUxZENmb2ZmdDd1YVhwMExVbjBEQjRIZTdSU2FFNGtodVNBUGNfeGNNa2pHVGfSAcYBQVVfeXFMUE1UUXprSVFYbEpTbkp0Z3lHTzhwV1V5bWJrR0xNRjl3RnI5WnJZcVVsZHlGSmJqQVNxUFVCV2QyU3RSOElDYVZxMUN0TFN0bTFsVXR0Z2NEdFRzOFlCeXQxMVdXOXNTY0l5T2VST19CejJMMTZOV2dzRHR3N0g3SE0yME5oTGxfQkt0ZUFBenQ5Yi15aWJDVTVhY3h3YjJhLWpiRTdJLW9hQ25CRnN6TXpKQ20xYTRPb1JUQ0FKVU5oRU9hUU9R?oc=5",
+          "id": "e11003535ccb210d",
+          "title": "Eliminate para-tariffs to enhance export competitiveness",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMXZpbUZVMEJpazl0Y09FRjFjZjVWVUpUR2J2OEI1WGY3clFPQlpSNGlqRGpBUEFWbkdGaTdmcV9mZ0xmTDNIWGJoNUtQMUNudV9Zek5zY2ZqdExSdnN1Q1ZJSDlxaS1DQzgzN29YeUxXaU5xQnZQdHZoUTJDa2d2OGNjZFBxZ3NuaWVraWlaSG14eG82ak9SYy16UHdaUkdN?oc=5",
           "publisher": "The Financial Express",
-          "published_at": "2026-12-04T23:43:29+05:00",
-          "topic": "trade"
-        },
-        {
-          "id": "8df917367a57386a",
-          "title": "US trade deal may leave Indian textile exporters less competitive than 52 economies: GTRI",
-          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQVko3REZkS2o5QVZRMmRGTE9TWFRtYlBmRUlJT0xBbHdWajVHZmR4d3F0R1V5VG1lOE1MZUxGRzlsNEI0dGN0b3hDUTJXaWZ0aWU0dDZVeFlZOXBoUkdRUDVMSml2cUd4MDRUbXk2MjhnREI0WnBQMno4YWZZUy1yQUNFRjI1SzJWRFFRUWJwWkRFLXZpQnhJRDdmeXFHdlV3THlraHRMdzVNbENaNk9SOGhZN1k1LW43ZmRFdEs0YXRZQklIYS1zLWxXSkxFTjFCTjBTQkFBQ3h4X0hlZE1TS2NyNFZ2YUwzNUZfUmUza0JFWU9kZ0HSAfsBQVVfeXFMT2o4VDNObU9BM1NvMGJESDZZQjExcl95b2NJVWp1SU5pLTRQM0lwdEhVQnlpc2RDbUJodUl6UFNET3loTjhTVG5LZkJUMkJndWRhOFFKSXhQbWZQUHJHeVhwRzJyMlFkTkgwNFdNdlNlYmlXb0hQWnROWTRrUXZ4SnNKWWlSWU5FbmxCM3RkenVjOGVjaTNDUFE2Q3ctc2piLTdwbkd3MkVGNnU2MVVKdlpKWl9CZW1idE1CTW5KcjJEUHZrUUZuVWlBbDdxTUNhTkNtY2RCTUY5MENuX1F1Y1c4ZVloWXQ0Zm5WeU5IOUtDQ0Nvem9QbmR3X3c?oc=5",
-          "publisher": "ET Manufacturing",
-          "published_at": "2026-12-04T13:00:00+05:00",
+          "published_at": "2026-12-05T11:59:12+05:00",
           "topic": "trade"
         },
         {
@@ -88,9 +56,41 @@
           "publisher": "DHL",
           "published_at": "2026-12-05T14:42:48+05:00",
           "topic": "trade"
+        },
+        {
+          "id": "84d1b36d14a9e472",
+          "title": "Import Beef Prices Mixed: Australia/NZ Weak, South America Firm - News and Statistics",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1CeFJhRTl0R1pQVmRid1hOTzY1M1l3MmFjRk55RmR2SG01cXhZc0x6N3gzSjlpM0pZMWpHcXhsU1R3cEU5Yy16QVRMQ1draXhxcENsTldnQl9QZlc4WWJQWVpNN0Vuc3BhTUs0LTBCcmd6bEc1aHZVOGsxTQ?oc=5",
+          "publisher": "IndexBox",
+          "published_at": "2026-12-05T00:50:25+05:00",
+          "topic": "trade"
+        },
+        {
+          "id": "21dd76ecf3bd86af",
+          "title": "Solar industry seeks review of import duties, battery quality standards",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZU9ONHo1d1Rvb3lOZHlPNldrNnFiZm1Jck1aT3VXMXhPbUxoQkNwRTVTODRCamNQN0YzMnF3NjloRU91ZWhoakZKY251NnZKTTdYLV9tWFhVRFVGVEFXZkwwVVNqN1Y3N2k5aDlXRHAwbVNqdTUzYVhfMzZJLUtTeWdrR0JMbl9tRHpqYy1ERzJ1SUNHT0VmVnBhNmVBT0NHNkdIVzZwa1cyX3l3Z051SllzZWtRTms5?oc=5",
+          "publisher": "Profit by Pakistan Today",
+          "published_at": "2026-12-06T17:24:09+05:00",
+          "topic": "trade"
+        },
+        {
+          "id": "53ab4efd318cafaa",
+          "title": "PSA urges govt to review solar import duties",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE41LXBENjE3QVlON2ZuUGtBVjJZZTV2ODdNbzM2QWpWVzNqYmRpMFFXOFNPZ2RxUDNmQ2M1bVpRR0FRSDlrbThzRE1aOFQtVTlo0gFWQVVfeXFMUGZFSnI3NmQ5LU9ySzBnS2UxMll0REJOVDZLVHRQVUE3MHpPVTl2c0VUcGJDc0hReEUtbGxjREVFb1dLeF9NZlh2YTRtd2NURnJBSVZuQWc?oc=5",
+          "publisher": "Business Recorder",
+          "published_at": "2026-12-06T03:58:15+05:00",
+          "topic": "trade"
+        },
+        {
+          "id": "a613215275aa496e",
+          "title": "What Pakistan's Trade Deficit Is, Why It Buys Twice What It Sells, and How the Gap Is Paid For",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZmIyRlVhaGxoNkhmc2k5M1Q1RHQ0Q0F3eTYwQUEyWmI3UXdvaWJmSUM2OGh6dUlzQXZSMFIwVlNhR3JkT2w5eHdDWTlJYzFUWmxTRS1HRmprVFAzQWNzUlVLZmw3cUZuV3VRaGZ3Nkd2N2Zla3JqN3NmMkN1RmdNSVZTNVZWNWp5VlY2Sk81VmIwam9BUFFyTEdNaHk1YUdDeUtTV3Z2OWxtRlZmMFE?oc=5",
+          "publisher": "UrduPoint",
+          "published_at": "2026-12-05T01:40:18+05:00",
+          "topic": "trade"
         }
       ],
-      "fetched_at": "2026-12-06T09:18:41.778259+05:00"
+      "fetched_at": "2026-12-06T21:19:19.314433+05:00"
     },
     {
       "id": "economy-2026-12-06",
@@ -124,14 +124,6 @@
           "topic": "economy"
         },
         {
-          "id": "7298a01ce9fde997",
-          "title": "Signals from RBI: Buoyant economy, stubborn inflation",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPM0piMUpGcEE4U0dPcUdhMEpYb1UzMEpRbXFValNVUk9SbTlWdnAwNGo3Y3h2ZHBVT0xZMzFZdWRmZm9TUnVObldrcFRMdmc3OUVGZ016dWxmWk55aG1udVp4V0hWRElKRzVXRzR2Y3FPWVVBRkZyR3AzLWhUSFlqVGo4ZVQwQmI2QmtGR1E0bTcwY3dlcmJUWGw2LUtvbGJiSDZhY3VqUWNQa0NwcUVJc005TVNSYXd1ZUZGX9IBwwFBVV95cUxQcndLaWM0a1BRY1AwbWhPZkVHVUlnUjd0ZE5NYVFha0FObmtfT25yU3BWcXdxbGJjd1hsbHF4SWpjdmM0OGNZQV9hV0E2cWRYWWFmTUdFVHZad2JWbWptZUVWUTRVRmMycFNfcnp5bmpnMWdVdEVNTFZOWHRFS0ZMQ3MxMHFHcjNWNndDelhzdFRrVzF2Z1pPLXFsRUpfVUJNcThIdUszM2ZhbDBERFd6ejBuak13OWxDM1JLYnhrMEJtNlE?oc=5",
-          "publisher": "The Indian Express",
-          "published_at": "2026-12-04T17:53:07+05:00",
-          "topic": "economy"
-        },
-        {
           "id": "da71c641e2f0f5c9",
           "title": "Tighten your belts",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNjcwemZIMXdxUmZsTF9Gc1Q3c1Q5V2RIbVlKQW15TWxxODF6allyT2MzclE1dXR5OUdLZnVTU1pkN2RLUGRCOGZHSm9iRWY1RXRMTUFYZmszZk1ZRDY4Q0NpVV90ZDRKN0RLR0I0V3pnZ0FSb3h0NmppaWk1elFKY1JvczBvTFN4ek1EVFpVN3VnV2tZZG1LUDZmRnlHTnNmbVFELVRTa1_SAa4BQVVfeXFMTnFhbnV5OEZDM0pua3BveFFoNWVuM1UyQ0lGSVd5eEp2dHRmell2aFItXzlLYXpFcnFvdC1iTTZPN0tyZUNNOUVCWm90dHZMVW5XT1IwNU5jV01Edzk4MnoyQ1ZpMUp5blBVel8yUmRxV2dxR2NUSW4wa0pIUWZ5TGFXVE1jZk53dVhkUEVUMHNhdE1ST2pmNnlHWFhEX0theEMyVXlwaFNxZkJ0dnNn?oc=5",
@@ -162,9 +154,17 @@
           "publisher": "Business Recorder",
           "published_at": "2026-12-05T05:10:48+05:00",
           "topic": "economy"
+        },
+        {
+          "id": "de050b6bbd95911d",
+          "title": "How the State Bank's Yearly Profit Reaches the Budget, and Why It Turns July–September Into a Surplus",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYmxlbTJ4dVBhOUFDY29XdkpDS1FKWjBNak1EZUladHN3RFlnazNYb1dWVjhNQmZtTjJJNHNmRE1mVlVUZ2hRSl9aVjd1ejNqT1JMcWdQR29KYkp3TmpLUWdEQmx1R2tFakw4S2VyNVJkR1J5M3lNYTdLQ3RDUUs3dHd6SVpNcFc4VkVJMDdNcG80S1NUaHBidU82R0tjR2h4Tm9iZjJaUjE2T3VCSzRzNXRwWVdVdXM5QUdWVl9fR1BYUmlXZzNDT3Z0aHpubTQ?oc=5",
+          "publisher": "UrduPoint",
+          "published_at": "2026-12-06T20:31:36+05:00",
+          "topic": "economy"
         }
       ],
-      "fetched_at": "2026-12-06T17:21:05.634471+05:00"
+      "fetched_at": "2026-12-06T21:19:19.314433+05:00"
     },
     {
       "id": "business-2026-12-06",
@@ -173,6 +173,22 @@
       "title": "Business news briefing · 2026-12-06",
       "context": "Company and industry developments can affect supply, stock availability and competition. Compare dated supplier offers before making a purchase decision.",
       "headlines": [
+        {
+          "id": "63fb52b88909d012",
+          "title": "Pakistan seeks German investment in critical minerals, expanding trade and education ties",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNXh0d3hZM0Q1bTBzeUVvT3o5SmZuNllmLTd3Q3pCSUVwNnl5a0tueGhTb2lzd2pxVTdfSzF5eWhOU0hsQVlSelJJckcyUHpwbDZINno4MmtiYzNvalhUc1VxSUJMRXFXNWdUeG5VWWNsSE9TQnp1VlF3ZHphLVg2N3Ftd05naUgtUWpCMnU3TkpSeUh5V2VoVXZzNlQzVF82aVJzblZqQ3lmYWMyLUFfUWFnZmZoeGZoNHFpNDViM2YxS2JPbUU4cg?oc=5",
+          "publisher": "Arab News PK",
+          "published_at": "2026-12-06T18:47:09+05:00",
+          "topic": "business"
+        },
+        {
+          "id": "618061dcf19f23b7",
+          "title": "Pakistan seeks to boost trade, investment with Bangladesh: envoy",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9EYkVJVUhTVXNXa0VnUlZ0MzlzNDNDbkNKOVVHbkpBVHk0ZzBIbjFuTWFMSGJLWVMxTXRYWnB3QnF5N0hoandYa1VrTlJYUmV5?oc=5",
+          "publisher": "Bangladesh Sangbad Sangstha (BSS)",
+          "published_at": "2026-12-06T21:03:43+05:00",
+          "topic": "business"
+        },
         {
           "id": "dde32d9ad9c22536",
           "title": "Pakistani entrepreneurs should explore Africa’s growing markets through stronger trade linkages: Naeem Khan",
@@ -190,11 +206,11 @@
           "topic": "business"
         },
         {
-          "id": "b0d300fb2118746c",
-          "title": "Pakistan, China Plan Expanded Digital Infrastructure Investment",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdHI4RWgtZ0VYLVJ1Q1VNZEZhTFV6Umw4THJkbTRER2xpM0I5My11d05ORV92ZkdlZkgzdUY3eW9fWXBQLW8yd1YxU1liTVJQaWlmV3ZHaHNRV2RZdGI4ZGRsajNmQXJ1RFVNVVdPTERna2RzWjUyNnQ0N0VFUkI1MEZQTlNWWHAyTHFCbXZkeW4tU1Bx?oc=5",
-          "publisher": "Digital Pakistan",
-          "published_at": "2026-12-05T13:00:26+05:00",
+          "id": "28c6c1d0f4e8e2f4",
+          "title": "At least eight killed in separatist attack on Pakistan's Reko Diq mine",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSDRkUmY1UEtvel8xeWhsYzI5dXBrSmhYNDJfX1NHXzQ5cHFQV1dNNG94Z2lWaDNJbHZLTk92cGJkX3JtR1hjQjNMdTVfN19POEJDNDVHdDQtNnNRaS15LUZsTnpBMDVMd1hjQmJ5RWxDQzM5aExXaDYySVBMZ3NFNTNxSzZrODdLTkhqOHBrTjdCWWc3TTBXU3ViU0hoTXJfN2tIelRzbWU1LUpHQk0yNDNxeGMzdU5XYkFxS1JlVXBxcVl1a2N6UWpR?oc=5",
+          "publisher": "France 24",
+          "published_at": "2026-12-05T11:12:11+05:00",
           "topic": "business"
         },
         {
@@ -206,19 +222,11 @@
           "topic": "business"
         },
         {
-          "id": "aedeb0def3ca6faa",
-          "title": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOXppRnBoMzlzYUMxWXVmM1puNEJ0VnNlTm9vVWlhUmRMNkU4dDNreV8wZDhFenUxbDJYNWNsc2N0d2xYR3M3ZFo5OUtQOGdvdWFpSHB5Zl9fRVRqQV9Qc3ZDblR2WWlDUkpJaV85QnR0MWZWaU1MUk5XWXJzNm5jczViSUZkYjFqWFFwZFBNZlh2UjBOT29MMEpn?oc=5",
-          "publisher": "The New York Times",
-          "published_at": "2026-12-06T03:08:00+05:00",
-          "topic": "business"
-        },
-        {
-          "id": "28c6c1d0f4e8e2f4",
-          "title": "At least eight killed in separatist attack on Pakistan's Reko Diq mine",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSDRkUmY1UEtvel8xeWhsYzI5dXBrSmhYNDJfX1NHXzQ5cHFQV1dNNG94Z2lWaDNJbHZLTk92cGJkX3JtR1hjQjNMdTVfN19POEJDNDVHdDQtNnNRaS15LUZsTnpBMDVMd1hjQmJ5RWxDQzM5aExXaDYySVBMZ3NFNTNxSzZrODdLTkhqOHBrTjdCWWc3TTBXU3ViU0hoTXJfN2tIelRzbWU1LUpHQk0yNDNxeGMzdU5XYkFxS1JlVXBxcVl1a2N6UWpR?oc=5",
-          "publisher": "France 24",
-          "published_at": "2026-12-05T11:12:11+05:00",
+          "id": "6238c5ab70ad0284",
+          "title": "NATF Company Profile - National Foods Ltd",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE90am5DSlRqVUtKeHBNT3ZITWdOb3QweF9VSGRldDhfSnlnTW5YSkthSTBHYnJ4Y2d2RTBrYXBEUklCY25ETHVFV0ZLN3N4UkxsbGtRT3QtZXY?oc=5",
+          "publisher": "Investify",
+          "published_at": "2026-12-05T13:54:44+05:00",
           "topic": "business"
         },
         {
@@ -228,17 +236,9 @@
           "publisher": "CBC",
           "published_at": "2026-12-05T23:35:46+05:00",
           "topic": "business"
-        },
-        {
-          "id": "6238c5ab70ad0284",
-          "title": "NATF Company Profile - National Foods Ltd",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE90am5DSlRqVUtKeHBNT3ZITWdOb3QweF9VSGRldDhfSnlnTW5YSkthSTBHYnJ4Y2d2RTBrYXBEUklCY25ETHVFV0ZLN3N4UkxsbGtRT3QtZXY?oc=5",
-          "publisher": "Investify",
-          "published_at": "2026-12-05T13:54:44+05:00",
-          "topic": "business"
         }
       ],
-      "fetched_at": "2026-12-06T17:21:05.634471+05:00"
+      "fetched_at": "2026-12-06T21:19:19.314433+05:00"
     },
     {
       "id": "trade-2026-12-05",

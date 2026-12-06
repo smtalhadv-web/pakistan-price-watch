@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-06T17:20:56.316407+05:00",
-  "quotes": 18384,
+  "checked_at": "2026-12-06T21:19:11.644318+05:00",
+  "quotes": 18387,
   "checks": [
     {
       "store": "Chase Value",
@@ -30,7 +30,7 @@
       "store": "Naheed",
       "url": "https://www.naheed.pk/groceries-pets/dairy/milk-dairy-drinks",
       "status": "parsed",
-      "offers": 32
+      "offers": 31
     },
     {
       "store": "Naheed",
@@ -42,7 +42,7 @@
       "store": "Naheed",
       "url": "https://www.naheed.pk/groceries-pets/baking-cooking/flours-meals",
       "status": "parsed",
-      "offers": 31
+      "offers": 32
     },
     {
       "store": "Paklap",
@@ -60,7 +60,7 @@
       "store": "Metro",
       "url": "https://metro-online.pk/",
       "status": "parsed",
-      "offers": 208
+      "offers": 209
     },
     {
       "store": "Foodpanda / Kifayah",

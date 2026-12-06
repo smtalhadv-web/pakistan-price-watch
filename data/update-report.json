@@ -22,11 +22,11 @@
     ],
     [
       "samsung",
-      630587
+      630425
     ],
     [
       "xiaomi",
-      530225
+      530226
     ],
     [
       "vivo",
@@ -50,14 +50,14 @@
     ],
     [
       "appliances",
-      800145
+      790721
     ],
     [
       "pbs",
       346038
     ]
   ],
-  "checked_at": "2026-12-06T12:20:45.008292+00:00",
+  "checked_at": "2026-12-06T16:19:02.864683+00:00",
   "sources": [
     {
       "source": "PSO dated fuel archive",
@@ -79,7 +79,7 @@
     {
       "source": "PriceOye published listings",
       "status": "parsed",
-      "observed_records": 141,
+      "observed_records": 143,
       "new_records": 0
     },
     {
@@ -115,7 +115,7 @@
       "new_records": 0
     }
   ],
-  "quotes": 6127,
+  "quotes": 6128,
   "manual_queue": [
     "Verify new image rates before transcribing; source sheets refresh automatically",
     "Unsupported sources retain their dated quotes"
