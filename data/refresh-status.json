@@ -1,6 +1,6 @@
 {
-  "started_at": "2026-12-05T22:25:50.417875+00:00",
-  "completed_at": "2026-12-05T22:26:15.839260+00:00",
+  "started_at": "2026-12-06T04:18:15.227589+00:00",
+  "completed_at": "2026-12-06T04:18:40.311545+00:00",
   "status": "partial",
   "timezone": "Asia/Karachi",
   "scheduled_times": [
@@ -11,7 +11,7 @@
     {
       "name": "collect.py",
       "status": "completed",
-      "elapsed_seconds": 4.0,
+      "elapsed_seconds": 3.4,
       "detail": ""
     },
     {
@@ -29,31 +29,31 @@
     {
       "name": "expand_fetch.py",
       "status": "completed",
-      "elapsed_seconds": 2.0,
+      "elapsed_seconds": 1.6,
       "detail": ""
     },
     {
       "name": "expand.py",
       "status": "completed",
-      "elapsed_seconds": 1.6,
+      "elapsed_seconds": 1.7,
       "detail": ""
     },
     {
       "name": "commerce.py",
       "status": "completed",
-      "elapsed_seconds": 8.6,
+      "elapsed_seconds": 8.1,
       "detail": ""
     },
     {
       "name": "partner_sources.py",
       "status": "completed",
-      "elapsed_seconds": 4.9,
+      "elapsed_seconds": 6.0,
       "detail": ""
     },
     {
       "name": "extra_sources.py",
       "status": "completed",
-      "elapsed_seconds": 1.8,
+      "elapsed_seconds": 1.7,
       "detail": ""
     }
   ],
@@ -84,7 +84,7 @@
       "url": null,
       "status": "verified",
       "detail": "parsed",
-      "quotes": 144
+      "quotes": 139
     },
     {
       "source": "PBS weekly city prices",
@@ -476,21 +476,21 @@
       "url": "https://priceoye.pk/trimmers-shavers?page=1",
       "status": "verified",
       "detail": "parsed",
-      "quotes": 28
+      "quotes": 23
     },
     {
       "source": "https://priceoye.pk/trimmers-shavers?page=2",
       "url": "https://priceoye.pk/trimmers-shavers?page=2",
       "status": "verified",
       "detail": "parsed",
-      "quotes": 36
+      "quotes": 33
     },
     {
       "source": "https://priceoye.pk/trimmers-shavers?page=3",
       "url": "https://priceoye.pk/trimmers-shavers?page=3",
       "status": "verified",
       "detail": "parsed",
-      "quotes": 36
+      "quotes": 33
     },
     {
       "source": "https://priceoye.pk/speakers?page=1",
@@ -732,8 +732,8 @@
     }
   ],
   "total_quotes": 29219,
-  "verified_quotes": 5010,
-  "changed_prices": 6,
-  "new_quotes": 8,
-  "retained_quotes": 24209
+  "verified_quotes": 5001,
+  "changed_prices": 55,
+  "new_quotes": 0,
+  "retained_quotes": 24218
 }
