@@ -10,11 +10,11 @@
     ],
     [
       "gold",
-      114944
+      114936
     ],
     [
       "silver",
-      134877
+      134873
     ],
     [
       "pso-history",
@@ -50,14 +50,14 @@
     ],
     [
       "appliances",
-      808275
+      800145
     ],
     [
       "pbs",
       346038
     ]
   ],
-  "checked_at": "2026-12-06T04:18:20.490111+00:00",
+  "checked_at": "2026-12-06T12:20:45.008292+00:00",
   "sources": [
     {
       "source": "PSO dated fuel archive",
@@ -79,7 +79,7 @@
     {
       "source": "PriceOye published listings",
       "status": "parsed",
-      "observed_records": 139,
+      "observed_records": 141,
       "new_records": 0
     },
     {

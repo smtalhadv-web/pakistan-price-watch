@@ -1,13 +1,13 @@
 {
-  "checked_at": "2026-12-06T09:18:41.778259+05:00",
+  "checked_at": "2026-12-06T17:21:05.634471+05:00",
   "checks": [
     {
-      "topic": "economy",
-      "status": "updated",
-      "headlines": 8
+      "topic": "trade",
+      "status": "failed — previous dated posts retained",
+      "reason": "HTTP Error 429: Too Many Requests"
     },
     {
-      "topic": "trade",
+      "topic": "economy",
       "status": "updated",
       "headlines": 8
     },
@@ -108,14 +108,6 @@
           "topic": "economy"
         },
         {
-          "id": "2cfd049796c56e7b",
-          "title": "India surprises with outsized hike, stays hawkish as inflation risks grow",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOX1ExVElCOGptSnllTFctYW9FSVMyNVVlS1h2NHBKUThUc1o2YXNsMmtEYjM5RnYzeG5zTHl4SDczbmtMc05yRmR0V2x1UnR6Zy1NMHNpY2tnTG83SXhPMGN5c2phTTYxUTFQLVJsU1libkh1SXZ5M1BnYkpZcEZOQkJPWE11cEpSMnZhRVZjWFlJZVRUbTNEaHgxb2lodWlncGlpSnB1a0ppby10YVJrS1pPSm9RY3Fza2ZUaFhwdlRTNERKM0MyNGhFQ3gyZw?oc=5",
-          "publisher": "Reuters",
-          "published_at": "2026-12-04T09:34:00+05:00",
-          "topic": "economy"
-        },
-        {
           "id": "fce389679466c1d5",
           "title": "Key Pakistan Market Stats and Economic Indicators",
           "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcDR4VGN6RFpGLXVaRmVlb01Ya1o1bnktcnZvUm9fczNIazJRM09OUGtnX0swSTJxY3JXOFBEbDNTemRlb2tTRlM2QXFqeV9tV2JFMzJUUHM0SEhESlhXV19GM3lwSGw3UGEtUjREOGU2Ni10OXZsSFl3czFiNDk0MWU5MVBwYk5ya1NNWE9wS1JhWjFoVnE0?oc=5",
@@ -124,11 +116,11 @@
           "topic": "economy"
         },
         {
-          "id": "da71c641e2f0f5c9",
-          "title": "Tighten your belts",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNjcwemZIMXdxUmZsTF9Gc1Q3c1Q5V2RIbVlKQW15TWxxODF6allyT2MzclE1dXR5OUdLZnVTU1pkN2RLUGRCOGZHSm9iRWY1RXRMTUFYZmszZk1ZRDY4Q0NpVV90ZDRKN0RLR0I0V3pnZ0FSb3h0NmppaWk1elFKY1JvczBvTFN4ek1EVFpVN3VnV2tZZG1LUDZmRnlHTnNmbVFELVRTa1_SAa4BQVVfeXFMTnFhbnV5OEZDM0pua3BveFFoNWVuM1UyQ0lGSVd5eEp2dHRmell2aFItXzlLYXpFcnFvdC1iTTZPN0tyZUNNOUVCWm90dHZMVW5XT1IwNU5jV01Edzk4MnoyQ1ZpMUp5blBVel8yUmRxV2dxR2NUSW4wa0pIUWZ5TGFXVE1jZk53dVhkUEVUMHNhdE1ST2pmNnlHWFhEX0theEMyVXlwaFNxZkJ0dnNn?oc=5",
+          "id": "bd1d7a8a09db28e7",
+          "title": "Dalal Street outlook: Fed's rate decision, FII flows and crude oil prices to shape stock market this week",
+          "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPd3dHUnFTc2tFTGg5d1Y2ZjhUVEdZMklpYkJSVXlHUUVBUXBDdnRlWnhERERYVFJpb29fdUVwYVR2ck5Vb1JheFc1MWtxNWJoNmZEM2hueTZ6dU5lRk9LZXRjbU9rVV9yY0FDcDNVQzc4UWlUU3lLbmdrUXpPMGdKd0hwMjZiWXdkX0VaWVhabll4VWo1MVFhVXNwU2tuQVhmU3RfYjdHZVNKdTd5d0NXMDEwamI1WDZZaUdhcTRQUFZxSHR4ejFJNVlpYm1oMlRsMTZuZFdVNDBzdG56X0NCUUVkM3FIWGhWOEFLSVJHWGZRdDN2MmxLdEVpbXBfS1AtSEJ5dnczcXBLX0d3SDNvcWhWaWI0SkXSAZwCQVVfeXFMTWJsaEk2Tjk2eElvLVlDbVNhTUhnVURIQmx5LTdqelJJSlVQVjRwN056U1hGUURSYlRlOV9oc1djRGw2b1psSC12eUhMRVdlQi1KSG5hZTdXOHJ3N0p3SjZKeENTRW5tVDd3d2ZlNVVKcjZGUXl6RDFXY0JFbklmN25ONURabC1MaVBEaXdLUHpSdTNWbDdZYVMtS25QOVRORjlIYk9LTkl1MzBZMzZvVVQzWGlZQXU4ZWhFZnMxaWZXcUpwN0JqbkJWMWszSmY1aUJCWnZQOHZuU1Frb2VhS1VuUlEtUGRTSlEtbzlHQjZGTVBneVBlMnUwSHZIYVJ4MTlvRVhHQ2xIQnNHVEhUQ0pkSjV5ZlpFbUppQ0o?oc=5",
           "publisher": "The Times of India",
-          "published_at": "2026-12-05T04:30:00+05:00",
+          "published_at": "2026-12-06T14:43:00+05:00",
           "topic": "economy"
         },
         {
@@ -140,11 +132,11 @@
           "topic": "economy"
         },
         {
-          "id": "b385476aab21d626",
-          "title": "RBI hikes repo rate by 50 bps to 6pc amid inflation concerns",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VZUdiQmV3M1A2anRaZmVTd29aR0pFRVA0c3c5c2FiMm9qSzlQanlsYTJNWVBodE5xVmlvckVDZWNzRGx4eE54YWJBT1FzUkRiN2cwb2RqMEt6VnVaQU8tbGJBeWxNQQ?oc=5",
-          "publisher": "Telangana Today",
-          "published_at": "2026-12-04T10:18:02+05:00",
+          "id": "da71c641e2f0f5c9",
+          "title": "Tighten your belts",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNjcwemZIMXdxUmZsTF9Gc1Q3c1Q5V2RIbVlKQW15TWxxODF6allyT2MzclE1dXR5OUdLZnVTU1pkN2RLUGRCOGZHSm9iRWY1RXRMTUFYZmszZk1ZRDY4Q0NpVV90ZDRKN0RLR0I0V3pnZ0FSb3h0NmppaWk1elFKY1JvczBvTFN4ek1EVFpVN3VnV2tZZG1LUDZmRnlHTnNmbVFELVRTa1_SAa4BQVVfeXFMTnFhbnV5OEZDM0pua3BveFFoNWVuM1UyQ0lGSVd5eEp2dHRmell2aFItXzlLYXpFcnFvdC1iTTZPN0tyZUNNOUVCWm90dHZMVW5XT1IwNU5jV01Edzk4MnoyQ1ZpMUp5blBVel8yUmRxV2dxR2NUSW4wa0pIUWZ5TGFXVE1jZk53dVhkUEVUMHNhdE1ST2pmNnlHWFhEX0theEMyVXlwaFNxZkJ0dnNn?oc=5",
+          "publisher": "The Times of India",
+          "published_at": "2026-12-05T04:30:00+05:00",
           "topic": "economy"
         },
         {
@@ -156,15 +148,23 @@
           "topic": "economy"
         },
         {
-          "id": "16729b51c2bd9bf4",
-          "title": "RBI's next rate move: Five future numbers Malhotra will watch out for",
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOQ0hnUEtnbENjU1FxRTJvV2hza2pING41d0szV1lPS2lQOUltTEdpaTZwQ1NYVmpJazBlbWxGUkFuWlZ3Nzg0dVZlTXo3VXVJdFVQZWg4bXd5cWF4NmJqMEd0bGFTQXZMYWdWYjNqbUo2Y1BfVXR4SmRvSThZeVk3emQ3aTF3RGhpWHNOTkJkUF9KZnRfMzRxd2dHdUhycjJjTEZnYTVxa25OeXBXcFpyTDRlME9FNDFxSE4tak84VmRuOHhlQnpYdlJXd2JjMnlRN0x6WXpQZFhzTjVqYk9zc21GM3YySEJOeExzeFN6Yw?oc=5",
-          "publisher": "The Economic Times",
-          "published_at": "2026-12-04T13:18:24+05:00",
+          "id": "5957f565d1d3f4a4",
+          "title": "What Core Inflation Is, and Why Pakistan's Sits Well Below the Headline Figure",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZDNnT2VmdHMzTm9UQVNhaDhxTURHbTdNOC1wU2FuZzB0eDkwNWMxZjdoQWt5VHlBOHhmT0pLREw0V2R2OE1QbS1NYUxBeUd3M0RmUDFjbk5LNWtuZWtpMW00N1RUMEVSQ21MM0VQVnVHR3RYZG5GUnZpZExRMHFoTUhDWWtpTUc5N2gzaDBpVFIxU1Q2ZTVWWllnRXZMQW9LUDRfMnNJZWxUYUxNWWpnNA?oc=5",
+          "publisher": "UrduPoint",
+          "published_at": "2026-12-06T13:37:09+05:00",
+          "topic": "economy"
+        },
+        {
+          "id": "3bce264aaf742093",
+          "title": "SCB Market Outlook: Opportunities, risks shaping investment landscape taken up",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBJSkU3TERkcC1jdkJtV2l3NGl5RmZrbHBHaGxMeUxXaVlTb2JNTmQ0LUFBNUFuMW11ZnlMN0xDcnVNQWhmV09mWWRSelduWmxN0gFWQVVfeXFMTVlrTTdkdVl0SDdJOUlQZjU0VzUwR3dFdWF5Z1dKZm5DSWVQcHd3Tjdva21NU0Nyd0VXbnBOZEh4cklvN0VaS1ZTRmFUMHlDQlhfT2IwNlE?oc=5",
+          "publisher": "Business Recorder",
+          "published_at": "2026-12-05T05:10:48+05:00",
           "topic": "economy"
         }
       ],
-      "fetched_at": "2026-12-06T09:18:41.778259+05:00"
+      "fetched_at": "2026-12-06T17:21:05.634471+05:00"
     },
     {
       "id": "business-2026-12-06",
@@ -174,27 +174,19 @@
       "context": "Company and industry developments can affect supply, stock availability and competition. Compare dated supplier offers before making a purchase decision.",
       "headlines": [
         {
-          "id": "24d3afbddebef7d8",
-          "title": "The Missing Capital: Why Businesses Struggle To Grow",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVEtGYXIzZWdZTzh3bl93YkVrMDFNN29SSWNKalg4cDFlcXYwMGNNTXFjZjFKLUl6b1ZXT3lHSUlxSFdCaHE3TmFwbTlvTVJyS1ZVRG5aZmN2YVVWVDFSUUFTdEFJZHY1V0RpM1JUUVBvTEVnNm9jSjA2QlMzSXkwb2NaaDVoT0l2YlRn?oc=5",
-          "publisher": "The Friday Times",
-          "published_at": "2026-12-04T18:18:00+05:00",
+          "id": "dde32d9ad9c22536",
+          "title": "Pakistani entrepreneurs should explore Africa’s growing markets through stronger trade linkages: Naeem Khan",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTmltRk02OF9nQUxMbDluVmdDSFdfOWtzSXRzVXBQN3UzYXFsSmRWOFRhZU9qNC1JMi1CS2s4SW04WnBJNnBmYXRtS1dxdE5VSmxuLWx0ZXRpcU1WQ2ctNXJmRHhYNmktQjhKUlNMYlhQNnpqYXJWQkhZQlROaWRSblZiZjM2SDhKRElSc2toZ1BKdXNkempvN2xGVzBQdFlvLS1ueWg5aFNscVdTbXR5Y2dpZmtVSEgzdkZZQzBERGRsNUc3NmtDWkZhZHlibUE0YU90VA?oc=5",
+          "publisher": "| Associated Press Of Pakistan",
+          "published_at": "2026-12-06T17:04:55+05:00",
           "topic": "business"
         },
         {
-          "id": "8e0a4e2a5aa5c637",
-          "title": "SIFC Leadership Meets Pakistan Business Council Delegation",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWk9XVnlFYmNRS2VVc3JrTFhyYmItT2dacnJ3U0lFNTJ2clN6QzlFclVDZkRXVlBQaEhFcHZfQ0w0ejVqNlI2NVdiRjlhUk1Wa1BtVmV5V3ltUVRaVTdSN3lRSWozUjVnYzFweTRqZXhSTjBMU0RkR1RlNk9uamZ0bl9MTXR0b0xQNWVpQldrQ0ZDRTNhdnc?oc=5",
-          "publisher": "Energy Update",
-          "published_at": "2026-12-04T11:39:54+05:00",
-          "topic": "business"
-        },
-        {
-          "id": "aedeb0def3ca6faa",
-          "title": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOXppRnBoMzlzYUMxWXVmM1puNEJ0VnNlTm9vVWlhUmRMNkU4dDNreV8wZDhFenUxbDJYNWNsc2N0d2xYR3M3ZFo5OUtQOGdvdWFpSHB5Zl9fRVRqQV9Qc3ZDblR2WWlDUkpJaV85QnR0MWZWaU1MUk5XWXJzNm5jczViSUZkYjFqWFFwZFBNZlh2UjBOT29MMEpn?oc=5",
-          "publisher": "The New York Times",
-          "published_at": "2026-12-06T03:08:00+05:00",
+          "id": "4370fd6b9bac5b34",
+          "title": "Pakistan eyes up to $600 million in exports as Japanese giant among 15 firms expand portfolio",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdnNvOUFlWFVGeWFOTUQ0REVLTF9IZTdTZElxNXdabU5FSnVJeGQ0akpQOFdMZ2RaX3FiSWNQeDNXOTk1Q3c1dHdwRDY1LUgwbjM2RFJIZE0zWDRYTUszbkthLXZGSDcyWnBLazZoTzV4ZGljTzBIR1VXeVZfV2RMUER5NWI4QmFaMnBtZG5KeWNTTVBBekZNX3lXOElUWVdtMU1pNmR4VzN1UTJtX1NPYTFoSzY2ZDlaRUFtRE15UEZ4WFBPQnFOYUVpY3VYdw?oc=5",
+          "publisher": "Arab News PK",
+          "published_at": "2026-12-06T09:30:43+05:00",
           "topic": "business"
         },
         {
@@ -206,6 +198,30 @@
           "topic": "business"
         },
         {
+          "id": "f84d9930fd237754",
+          "title": "Pakistan and Russia discuss a modern steel plant",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcUVaVEFaNnFiUzljNkR0WnZmRnhFTVY5bG15ZFB3dW5MdlBIUHo5SVh0WEJ3Tk5HZXkyVVBhdXVIeHFaTDNuU0h1ejZ5d2lLSGw2aTh6QlAtUERzLTU1OFVMNkZrMXBmd0FvVEh1ZE40UGM5R3VCS3Y3UDlJVktBd2RpYTktMnktUmZPNS1n?oc=5",
+          "publisher": "SteelRadar",
+          "published_at": "2026-12-05T20:10:57+05:00",
+          "topic": "business"
+        },
+        {
+          "id": "aedeb0def3ca6faa",
+          "title": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOXppRnBoMzlzYUMxWXVmM1puNEJ0VnNlTm9vVWlhUmRMNkU4dDNreV8wZDhFenUxbDJYNWNsc2N0d2xYR3M3ZFo5OUtQOGdvdWFpSHB5Zl9fRVRqQV9Qc3ZDblR2WWlDUkpJaV85QnR0MWZWaU1MUk5XWXJzNm5jczViSUZkYjFqWFFwZFBNZlh2UjBOT29MMEpn?oc=5",
+          "publisher": "The New York Times",
+          "published_at": "2026-12-06T03:08:00+05:00",
+          "topic": "business"
+        },
+        {
+          "id": "28c6c1d0f4e8e2f4",
+          "title": "At least eight killed in separatist attack on Pakistan's Reko Diq mine",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSDRkUmY1UEtvel8xeWhsYzI5dXBrSmhYNDJfX1NHXzQ5cHFQV1dNNG94Z2lWaDNJbHZLTk92cGJkX3JtR1hjQjNMdTVfN19POEJDNDVHdDQtNnNRaS15LUZsTnpBMDVMd1hjQmJ5RWxDQzM5aExXaDYySVBMZ3NFNTNxSzZrODdLTkhqOHBrTjdCWWc3TTBXU3ViU0hoTXJfN2tIelRzbWU1LUpHQk0yNDNxeGMzdU5XYkFxS1JlVXBxcVl1a2N6UWpR?oc=5",
+          "publisher": "France 24",
+          "published_at": "2026-12-05T11:12:11+05:00",
+          "topic": "business"
+        },
+        {
           "id": "d82584093930f1a2",
           "title": "Militants kill 8 in attack at Canadian company Barrick's Pakistan gold mine: officials",
           "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOX0ZxMFRnMV9Ub2EwVm5GbjdLQ1lITFRSYWM4ay01QXhIbUpWczFCRkJjeENZdzB5YmdXQXFlUE9vdThEcGlERGpIZ2hkaGZWdHphVHotTEx2T3JMRk1oZmdXMGdlUDFpb2ZQNWJOWFFPeEtOeGZLQ3pJTDlCUmdIOUJhNm9CdG8?oc=5",
@@ -214,31 +230,15 @@
           "topic": "business"
         },
         {
-          "id": "dee0f213bbbc707b",
-          "title": "SRVI Company Announcements - Service Industries Ltd",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9NNERDMjlwUWMtN1phSjVsdUp6UmhTRnFhVVd2NWdhUGdMTFNyN1FRX01UOGo2bXIydjdSUDVmMTRITEJyeFlpcGFsdnNJS3huWFJvUHJRQjJLS0RGT0hENg?oc=5",
+          "id": "6238c5ab70ad0284",
+          "title": "NATF Company Profile - National Foods Ltd",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE90am5DSlRqVUtKeHBNT3ZITWdOb3QweF9VSGRldDhfSnlnTW5YSkthSTBHYnJ4Y2d2RTBrYXBEUklCY25ETHVFV0ZLN3N4UkxsbGtRT3QtZXY?oc=5",
           "publisher": "Investify",
-          "published_at": "2026-12-04T13:00:00+05:00",
-          "topic": "business"
-        },
-        {
-          "id": "104a0261fa405136",
-          "title": "Special Interview | Pioneering Digital Banking In Pakistan With Noman Azhar",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbDlROXFSVW93cGtyeXlCN2V2Q2tfMmpHQmk2OVk3MmZ5NEx6d0FvamxnbG52SFMxMV9qdXRSYWtHU3k5aUZ1eGU2SGtkb1N3S1dHaXNuaHlCZkVfNzVhY1ZsWHJ1cmJtcnRTcUppa25LQ1pzcUhhOFZQSFFud3dMdU1vWGFHVHQ5dXE2TVRMNVdCX1cwSHFmR1VHaXFMT1RZbVM1T1loRjVUUHpWdEhQMnlONA?oc=5",
-          "publisher": "Forbes Middle East",
-          "published_at": "2026-12-04T13:28:06+05:00",
-          "topic": "business"
-        },
-        {
-          "id": "1bff4cb8f399a5bb",
-          "title": "Reko Diq : How the banned BLA and BLF Are Targeting Balochistan’s Economic Future",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAtTWJNNjJJOF9PUDl0bVVUU1RfeWxyWGpyM0RXenRwVkxLUko2S0JDQlozbWFUeWtheThSYjVIa0twX0dNdnZ6NWlhMFhuT0NWQ3oyZzNqQjMzSkkxMml1Q25RNUJJNHFqUG9rQTVuT29GcG_SAXNBVV95cUxQLU1iTTYySThfT1A5dG1VVFNUX3lsclhqcjNEV3p0cFZMS1JKNktCQ0JaM21hVHlrYXk4UmI1SGtLcF9HTXZ2ejVpYTBYbk9DVkN6MmczakIzM0pJMTJpdUNuUTVCSTRxalBva0E1bk9vRnBv?oc=5",
-          "publisher": "Balochistan Pulse",
-          "published_at": "2026-12-05T16:07:51+05:00",
+          "published_at": "2026-12-05T13:54:44+05:00",
           "topic": "business"
         }
       ],
-      "fetched_at": "2026-12-06T09:18:41.778259+05:00"
+      "fetched_at": "2026-12-06T17:21:05.634471+05:00"
     },
     {
       "id": "trade-2026-12-05",
