@@ -1,6 +1,6 @@
 {
-  "started_at": "2026-12-07T13:57:55.795726+00:00",
-  "completed_at": "2026-12-07T13:58:20.562288+00:00",
+  "started_at": "2026-12-07T16:14:16.543186+00:00",
+  "completed_at": "2026-12-07T16:14:43.275795+00:00",
   "status": "partial",
   "timezone": "Asia/Karachi",
   "scheduled_times": [
@@ -11,7 +11,7 @@
     {
       "name": "collect.py",
       "status": "completed",
-      "elapsed_seconds": 4.1,
+      "elapsed_seconds": 4.7,
       "detail": ""
     },
     {
@@ -23,37 +23,37 @@
     {
       "name": "ingest.py",
       "status": "completed",
-      "elapsed_seconds": 1.4,
+      "elapsed_seconds": 1.1,
       "detail": ""
     },
     {
       "name": "expand_fetch.py",
       "status": "completed",
-      "elapsed_seconds": 2.3,
+      "elapsed_seconds": 2.7,
       "detail": ""
     },
     {
       "name": "expand.py",
       "status": "completed",
-      "elapsed_seconds": 1.1,
+      "elapsed_seconds": 1.2,
       "detail": ""
     },
     {
       "name": "commerce.py",
       "status": "completed",
-      "elapsed_seconds": 8.1,
+      "elapsed_seconds": 9.6,
       "detail": ""
     },
     {
       "name": "partner_sources.py",
       "status": "completed",
-      "elapsed_seconds": 5.0,
+      "elapsed_seconds": 5.2,
       "detail": ""
     },
     {
       "name": "extra_sources.py",
       "status": "completed",
-      "elapsed_seconds": 1.9,
+      "elapsed_seconds": 1.4,
       "detail": ""
     }
   ],
@@ -203,7 +203,7 @@
       "url": "https://priceoye.pk/mobiles/vivo?page=1",
       "status": "verified",
       "detail": "parsed",
-      "quotes": 15
+      "quotes": 14
     },
     {
       "source": "https://priceoye.pk/mobiles/vivo?page=2",
@@ -616,14 +616,14 @@
       "url": "https://chasevalue.pk/products.json?limit=100&page=1",
       "status": "verified",
       "detail": "parsed",
-      "quotes": 453
+      "quotes": 556
     },
     {
       "source": "Chase Value",
       "url": "https://chasevalue.pk/products.json?limit=100&page=2",
       "status": "verified",
       "detail": "parsed",
-      "quotes": 373
+      "quotes": 368
     },
     {
       "source": "Naheed",
@@ -679,14 +679,14 @@
       "url": "https://metro-online.pk/",
       "status": "verified",
       "detail": "parsed",
-      "quotes": 210
+      "quotes": 208
     },
     {
       "source": "Foodpanda / Kifayah",
       "url": "https://www.foodpanda.pk/shop/a036/kifayah-supermarket-pechs",
-      "status": "not_verified",
-      "detail": "no verified quotes",
-      "quotes": 0
+      "status": "verified",
+      "detail": "parsed",
+      "quotes": 90
     },
     {
       "source": "OLX",
@@ -731,9 +731,9 @@
       "quotes": 30
     }
   ],
-  "total_quotes": 29895,
-  "verified_quotes": 4644,
-  "changed_prices": 102,
-  "new_quotes": 543,
-  "retained_quotes": 25251
+  "total_quotes": 30024,
+  "verified_quotes": 4830,
+  "changed_prices": 60,
+  "new_quotes": 129,
+  "retained_quotes": 25194
 }

@@ -1,18 +1,18 @@
 {
-  "checked_at": "2026-12-07T18:58:13.588630+05:00",
-  "quotes": 18825,
+  "checked_at": "2026-12-07T21:14:36.614425+05:00",
+  "quotes": 18951,
   "checks": [
     {
       "store": "Chase Value",
       "url": "https://chasevalue.pk/products.json?limit=100&page=1",
       "status": "parsed",
-      "offers": 453
+      "offers": 556
     },
     {
       "store": "Chase Value",
       "url": "https://chasevalue.pk/products.json?limit=100&page=2",
       "status": "parsed",
-      "offers": 373
+      "offers": 368
     },
     {
       "store": "Naheed",
@@ -60,13 +60,13 @@
       "store": "Metro",
       "url": "https://metro-online.pk/",
       "status": "parsed",
-      "offers": 210
+      "offers": 208
     },
     {
       "store": "Foodpanda / Kifayah",
       "url": "https://www.foodpanda.pk/shop/a036/kifayah-supermarket-pechs",
-      "status": "no verified quotes",
-      "offers": 0
+      "status": "parsed",
+      "offers": 90
     },
     {
       "store": "OLX",

@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07T18:58:21.753490+05:00",
+  "checked_at": "2026-12-07T21:14:44.401925+05:00",
   "checks": [
     {
       "topic": "economy",
@@ -26,11 +26,43 @@
       "context": "Trade and customs developments can affect landed costs and delivery times. Check the original notification, effective date and product classification before applying a reported change to an item.",
       "headlines": [
         {
+          "id": "5517a7571722da56",
+          "title": "Import surge nearly doubles current account deficit to $2b in 4 months",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcmpGem1iT3lhZUFXVnpPWks4VlJ2U0tyaXVKNlpVM1N0VFhpSmd2QVNVSVB1bGVMUzVNUy1rRjBYZ1NaeXpkWXVJaTdGNDZGZF9IRVVybjV3d2Jfdi11aVR4Q1V6T2JKM040OVRpLVpTMmFlTk9PeTUxWXV0cjV3Z2YxRlotbUtLQkxTY2ZILVh2R2FkQ2xfanR2U1NaeW9UQjAyWDRR?oc=5",
+          "publisher": "The Business Standard",
+          "published_at": "2026-12-07T19:05:08+05:00",
+          "topic": "trade"
+        },
+        {
           "id": "4370fd6b9bac5b34",
           "title": "Pakistan eyes up to $600 million in exports as Japanese giant among 15 firms expand portfolio",
           "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdnNvOUFlWFVGeWFOTUQ0REVLTF9IZTdTZElxNXdabU5FSnVJeGQ0akpQOFdMZ2RaX3FiSWNQeDNXOTk1Q3c1dHdwRDY1LUgwbjM2RFJIZE0zWDRYTUszbkthLXZGSDcyWnBLazZoTzV4ZGljTzBIR1VXeVZfV2RMUER5NWI4QmFaMnBtZG5KeWNTTVBBekZNX3lXOElUWVdtMU1pNmR4VzN1UTJtX1NPYTFoSzY2ZDlaRUFtRE15UEZ4WFBPQnFOYUVpY3VYdw?oc=5",
           "publisher": "Arab News PK",
           "published_at": "2026-12-06T09:30:43+05:00",
+          "topic": "trade"
+        },
+        {
+          "id": "d2d4120794172aef",
+          "title": "Dar directs smooth export of surplus sugar",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8zS3pXVi1CMkVhOUNEZXZGNzVxRHBPc0thbGNDUUs2d2Q0aUV3NGNlMmlwU2ZzLVRPSnlvSnJVd2k4VzlDTVl5U19ELVh2dVZK0gFWQVVfeXFMUGlVNHgwdWxlQzItcTdzTEJHUGh6RzdyNWpXdGdxR0FpM05pMHFYRWlmNzFubWdjN3R6azVFeXV0NGo1NVIyaEJkWXNnd01Yb0tQVzByZkE?oc=5",
+          "publisher": "Business Recorder",
+          "published_at": "2026-12-07T04:43:28+05:00",
+          "topic": "trade"
+        },
+        {
+          "id": "46187879a9ca00e1",
+          "title": "Bangladesh current account deficit widens as import growth outpaces exports and remittances",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaGd2TVdvZlRjVmVSR2J1dDcwYnh5TjVMN3U1RHZnLWdsX2pLbW1waXRSaFFBclNzQXRLR1VlRXB0MHNOMy1sNEZOUU9KdkFyU2NtZGFXeThLbXRtSzhacWNRSXplSGNLempsNFVMbFQtY0dJY1dFTHY2NzI0Tk5mY3J0WGhjNUM3YWtzSEtyYnRCcTFzWlN3YlprTmN5QlQzQlZYd09aUkRhcFNUVkZUYlFTNjFyT0N1bEE4Sg?oc=5",
+          "publisher": "Traders Union",
+          "published_at": "2026-12-07T19:11:39+05:00",
+          "topic": "trade"
+        },
+        {
+          "id": "3d8fd3960eda282f",
+          "title": "Agricultural imports outpace total exports",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBZZnVKWnFGZVJvTzVNa25JUE9iaC14bTE5My1zXzIyY1JZWmNIOVF5cm5fOVVLc2ltOWdNWHk0Yk1vRlI4ZnhrYkhmVUFZcjJrMi1YUTFn?oc=5",
+          "publisher": "The Rising Nepal",
+          "published_at": "2026-12-07T09:12:08+05:00",
           "topic": "trade"
         },
         {
@@ -42,55 +74,23 @@
           "topic": "trade"
         },
         {
-          "id": "4ebd001306a3cfc1",
-          "title": "China’s exports seen extending solid momentum in November: Reuters poll",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNLVQ1OWpya2dOVW5pZXVOTEdQamZCSUFUTElHcGNXQ2JhejNoWjZyVlItQUF6NU1kWTNfUXFmUk1EVnk3UnRldGFZYU5oT1pLOTVaR1VhUTlxeGJQVXBOM1otMXF0NkdXblN1ZlQtSFg4OUN0ZWFqYmItQXNMaFZuWVhVTnBvTmszdERnVU1adzMyMlhxSEwzb3VnRlJnY2M?oc=5",
-          "publisher": "WHBL News",
-          "published_at": "2026-12-07T14:20:30+05:00",
-          "topic": "trade"
-        },
-        {
-          "id": "c4a4fe8440f2fe94",
-          "title": "DRI seizes Rs 2,516-cr goods in April-Sep; smuggling via courier routes on rise",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOR21wSy1LcXQ0TzZ6OFdKdlNvVEZfNlJCVWRTM3NiempvN1Jyc3VEVjVnamtjZHFIeTZ0aGVmY3YxenU1YkR4OXlidE9UWWFpOThyZ0VzalN0Y0tPajhmZ0ZEV25ET3JwMmsyakttU0lkTzR4WlZOQTZOc1c1UGl3Ykx4SU81X0ljY0xiX1F6ZGNBY2dtNGxSNkJYN3NmTG8wTzZ0TDZvakEtcGtyNFRpczNB0gGyAUFVX3lxTE5HbXBLLUtxdDRPNno4V0p2U29URl82UkJVZFMzc2J6am83UnJzdURWNWdqa2NkcUh5NnRoZWZjdjF6dTViRHg5eWJ0T1RZYWk5OHJnRXNqU3RjS09qOGZnRkRXbkRPcnAyazJqS21TSWRPNHhaVk5BNk5zVzVQaXdiTHhJTzVfSWNjTGJfUXpkY0FjZ200bFI2Qlg3c2ZMbzBPNnRMNm9qQS1wa3I0VGlzM0E?oc=5",
-          "publisher": "Daily Excelsior",
-          "published_at": "2026-12-07T03:30:03+05:00",
-          "topic": "trade"
-        },
-        {
-          "id": "1f3ad61cf9575465",
-          "title": "Imports, Weak Rupee Hurt Pakistan’s Exports",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTVJDZ0pQWVQ4eUNKclZxOUJIY3FYWW1Db2pWQUFkdVY2UUVnakFFakRBMDlQanlOOWV5RDktX28yOFB1RTRsYUdnb0hnSjFNTlpHcWxKMUxsUWFDQ2RMOXBLQVEwdHRIYURtSWg3NVp6a3liRC1zbGF0bnJnV3ltclpIa9IBiAFBVV95cUxNVncyZGlhcWpCMlRMMjJJYTFQVk9rLVdoVFFYMjEtSk9nTTRmLVZHUHdPbHdIcUhFQ1VWRlZ4dUZRSVZjYzJSbjhHYk9GN3J4MG9WTnJVWi1Dc3JNdE11TDAxalhMMEN3V0pkc05Hb2w0bjFmbkIxMFBCQmgwWFZQUHJqcl82OWRu?oc=5",
-          "publisher": "ProPakistani",
-          "published_at": "2026-12-07T15:42:02+05:00",
-          "topic": "trade"
-        },
-        {
-          "id": "bced0a587938a0b0",
-          "title": "What makes a manufacturer export?",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOUQ1RUJCeWJ3bk1RRUNfTmRDbi15WU1vcHRYNGIzYU5ZanlGNWtzeEtNbWdubXlnVHFPODdoNlVzVmc3dXZibHJ1TWtreFNaS1RVUDExaEhBTG1La0dhb255OEtINi14aGx6Q2t5ZG8xVjNQR1hnUVBXQ21FeE1YQ1piMUU1Q0RJcGhSSzhDZw?oc=5",
-          "publisher": "The News Pakistan",
-          "published_at": "2026-12-07T05:43:45+05:00",
-          "topic": "trade"
-        },
-        {
-          "id": "3c51761f91e9b2d1",
-          "title": "FBR revises customs values of imported olive oil amid decline in global prices",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcmpOcndXWTNnaTBzYnVqdnZiZjlnRjBrYjlaaVVtWjJnWHV2ck82eVFnMjh3VlFwUGRCWGdaMERRVXBOeDdXU1R2ZlB2VnVPbTFicHdOcjNxOEpMZjNfYWNQT01pUThudEoxcHEzNWVuWFBobElKVlhMTTY5blE1MndsUzlKRmMxUWxJV0NldVVBQ0lDU0YzOUJZdDRsMk85cHVjTk8tdDhtd1VXS1hzYVVjYUhvamFyNUFHTE1HRVpvaGs?oc=5",
-          "publisher": "Profit by Pakistan Today",
-          "published_at": "2026-12-07T08:23:28+05:00",
-          "topic": "trade"
-        },
-        {
-          "id": "d2d4120794172aef",
-          "title": "Dar directs smooth export of surplus sugar",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8zS3pXVi1CMkVhOUNEZXZGNzVxRHBPc0thbGNDUUs2d2Q0aUV3NGNlMmlwU2ZzLVRPSnlvSnJVd2k4VzlDTVl5U19ELVh2dVZK0gFWQVVfeXFMUGlVNHgwdWxlQzItcTdzTEJHUGh6RzdyNWpXdGdxR0FpM05pMHFYRWlmNzFubWdjN3R6azVFeXV0NGo1NVIyaEJkWXNnd01Yb0tQVzByZkE?oc=5",
+          "id": "53ab4efd318cafaa",
+          "title": "PSA urges govt to review solar import duties",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE41LXBENjE3QVlON2ZuUGtBVjJZZTV2ODdNbzM2QWpWVzNqYmRpMFFXOFNPZ2RxUDNmQ2M1bVpRR0FRSDlrbThzRE1aOFQtVTlo0gFWQVVfeXFMUGZFSnI3NmQ5LU9ySzBnS2UxMll0REJOVDZLVHRQVUE3MHpPVTl2c0VUcGJDc0hReEUtbGxjREVFb1dLeF9NZlh2YTRtd2NURnJBSVZuQWc?oc=5",
           "publisher": "Business Recorder",
-          "published_at": "2026-12-07T04:43:28+05:00",
+          "published_at": "2026-12-06T03:58:15+05:00",
+          "topic": "trade"
+        },
+        {
+          "id": "5530b36975a8b8ae",
+          "title": "PBF seeks Rs500/maund for sugarcane growers",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNOE91eDdyMHFqMUVHVXZpTVhDZ3NqaURVbjJVNEpROEVVbHk1b0ZZaWY0NVVRVDlrOW9aMGRmdjhlTmxSNk5RS1ZMdXVGT0R2Q3RVRUdqc1JzY3FIem9HMi1mWlhTN01UVW05Q21MZkRMdlR0ZnBYdVl0QVlKaFpkZUF2SUphZ9IBjgFBVV95cUxOWWNROTFlc09JLUtwMlpLZ0lXZjZ3VGZFTmtFajRpM3NQMU03blNYaHIweXhkd19neUtOOThRcDlxZC05MFBGdVdBNnRGWkU5NE10TjVvcjBMWGl1Y3RBUFk2LXlnM1Z0anI1THNUVEZXOTdiTzJZMFdIN3FaQXdRT0lFZVhsd05oZEdjU2xR?oc=5",
+          "publisher": "The Express Tribune",
+          "published_at": "2026-12-06T02:39:13+05:00",
           "topic": "trade"
         }
       ],
-      "fetched_at": "2026-12-07T18:58:21.753490+05:00"
+      "fetched_at": "2026-12-07T21:14:44.401925+05:00"
     },
     {
       "id": "economy-2026-12-07",
@@ -132,11 +132,27 @@
           "topic": "economy"
         },
         {
+          "id": "4e84cebf67bc3cb0",
+          "title": "SBP Likely to Keep Interest Rate Unchanged to End 2026",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUDZncVhOclphXzdNYklSVHRlakdCWEhyYkl5LVYzM1N2Vml4UFl5QjdvOFE1djJfRk9tUDV1SHRYYnhvU1dJN3VIME5vR25yRWdmVW0yRGV3N1p0YzRma0EyU1Baei1CSnR3ZVU3TFRmdWVNRkJjbWppQlVKUHJfOHpzY3FGZWlDUVhGeWxDaEhqS2440gGaAUFVX3lxTE1PT0xCeDdEcDcxU0dpb1N6Z1Z5OWZnMFlHTFRyb1otUnJOb2JfNHhnRGM0TEN3Z1MyTEVmUVRIOHJIUDZjNk10bkJOZ0I2S2NCWHZKZnRvX0l2TFBZNElEZjBOWVhiNW42SVZjbUtTT1FscXNsVHl0emNMR2thbEtSemRab2sxWUQxYVNFNDBNTGpVMVhhRTRsWGc?oc=5",
+          "publisher": "ProPakistani",
+          "published_at": "2026-12-07T17:21:31+05:00",
+          "topic": "economy"
+        },
+        {
           "id": "410a1bdfef3be989",
           "title": "Indian rupee rises on softer dollar, Indian stocks shrug off AI jitters",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5KTVRGUWJGMVRGbGo3TkVyTWFaM3RGWkpabzZPSzJZaWctUU5FSm9jbVR6UF96d2VWc1J2ZlFyLXp4R0RxT3l0bExvdmJyRE1NbXhBNFhR0gFWQVVfeXFMTkpNVEZRYkYxVEZsajdORXJNYVozdEZaSlpvNk9LMllpZy1RTkVKb2NtVHpQX3p3ZVZzUnZmUXItenhHRHFPeXRsTG92YnJETU1teEE0WFE?oc=5",
           "publisher": "Business Recorder",
           "published_at": "2026-12-07T15:49:11+05:00",
+          "topic": "economy"
+        },
+        {
+          "id": "1d14f71396d5f319",
+          "title": "SBP Likely to Keep Interest Rate Unchanged at 12% in December",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTjlOTjJhRmFUZGlFUUZGNzJaYXQ3Mk1pNDZKVWd0UnRDTmtfcXoyQnVzbEhBWVB1Wk1FVklYVVJOc3hZOFRleFQzVkcyTmhjNkhBd3RENXhHclNFRXdZbGVvbDA1ek9DNkNuZVBfUW5qclRSWmUxRmZTR2pxcU9QNmhLTlNPeXktS2g1U1Q3MA?oc=5",
+          "publisher": "TechJuice",
+          "published_at": "2026-12-07T19:29:22+05:00",
           "topic": "economy"
         },
         {
@@ -146,25 +162,9 @@
           "publisher": "UrduPoint",
           "published_at": "2026-12-06T13:37:09+05:00",
           "topic": "economy"
-        },
-        {
-          "id": "0af3500285ba5303",
-          "title": "Is India's rate-cut cycle over? Economists see RBI taking repo rate to 6.5%",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWmpES1E5NURXWGtDU3UwVnpaODktbTdQaVRLU2RpMFJFeFJ6bXJJbWMwUVFVZGJEMEs0WVdHbDA3WFgwLXhSZXd1NlFDNEltVTVNMFdHUHk2WUFYeE91eWxaeDRpaVlSZHJpX3ZyN3dNV3lBaHdqRnU1cDl4WElabUw1X2FaQXF0MWR2OWhPX2tCZjI4OFhCTDVndTPSAaIBQVVfeXFMT1g3OTFtXzJySTR0ZDFhVkw5cDBodVN3RExKYTBjdXM1bktNVGxSZmxYLTM2N1FLYWVKMGhkU3JRcVlSVFJuOHo5VXlUME01Mkg1dUdBNGp5cEdYV2VZeFU0enBOSHpXS0F3TGZqNW9GcXl6Rmp6dTFvd1RmYnVtWUg1Xy1EankzUHRocXQyaGFOMzRIQl9QaXdWSkxMLURUTWdn?oc=5",
-          "publisher": "Firstpost",
-          "published_at": "2026-12-07T10:10:20+05:00",
-          "topic": "economy"
-        },
-        {
-          "id": "b1df7606e7e1cdb7",
-          "title": "India best-placed among major economies over next 12-18 months, US faces growing risks: Kotak Neo's Anindy",
-          "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNeDl1WTZXTnpTY0VGZmlXVTRZZHhQVEtqZkF1MG9ZOEJueXR5cXNWMklzd3BOcE5kRl9ROElXNEdhQXRXVEpCdWlCalNJcGdCNHUxb21NRjhYcXNuRkE5T2hVUXRNUVN4RmxuNURaRS14eXpFbEhDZ050bzZmbXA5Y2dQRlJUM2tjTWhHX0E4WERTSXJ0SzBjQ01JOS1taUVGd2JfdDAwa3VSUUlWdlE5bk4wb2oxMkd2VE9VSU1MYXNjSTQ1VGl0aUExUEcxQUtjZG83MG9qTlJrSGNxSVN4UWQ1ZFI3VW1NV0loVlplOEJzZlI1dWRZUnE3RkpFVkRNOElLZ2d5b3E0MnlSNmNoTEFCOTdTeU9RN01N0gGgAkFVX3lxTFAwdW8zcDJ6d2lfZXFMd3o5QlNKV2xBQlFtaGFiZUxraXZ3VkRUNS1zcHpHVnBvc0ZxalJ3TnB4N2toN2MxRmUxRzlWcGs4U1VXT0Z0Q20xU0JDLTZzRVhxbzF4aDVrSUIzRnRZYVdqTkNRSDBRVk9mUm9iaGFDSjF3V3FmYnZKT1REd1c1X21JSFJQdjkyd1hQZmpCNkpkYlVxQm11YUoxbU1CZURvczFjaGJUVTJaMmFOZDVuRGh6UWRfRkRCeTlaQnNUSlV0Q3MtOE1XX2tDVml6TUVSNkJvQU9TLTZ4VVRONVRXQ183VUJVcHpLRFlQNjUxS29jTGh6a3VOeDJ0ZnVfN1U0MU9yRnRxTEFaQ1JJRm1BSkNBMw?oc=5",
-          "publisher": "The Economic Times",
-          "published_at": "2026-12-07T11:29:55+05:00",
-          "topic": "economy"
         }
       ],
-      "fetched_at": "2026-12-07T18:58:21.753490+05:00"
+      "fetched_at": "2026-12-07T21:14:44.401925+05:00"
     },
     {
       "id": "business-2026-12-07",
@@ -174,11 +174,19 @@
       "context": "Company and industry developments can affect supply, stock availability and competition. Compare dated supplier offers before making a purchase decision.",
       "headlines": [
         {
-          "id": "c6f4cafbe9ef49d5",
-          "title": "IT minister in Dubai to highlight Pakistan’s tech potential at GITEX Global 2026 summit",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORGhFSUE1bXhibHBNWE5fNERTUEF4WTJ4OHVRS0wxQWVxVElPRkNwV05rTjg0V3NxajR3Z0s5UkltZ0FBcEk2TjU2ZVBGNEpzbG9NUjFWbzNla0ROWVRtcmJfWnpsQ2NzYjdJa0N5dHJyajBxYTVFZkp0MnNqbzRtb3dJeUVrRkxwNFh5VkpyaWx4S2Riel9aeDFfcEZLWk80SUcyajNKUGtMVmVuN2FydVlTREJ3RklQN01pRVJaT0hQeW5Db0E?oc=5",
-          "publisher": "Arab News PK",
-          "published_at": "2026-12-07T11:15:05+05:00",
+          "id": "d6962cfdeab0fcb2",
+          "title": "Pakistan Eyes German Investment in Critical Minerals",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNGJOb0hqdzhSWk5JdjgxZ0lkNXZSdERuWlRWZXhLNkhWd2lWanQzaVVOVmNfSmpNang1QV9JRE9SY1FFcm94d2doWXFLZ3JnRUFEWm55ejh4a0tyRHA1UG1nektISGIzc09QSjFwU0k1VWJXaW5NbGhGUFMxdEkzOEtBVFNFVzA?oc=5",
+          "publisher": "Digital Pakistan",
+          "published_at": "2026-12-07T19:00:50+05:00",
+          "topic": "business"
+        },
+        {
+          "id": "0c114635ee822e5c",
+          "title": "The Reko Diq Attack and Pakistan’s Evolving Security Landscape",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdTZRdU8zd1J0ZDlvV29Ib3BvQlVoNzV0OEZBRGRuYnMyVjJwYTI5N3V6VG9XN1FYSEQtNm10Q3NQbC1kTlRJOEdCRFpqd1pLMl81WDBTa0NhWUE4Zkg5aURPelBJbEd3V1YtZ2VsNWtUSk85ZkVQdXlaZFBqd1ZVX0kxSkwzWWNKVnR1bTkxWXNLSkstTG1zWlV3?oc=5",
+          "publisher": "The Diplomat – Asia-Pacific Current Affairs Magazine",
+          "published_at": "2026-12-07T19:19:12+05:00",
           "topic": "business"
         },
         {
@@ -187,6 +195,14 @@
           "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBmdG9UYUVwRHBJN3NzVG9oLU16WmlwSzVmQy1XRXJBdnIxalRlMDlHN0pONTNpWTJFclNxUHpwREliQ0wyeENQMg?oc=5",
           "publisher": "Dawn",
           "published_at": "2026-12-07T05:19:52+05:00",
+          "topic": "business"
+        },
+        {
+          "id": "c6f4cafbe9ef49d5",
+          "title": "IT minister in Dubai to highlight Pakistan’s tech potential at GITEX Global 2026 summit",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORGhFSUE1bXhibHBNWE5fNERTUEF4WTJ4OHVRS0wxQWVxVElPRkNwV05rTjg0V3NxajR3Z0s5UkltZ0FBcEk2TjU2ZVBGNEpzbG9NUjFWbzNla0ROWVRtcmJfWnpsQ2NzYjdJa0N5dHJyajBxYTVFZkp0MnNqbzRtb3dJeUVrRkxwNFh5VkpyaWx4S2Riel9aeDFfcEZLWk80SUcyajNKUGtMVmVuN2FydVlTREJ3RklQN01pRVJaT0hQeW5Db0E?oc=5",
+          "publisher": "Arab News PK",
+          "published_at": "2026-12-07T11:15:05+05:00",
           "topic": "business"
         },
         {
@@ -206,14 +222,6 @@
           "topic": "business"
         },
         {
-          "id": "217ac65f776fd99e",
-          "title": "ICCI strongly condemns terrorist attack on \"Reko Diq\" project",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTEM4NXFEeDdtUGVFR0NzdEhrSGc2bW9DcjZZaFNMLTJSR3ZUbWEySXVDbVN1U1pZQVpqUmgtUU1QZFljbGdmZjg4SnVSOF9zVlNxdVcydTlkVktsUkc3dElJMjM5V1VpcTc4cDhjU0hPVnRPeENBNjZ2Q1gyazlIaHgtWUFaS282ZncyWVZXUTZPZmpWVXJN?oc=5",
-          "publisher": "| Associated Press Of Pakistan",
-          "published_at": "2026-12-07T17:35:37+05:00",
-          "topic": "business"
-        },
-        {
           "id": "65e65da4fa60d2d1",
           "title": "The Dubai advantage: Why global entrepreneurs are looking to the Gulf for their next phase of growth",
           "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOY2JERFlTVWdZb3BCU2o0eWdKc2hQQTlyQ1VCQ29henVaeUFfWTlFenI5MWRzRG9jRENWUWV5Wm80cnIzVXNNNkpZejNiS2NCOWc5WnZHNi1seUlyVGFvMUZSNl9XQlVfbU9Qc0tFWm5wVlVKSlBPVmt3LXRVWXZoSXMxRzM0T01XaFo0SmdWaHd4djh1VWNCMk1BS0pSZk9NczZiVjF0YjVZYmY1RnljanpyRkIyR29zYkNmRE51T0twZUUxOUtteDI2WTZPNV9hb21tQ1FaU2Y?oc=5",
@@ -222,23 +230,15 @@
           "topic": "business"
         },
         {
-          "id": "6116594a51c4fe3e",
-          "title": "Pakistan says Reko Diq attack will not deter foreign investors",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbDljcDhHdVhySzFwcHZ0ZEl0WHR1cDBmeWdxaWsxT3FDZ2tMYjZPNUdtSG94eEYwNEEtRmlGRlVleEIxUVRXa3ZpelRMU3BPUWVZUE9PQXdISGRZb2tPa1dfVWM1TXZqQ3VMMFc2YndmN3RiNzJQMXdsX1d5c1hHeVpWSFF2a0ZVdFZzLXdORWprWjFjaG83R2dNR0JRcjg?oc=5",
-          "publisher": "Minute Mirror",
-          "published_at": "2026-12-07T12:41:19+05:00",
-          "topic": "business"
-        },
-        {
-          "id": "618061dcf19f23b7",
-          "title": "Pakistan seeks to boost trade, investment with Bangladesh: envoy",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9EYkVJVUhTVXNXa0VnUlZ0MzlzNDNDbkNKOVVHbkpBVHk0ZzBIbjFuTWFMSGJLWVMxTXRYWnB3QnF5N0hoandYa1VrTlJYUmV5?oc=5",
-          "publisher": "Bangladesh Sangbad Sangstha (BSS)",
-          "published_at": "2026-12-06T21:06:09+05:00",
+          "id": "dde32d9ad9c22536",
+          "title": "Pakistani entrepreneurs should explore Africa’s growing markets through stronger trade linkages: Naeem Khan",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTmltRk02OF9nQUxMbDluVmdDSFdfOWtzSXRzVXBQN3UzYXFsSmRWOFRhZU9qNC1JMi1CS2s4SW04WnBJNnBmYXRtS1dxdE5VSmxuLWx0ZXRpcU1WQ2ctNXJmRHhYNmktQjhKUlNMYlhQNnpqYXJWQkhZQlROaWRSblZiZjM2SDhKRElSc2toZ1BKdXNkempvN2xGVzBQdFlvLS1ueWg5aFNscVdTbXR5Y2dpZmtVSEgzdkZZQzBERGRsNUc3NmtDWkZhZHlibUE0YU90VA?oc=5",
+          "publisher": "| Associated Press Of Pakistan",
+          "published_at": "2026-12-06T17:04:55+05:00",
           "topic": "business"
         }
       ],
-      "fetched_at": "2026-12-07T18:58:21.753490+05:00"
+      "fetched_at": "2026-12-07T21:14:44.401925+05:00"
     },
     {
       "id": "trade-2026-12-06",
