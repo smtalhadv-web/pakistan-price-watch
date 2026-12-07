@@ -6,15 +6,15 @@
     ],
     [
       "forex",
-      114651
+      115205
     ],
     [
       "gold",
-      114936
+      114808
     ],
     [
       "silver",
-      134873
+      135492
     ],
     [
       "pso-history",
@@ -50,14 +50,14 @@
     ],
     [
       "appliances",
-      799915
+      765926
     ],
     [
       "pbs",
       346038
     ]
   ],
-  "checked_at": "2026-12-07T04:12:55.412157+00:00",
+  "checked_at": "2026-12-07T13:58:01.723405+00:00",
   "sources": [
     {
       "source": "PSO dated fuel archive",
@@ -79,8 +79,8 @@
     {
       "source": "PriceOye published listings",
       "status": "parsed",
-      "observed_records": 141,
-      "new_records": 0
+      "observed_records": 144,
+      "new_records": 1
     },
     {
       "source": "PBS weekly city prices",
@@ -97,12 +97,12 @@
     {
       "source": "Additional mobile, laptop, watch and audio listings",
       "status": "parsed",
-      "new_records": 0
+      "new_records": 2
     },
     {
       "source": "Furniture and power-tool variant listings",
       "status": "parsed",
-      "new_records": 0
+      "new_records": 4
     },
     {
       "source": "Suzuki manufacturer vehicles and marine engines",
@@ -115,7 +115,7 @@
       "new_records": 0
     }
   ],
-  "quotes": 6128,
+  "quotes": 6136,
   "manual_queue": [
     "Verify new image rates before transcribing; source sheets refresh automatically",
     "Unsupported sources retain their dated quotes"
