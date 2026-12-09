@@ -1,18 +1,18 @@
 {
-  "checked_at": "2026-12-09T06:22:59.642444+05:00",
-  "quotes": 19203,
+  "checked_at": "2026-12-09T22:09:59.708295+05:00",
+  "quotes": 19403,
   "checks": [
     {
       "store": "Chase Value",
       "url": "https://chasevalue.pk/products.json?limit=100&page=1",
       "status": "parsed",
-      "offers": 737
+      "offers": 558
     },
     {
       "store": "Chase Value",
       "url": "https://chasevalue.pk/products.json?limit=100&page=2",
       "status": "parsed",
-      "offers": 315
+      "offers": 445
     },
     {
       "store": "Naheed",

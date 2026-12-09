@@ -1,6 +1,6 @@
 {
-  "started_at": "2026-12-09T01:22:39.498747+00:00",
-  "completed_at": "2026-12-09T01:23:07.196734+00:00",
+  "started_at": "2026-12-09T17:09:36.243079+00:00",
+  "completed_at": "2026-12-09T17:10:08.035811+00:00",
   "status": "partial",
   "timezone": "Asia/Karachi",
   "scheduled_times": [
@@ -11,7 +11,7 @@
     {
       "name": "collect.py",
       "status": "completed",
-      "elapsed_seconds": 5.5,
+      "elapsed_seconds": 5.1,
       "detail": ""
     },
     {
@@ -23,13 +23,13 @@
     {
       "name": "ingest.py",
       "status": "completed",
-      "elapsed_seconds": 1.7,
+      "elapsed_seconds": 1.8,
       "detail": ""
     },
     {
       "name": "expand_fetch.py",
       "status": "completed",
-      "elapsed_seconds": 1.9,
+      "elapsed_seconds": 2.4,
       "detail": ""
     },
     {
@@ -41,19 +41,19 @@
     {
       "name": "commerce.py",
       "status": "completed",
-      "elapsed_seconds": 8.6,
+      "elapsed_seconds": 11.7,
       "detail": ""
     },
     {
       "name": "partner_sources.py",
       "status": "completed",
-      "elapsed_seconds": 5.7,
+      "elapsed_seconds": 6.2,
       "detail": ""
     },
     {
       "name": "extra_sources.py",
       "status": "completed",
-      "elapsed_seconds": 1.8,
+      "elapsed_seconds": 2.0,
       "detail": ""
     }
   ],
@@ -490,7 +490,7 @@
       "url": "https://priceoye.pk/trimmers-shavers?page=3",
       "status": "verified",
       "detail": "parsed",
-      "quotes": 34
+      "quotes": 36
     },
     {
       "source": "https://priceoye.pk/speakers?page=1",
@@ -616,14 +616,14 @@
       "url": "https://chasevalue.pk/products.json?limit=100&page=1",
       "status": "verified",
       "detail": "parsed",
-      "quotes": 737
+      "quotes": 558
     },
     {
       "source": "Chase Value",
       "url": "https://chasevalue.pk/products.json?limit=100&page=2",
       "status": "verified",
       "detail": "parsed",
-      "quotes": 315
+      "quotes": 445
     },
     {
       "source": "Naheed",
@@ -714,7 +714,7 @@
       "url": "https://alfatah.pk/products.json?limit=100",
       "status": "verified",
       "detail": "updated",
-      "quotes": 100
+      "quotes": 115
     },
     {
       "source": "Shophive",
@@ -731,9 +731,9 @@
       "quotes": 30
     }
   ],
-  "total_quotes": 30444,
-  "verified_quotes": 4959,
-  "changed_prices": 154,
-  "new_quotes": 417,
-  "retained_quotes": 25485
+  "total_quotes": 30766,
+  "verified_quotes": 4935,
+  "changed_prices": 200,
+  "new_quotes": 322,
+  "retained_quotes": 25831
 }
