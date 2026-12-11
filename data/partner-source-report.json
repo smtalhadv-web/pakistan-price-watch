@@ -1,18 +1,18 @@
 {
-  "checked_at": "2026-12-10T23:42:45.274249+05:00",
-  "quotes": 19670,
+  "checked_at": "2026-12-12T00:57:10.395286+05:00",
+  "quotes": 20366,
   "checks": [
     {
       "store": "Chase Value",
       "url": "https://chasevalue.pk/products.json?limit=100&page=1",
       "status": "parsed",
-      "offers": 463
+      "offers": 673
     },
     {
       "store": "Chase Value",
       "url": "https://chasevalue.pk/products.json?limit=100&page=2",
       "status": "parsed",
-      "offers": 713
+      "offers": 416
     },
     {
       "store": "Naheed",
@@ -60,7 +60,7 @@
       "store": "Metro",
       "url": "https://metro-online.pk/",
       "status": "parsed",
-      "offers": 207
+      "offers": 208
     },
     {
       "store": "Foodpanda / Kifayah",
