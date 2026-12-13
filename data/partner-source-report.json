@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-12T23:44:27.532558+05:00",
-  "quotes": 20373,
+  "checked_at": "2026-12-13T23:11:12.797638+05:00",
+  "quotes": 20385,
   "checks": [
     {
       "store": "Chase Value",
@@ -18,7 +18,7 @@
       "store": "Naheed",
       "url": "https://www.naheed.pk/groceries-pets",
       "status": "parsed",
-      "offers": 47
+      "offers": 48
     },
     {
       "store": "Naheed",
@@ -30,7 +30,7 @@
       "store": "Naheed",
       "url": "https://www.naheed.pk/groceries-pets/dairy/milk-dairy-drinks",
       "status": "parsed",
-      "offers": 32
+      "offers": 31
     },
     {
       "store": "Naheed",
@@ -72,19 +72,19 @@
       "store": "OLX",
       "url": "https://www.olx.com.pk/items/q-iphone-15",
       "status": "fetch failed; dated offers retained",
-      "error": "HTTP Error 403: Forbidden"
+      "error": "HTTP Error 401: Unauthorized"
     },
     {
       "store": "OLX",
       "url": "https://www.olx.com.pk/items/q-laptop",
       "status": "fetch failed; dated offers retained",
-      "error": "HTTP Error 403: Forbidden"
+      "error": "HTTP Error 401: Unauthorized"
     },
     {
       "store": "OLX",
       "url": "https://www.olx.com.pk/items/q-sofa",
       "status": "fetch failed; dated offers retained",
-      "error": "HTTP Error 403: Forbidden"
+      "error": "HTTP Error 401: Unauthorized"
     }
   ]
 }
