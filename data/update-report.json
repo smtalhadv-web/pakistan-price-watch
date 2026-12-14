@@ -2,62 +2,62 @@
   "fetches": [
     [
       "karachi",
-      "HTTP Error 404: Not Found"
+      "<urlopen error [Errno 101] Network is unreachable>"
     ],
     [
       "forex",
-      115166
+      114046
     ],
     [
       "gold",
-      115247
+      115354
     ],
     [
       "silver",
-      135275
+      137422
     ],
     [
       "pso-history",
-      231467
+      231468
     ],
     [
       "samsung",
-      694975
+      695346
     ],
     [
       "xiaomi",
-      578278
+      578640
     ],
     [
       "vivo",
-      487562
+      487929
     ],
     [
       "oppo",
-      509820
+      509972
     ],
     [
       "realme",
-      498294
+      487632
     ],
     [
       "infinix",
-      498247
+      497902
     ],
     [
       "tecno",
-      505579
+      506519
     ],
     [
       "appliances",
-      937801
+      964931
     ],
     [
       "pbs",
       346470
     ]
   ],
-  "checked_at": "2026-12-13T18:11:03.609475+00:00",
+  "checked_at": "2026-12-14T19:52:01.931217+00:00",
   "sources": [
     {
       "source": "PSO dated fuel archive",
@@ -73,14 +73,14 @@
     {
       "source": "Published currency tables",
       "status": "parsed",
-      "observed_records": 36,
+      "observed_records": 26,
       "new_records": 0
     },
     {
       "source": "PriceOye published listings",
       "status": "parsed",
-      "observed_records": 145,
-      "new_records": 0
+      "observed_records": 144,
+      "new_records": 7
     },
     {
       "source": "PBS weekly city prices",
@@ -97,7 +97,7 @@
     {
       "source": "Additional mobile, laptop, watch and audio listings",
       "status": "parsed",
-      "new_records": 0
+      "new_records": 3
     },
     {
       "source": "Furniture and power-tool variant listings",
@@ -111,11 +111,11 @@
     },
     {
       "source": "Toyota manufacturer vehicle price configuration",
-      "status": "parsed",
-      "new_records": 0
+      "status": "manual_required",
+      "reason": "[Errno 2] No such file or directory: '/home/runner/work/pakistan-price-watch/pakistan-price-watch/raw/corolla.html'"
     }
   ],
-  "quotes": 6254,
+  "quotes": 6264,
   "manual_queue": [
     "Verify new image rates before transcribing; source sheets refresh automatically",
     "Unsupported sources retain their dated quotes"
