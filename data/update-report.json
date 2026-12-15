@@ -2,47 +2,47 @@
   "fetches": [
     [
       "karachi",
-      "<urlopen error [Errno 101] Network is unreachable>"
+      "HTTP Error 404: Not Found"
     ],
     [
       "forex",
-      114046
+      115207
     ],
     [
       "gold",
-      115354
+      115295
     ],
     [
       "silver",
-      137422
+      137350
     ],
     [
       "pso-history",
-      231468
+      231469
     ],
     [
       "samsung",
-      695346
+      694009
     ],
     [
       "xiaomi",
-      578640
+      578782
     ],
     [
       "vivo",
-      487929
+      487926
     ],
     [
       "oppo",
-      509972
+      510182
     ],
     [
       "realme",
-      487632
+      487490
     ],
     [
       "infinix",
-      497902
+      497905
     ],
     [
       "tecno",
@@ -50,14 +50,14 @@
     ],
     [
       "appliances",
-      964931
+      976396
     ],
     [
       "pbs",
       346470
     ]
   ],
-  "checked_at": "2026-12-14T19:52:01.931217+00:00",
+  "checked_at": "2026-12-15T23:36:29.179565+00:00",
   "sources": [
     {
       "source": "PSO dated fuel archive",
@@ -73,14 +73,14 @@
     {
       "source": "Published currency tables",
       "status": "parsed",
-      "observed_records": 26,
+      "observed_records": 36,
       "new_records": 0
     },
     {
       "source": "PriceOye published listings",
       "status": "parsed",
       "observed_records": 144,
-      "new_records": 7
+      "new_records": 0
     },
     {
       "source": "PBS weekly city prices",
@@ -97,7 +97,7 @@
     {
       "source": "Additional mobile, laptop, watch and audio listings",
       "status": "parsed",
-      "new_records": 3
+      "new_records": 6
     },
     {
       "source": "Furniture and power-tool variant listings",
@@ -111,11 +111,11 @@
     },
     {
       "source": "Toyota manufacturer vehicle price configuration",
-      "status": "manual_required",
-      "reason": "[Errno 2] No such file or directory: '/home/runner/work/pakistan-price-watch/pakistan-price-watch/raw/corolla.html'"
+      "status": "parsed",
+      "new_records": 0
     }
   ],
-  "quotes": 6264,
+  "quotes": 6273,
   "manual_queue": [
     "Verify new image rates before transcribing; source sheets refresh automatically",
     "Unsupported sources retain their dated quotes"
