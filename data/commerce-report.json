@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16",
+  "checked_at": "2026-12-17",
   "observed_offers": 2485,
   "sources": [
     {
@@ -33,7 +33,7 @@
     {
       "url": "https://priceoye.pk/mobiles/xiaomi?page=1",
       "status": "parsed",
-      "observed_offers": 26
+      "observed_offers": 27
     },
     {
       "url": "https://priceoye.pk/mobiles/xiaomi?page=2",
@@ -248,7 +248,7 @@
     {
       "url": "https://priceoye.pk/trimmers-shavers?page=1",
       "status": "parsed",
-      "observed_offers": 26
+      "observed_offers": 25
     },
     {
       "url": "https://priceoye.pk/trimmers-shavers?page=2",

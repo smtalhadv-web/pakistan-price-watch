@@ -6,15 +6,15 @@
     ],
     [
       "forex",
-      115153
+      114183
     ],
     [
       "gold",
-      115212
+      115527
     ],
     [
       "silver",
-      137732
+      137241
     ],
     [
       "pso-history",
@@ -22,42 +22,42 @@
     ],
     [
       "samsung",
-      694846
+      695452
     ],
     [
       "xiaomi",
-      578786
+      598400
     ],
     [
       "vivo",
-      487782
+      488141
     ],
     [
       "oppo",
-      510312
+      510523
     ],
     [
       "realme",
-      487490
+      487701
     ],
     [
       "infinix",
-      497902
+      498110
     ],
     [
       "tecno",
-      506519
+      506733
     ],
     [
       "appliances",
-      989508
+      984183
     ],
     [
       "pbs",
       346470
     ]
   ],
-  "checked_at": "2026-12-16T14:42:55.817399+00:00",
+  "checked_at": "2026-12-16T22:43:22.482406+00:00",
   "sources": [
     {
       "source": "PSO dated fuel archive",
@@ -80,7 +80,7 @@
       "source": "PriceOye published listings",
       "status": "parsed",
       "observed_records": 144,
-      "new_records": 5
+      "new_records": 0
     },
     {
       "source": "PBS weekly city prices",
