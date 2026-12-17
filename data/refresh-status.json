@@ -1,6 +1,6 @@
 {
-  "started_at": "2026-12-17T10:16:31.093921+00:00",
-  "completed_at": "2026-12-17T10:16:55.876211+00:00",
+  "started_at": "2026-12-17T19:52:07.530572+00:00",
+  "completed_at": "2026-12-17T19:52:34.408860+00:00",
   "status": "partial",
   "timezone": "Asia/Karachi",
   "scheduled_times": [
@@ -11,7 +11,7 @@
     {
       "name": "collect.py",
       "status": "completed",
-      "elapsed_seconds": 4.8,
+      "elapsed_seconds": 3.8,
       "detail": ""
     },
     {
@@ -23,37 +23,37 @@
     {
       "name": "ingest.py",
       "status": "completed",
-      "elapsed_seconds": 1.1,
+      "elapsed_seconds": 2.0,
       "detail": ""
     },
     {
       "name": "expand_fetch.py",
       "status": "completed",
-      "elapsed_seconds": 2.2,
+      "elapsed_seconds": 1.8,
       "detail": ""
     },
     {
       "name": "expand.py",
       "status": "completed",
-      "elapsed_seconds": 1.1,
+      "elapsed_seconds": 1.8,
       "detail": ""
     },
     {
       "name": "commerce.py",
       "status": "completed",
-      "elapsed_seconds": 7.7,
+      "elapsed_seconds": 9.1,
       "detail": ""
     },
     {
       "name": "partner_sources.py",
       "status": "completed",
-      "elapsed_seconds": 5.5,
+      "elapsed_seconds": 5.7,
       "detail": ""
     },
     {
       "name": "extra_sources.py",
       "status": "completed",
-      "elapsed_seconds": 1.6,
+      "elapsed_seconds": 1.8,
       "detail": ""
     }
   ],
@@ -77,14 +77,14 @@
       "url": null,
       "status": "verified",
       "detail": "parsed",
-      "quotes": 36
+      "quotes": 26
     },
     {
       "source": "PriceOye published listings",
       "url": null,
       "status": "verified",
       "detail": "parsed",
-      "quotes": 144
+      "quotes": 277
     },
     {
       "source": "PBS weekly city prices",
@@ -168,7 +168,7 @@
       "url": "https://priceoye.pk/mobiles/samsung?page=4",
       "status": "verified",
       "detail": "parsed",
-      "quotes": 36
+      "quotes": 35
     },
     {
       "source": "https://priceoye.pk/mobiles/xiaomi?page=1",
@@ -203,7 +203,7 @@
       "url": "https://priceoye.pk/mobiles/vivo?page=1",
       "status": "verified",
       "detail": "parsed",
-      "quotes": 14
+      "quotes": 36
     },
     {
       "source": "https://priceoye.pk/mobiles/vivo?page=2",
@@ -287,7 +287,7 @@
       "url": "https://priceoye.pk/mobiles/infinix?page=1",
       "status": "verified",
       "detail": "parsed",
-      "quotes": 10
+      "quotes": 36
     },
     {
       "source": "https://priceoye.pk/mobiles/infinix?page=2",
@@ -343,7 +343,7 @@
       "url": "https://priceoye.pk/mobiles/apple?page=1",
       "status": "verified",
       "detail": "parsed",
-      "quotes": 10
+      "quotes": 36
     },
     {
       "source": "https://priceoye.pk/mobiles/apple?page=2",
@@ -616,14 +616,14 @@
       "url": "https://chasevalue.pk/products.json?limit=100&page=1",
       "status": "verified",
       "detail": "parsed",
-      "quotes": 369
+      "quotes": 394
     },
     {
       "source": "Chase Value",
       "url": "https://chasevalue.pk/products.json?limit=100&page=2",
       "status": "verified",
       "detail": "parsed",
-      "quotes": 593
+      "quotes": 563
     },
     {
       "source": "Naheed",
@@ -679,7 +679,7 @@
       "url": "https://metro-online.pk/",
       "status": "verified",
       "detail": "parsed",
-      "quotes": 225
+      "quotes": 228
     },
     {
       "source": "Foodpanda / Kifayah",
@@ -731,9 +731,9 @@
       "quotes": 30
     }
   ],
-  "total_quotes": 33487,
-  "verified_quotes": 5346,
-  "changed_prices": 81,
-  "new_quotes": 120,
-  "retained_quotes": 28141
+  "total_quotes": 33702,
+  "verified_quotes": 5491,
+  "changed_prices": 14,
+  "new_quotes": 215,
+  "retained_quotes": 28211
 }

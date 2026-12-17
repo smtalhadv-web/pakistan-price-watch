@@ -6,58 +6,58 @@
     ],
     [
       "forex",
-      114183
+      113122
     ],
     [
       "gold",
-      115157
+      115537
     ],
     [
       "silver",
-      137282
+      137171
     ],
     [
       "pso-history",
-      231470
+      231471
     ],
     [
       "samsung",
-      694881
+      726602
     ],
     [
       "xiaomi",
-      598369
+      656912
     ],
     [
       "vivo",
-      488141
+      631633
     ],
     [
       "oppo",
-      510523
+      664318
     ],
     [
       "realme",
-      487701
+      666022
     ],
     [
       "infinix",
-      498001
+      677890
     ],
     [
       "tecno",
-      506733
+      655874
     ],
     [
       "appliances",
-      992950
+      988543
     ],
     [
       "pbs",
       346470
     ]
   ],
-  "checked_at": "2026-12-17T10:16:37.292667+00:00",
+  "checked_at": "2026-12-17T19:52:13.474798+00:00",
   "sources": [
     {
       "source": "PSO dated fuel archive",
@@ -73,14 +73,14 @@
     {
       "source": "Published currency tables",
       "status": "parsed",
-      "observed_records": 36,
+      "observed_records": 26,
       "new_records": 0
     },
     {
       "source": "PriceOye published listings",
       "status": "parsed",
-      "observed_records": 144,
-      "new_records": 8
+      "observed_records": 277,
+      "new_records": 129
     },
     {
       "source": "PBS weekly city prices",
@@ -97,7 +97,7 @@
     {
       "source": "Additional mobile, laptop, watch and audio listings",
       "status": "parsed",
-      "new_records": 1
+      "new_records": 28
     },
     {
       "source": "Furniture and power-tool variant listings",
@@ -115,7 +115,7 @@
       "new_records": 0
     }
   ],
-  "quotes": 6309,
+  "quotes": 6559,
   "manual_queue": [
     "Verify new image rates before transcribing; source sheets refresh automatically",
     "Unsupported sources retain their dated quotes"

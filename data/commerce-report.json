@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-17",
-  "observed_offers": 2570,
+  "checked_at": "2026-12-18",
+  "observed_offers": 2643,
   "sources": [
     {
       "url": "https://www.zahcomputers.pk/shop/",
@@ -28,7 +28,7 @@
     {
       "url": "https://priceoye.pk/mobiles/samsung?page=4",
       "status": "parsed",
-      "observed_offers": 36
+      "observed_offers": 35
     },
     {
       "url": "https://priceoye.pk/mobiles/xiaomi?page=1",
@@ -53,7 +53,7 @@
     {
       "url": "https://priceoye.pk/mobiles/vivo?page=1",
       "status": "parsed",
-      "observed_offers": 14
+      "observed_offers": 36
     },
     {
       "url": "https://priceoye.pk/mobiles/vivo?page=2",
@@ -113,7 +113,7 @@
     {
       "url": "https://priceoye.pk/mobiles/infinix?page=1",
       "status": "parsed",
-      "observed_offers": 10
+      "observed_offers": 36
     },
     {
       "url": "https://priceoye.pk/mobiles/infinix?page=2",
@@ -153,7 +153,7 @@
     {
       "url": "https://priceoye.pk/mobiles/apple?page=1",
       "status": "parsed",
-      "observed_offers": 10
+      "observed_offers": 36
     },
     {
       "url": "https://priceoye.pk/mobiles/apple?page=2",
