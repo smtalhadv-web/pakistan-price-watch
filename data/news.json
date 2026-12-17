@@ -1,13 +1,13 @@
 {
-  "checked_at": "2026-12-17T03:43:45.351380+05:00",
+  "checked_at": "2026-12-17T15:16:57.000534+05:00",
   "checks": [
     {
-      "topic": "business",
+      "topic": "economy",
       "status": "updated",
       "headlines": 8
     },
     {
-      "topic": "economy",
+      "topic": "business",
       "status": "updated",
       "headlines": 8
     },
@@ -26,6 +26,38 @@
       "context": "Trade and customs developments can affect landed costs and delivery times. Check the original notification, effective date and product classification before applying a reported change to an item.",
       "headlines": [
         {
+          "id": "f67a5c1f10183861",
+          "title": "Breakup of Pakistan’s trade data in November: PBS",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNY0REX3JqaTk5MlNPRDV4VHk4RFR2aTR3UGl5aFRmY2tyNHBWWTdDZ3prTXkxa3ZHVGtUdk9ERWJFN2d4YlVTenhzOGpKX1JxTmFZR3hwenhoVllMUUI2bmJlV1BZYjI2MWVlRVJfSTJVNS1ETzZiSHVmbWxnX0xyMFhURGxlUQ?oc=5",
+          "publisher": "Mettis Global",
+          "published_at": "2026-12-17T12:58:00+05:00",
+          "topic": "trade"
+        },
+        {
+          "id": "fb4b11f05004b1bf",
+          "title": "Pakistan caps Russian wheat import price at $333.33 per tonne",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWlNQOG1acDdnVkV0T091dnZQaEZLNVVmR2xoT3dkbEozZU9FTzJvZmVPVnh1MTBJSHJYcWcyaFJuYVBCUWJ0ai1tUjg3VkZfZTQtelJMb1l5blZaZlowQUtFMkRoUnlKTGt1bFdMZk1Yc1E1SXRrTGswVE5ORWVTY3RTUElxcEtmVXM3OGVTaC0zOGFkd09tTkZkQnJDUl9Mc2RGVmxn?oc=5",
+          "publisher": "Investify",
+          "published_at": "2026-12-17T08:06:49+05:00",
+          "topic": "trade"
+        },
+        {
+          "id": "551267cd4ed121aa",
+          "title": "Pakistan seeks preferential trade deal with Tunisia, eyes phosphate imports",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMHloZUJGV1REbHBibGpuUjRSYmxKak9rbUtJd0lxWGR2RDFyYTlYSHh3MjJXYjJLcW53UTFRemZWUk1yTmx6NUVwcmE5T3RWck1CRW5sdFQ2aXFTVk81MkhYRVdVM0cxRXV2M3dJSVlWZGpTNFl5Nncza2YxWmpqU21LX2pQcWM0Skp3bHg5N3RSUE9obDUzREhuaE5pclo4Ymlha0RqM0w?oc=5",
+          "publisher": "African Manager",
+          "published_at": "2026-12-17T14:43:58+05:00",
+          "topic": "trade"
+        },
+        {
+          "id": "d68b0febbec29900",
+          "title": "TCP-TCB pact: Where Pakistan imports offer gains, where caution is needed",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1pczNZT1NVdnotUmJqbVVvMzY1SjVUeHBpUDNJeFdSVTJWclBqRWprYkJNYWRzRmJub0IwX1NUOXhUd2pEemQ4U2lZLUhWNHJKNENsVQ?oc=5",
+          "publisher": "bdnews24.com",
+          "published_at": "2026-12-17T09:31:00+05:00",
+          "topic": "trade"
+        },
+        {
           "id": "f2a505fd6a136742",
           "title": "Mother Of All Trade Deals: Is Europe Becoming The Next Battleground For India, Pakistan And Bangladesh?",
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNXzdyTW43dGVCNktoajNBelk0YWotaVJkcEZPajBNei1wYzRoUk5MdU03WEx6MmU3WmhGRlZKc2tOcHUxTno0NHJxLWVMUVlyR19ITjBTSUdzT3BFNVhodi1uSHZQTVE2Zzc5M0FBbEd5UWI0ZzZvNU9Kck1SbVF3b0pSRlNuWnYzMDFQZ2sxY1M1MmQ4Ry1MTG51NlptX25DSDAzaA?oc=5",
@@ -42,55 +74,23 @@
           "topic": "trade"
         },
         {
-          "id": "45fd48d0388a1bff",
-          "title": "How the India-EU FTA To Reshape Indian Textile & Apparel Exports",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQby1NalVXbXkyR2E2eFZiYlZzcjVMUTNQNVNwMzg2cEhuRnlIeVhzeHkwQy1NY0tmS1A5VnJEc21qMERmZnEyckxZMGc5d0VHbTNIRlVGYW9UX241VEZoZHNYMHUzbVZBUDhfWWFocV9YbXFVOFBKal9zZHhhRy1GSEtrNmdaODhybVVwYzEwakx3OS1MaHpHYi1XWFlhX1Q4dmFKZkFkd3VfVWpNSVRvVnRzcw?oc=5",
-          "publisher": "Textile Excellence",
-          "published_at": "2026-12-16T22:53:19+05:00",
+          "id": "81628b129c6671d0",
+          "title": "Morocco Adds 16,000 Importers but Only 700 Exporters in a Decade",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQT0dBd2hUc005UnZxTmJCX1dTSG91V3BTUVFXdWtva0V6eGJhVEZPN1pBTjlud2VUeFR5aG5uWGRrLVpZdEwzNzluNzd4WVVLc3FsQWV5cDBGTkFvZWhWVzhnT1hsdDBxTjRzbEJSWkY0Y3JwS3lGUFFXOF9sMzBtZWNSelh4R2tuaEw5R1ZKRDlpZWVqaGtTWmlQWjNibUlRa1dmd0pET0RJbzVYTktEVXVn?oc=5",
+          "publisher": "Morocco World News",
+          "published_at": "2026-12-16T22:42:30+05:00",
           "topic": "trade"
         },
         {
-          "id": "ddb2c1d4b7f9025a",
-          "title": "India-EU FTA: How ‘mother of all trade deals’ benefits India, what gets cheaper for you & sector-wise imp",
-          "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPUVRyenpzcTZWQ2NmMS1rbEFMNFEzaGhuQlVxSDFPbkNIb3NhaV84T0VuQlBfekhNQlpqRFJtODdXa1NoaTZGX1NvX2gxc1NKNUphZUVzSUM2a19lam14UHR6ZG5uM2pqaGFnSHJrOXdpckNxMGlUMDZfLXlXdTIxYm50bFNhU19NUTlrbnVSUk1jMFEzMEs4ZVo5ZVB3MjR3QmxndlV5MVZjN2hBbTFQb3dQcnNxVFNYTHpsaFpvQndaV3oxeUlaQmFfc0dYT1NqZHRiVWh0bU82OUwyZy1aUV9iRERBZmxKM0lIcTMya1ZNSHFabWlVQWZ0QW42QTVOOUZJRWlZcDEzZWRTS3Exd1hSM0tib3VEcnlTNF8tMmFtQjNrcjF4ZTB30gGvAkFVX3lxTE5sWFljTnkxZ0VqSXk5TFJuTXg1RXVlWm8yNW13eFp4Zk1lN2k4RWhXMzhCeGhkSGVKdlh5NU9FcGlSTDNtY2wwWmJUdVFnZWJGT3BIeFNDWVhfWXd5TVZ1WTFhSkNheW4yRUR0a1dyS0NXSlVHcGhoOEpkZjdibjNLTVMzdkY4M3BfWFFSWVhQcUF5V1FIVUp6aDJMSkktRTZmOXVsMi1oMm9VNV84UHdxR3lWVW9uVXVWa0Vsb1dKSzN2bktJeUpUMWRXQnhSRTk1OEhkZEtxalRhNHA4LUlNM1JvMllSaTd3WDBCRzVhSmREcmJEdEtCczlmUUJUQnhWdks0TVRxUnQ5Q1htd1dUTDlLVzRvVEtxelA0RzJYVFQxRE1mU3AtbDdpQVIwcw?oc=5",
-          "publisher": "The Times of India",
-          "published_at": "2026-12-16T20:39:00+05:00",
-          "topic": "trade"
-        },
-        {
-          "id": "85157dde773b67bc",
-          "title": "Senate panel to probe alleged irregularities in Rs5.2 billion LPG import deal",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbU9uQlBHVUxXX3RndDFJUmhWWFd5UVFRVmJuMjZ1QUFjN0kxM2owZVB2QzE3S1JmRkd6UzI4VW5QdmFfc1BiUEJOY3QydGhWTXpTcnZzbnlOeEVvWW9MZ04tNTYxMDBBOElLV09wcEZKRHgzejAzZWR6V3FOYWNDMWY4UFFuUFg5Yll4b0REZ2tCdFFibG11dFNwb0RNUVZHeFhIc0c0c1dyMU85RFZCN1AySHdtQjVDY3ZxZA?oc=5",
-          "publisher": "Investify",
-          "published_at": "2026-12-16T09:15:00+05:00",
-          "topic": "trade"
-        },
-        {
-          "id": "0fc917ac22ba54fe",
-          "title": "Import Alerts: Candy, Energy Drinks, Medical Instruments, Seafood",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPajN3ZDIwM0lPZ2hkVzZBS25XV2Q3S3NXNUhTVS1tV1N4bk1hVFpuSmV0OUJKRWFCWTlnNHIwUllKNVpwcWI5b0ItaG9GRVNqQm9iVVVIQldSLUU1dFJ0V2RLN0tiS3Q0NW5HbG9ieEFTQlpNMEtqZVIyemptenFzWXlrLUZ5c2lacFlrYTRieHZhY3dOY0JOczVReWZSdWY1UnpPcy1Gb29rTl9LeVpnVHVTYUE2eXk2VUN3TFloMlN5enFIMFNzd1B2TTJ0QQ?oc=5",
-          "publisher": "Sandler, Travis & Rosenberg, P.A.",
-          "published_at": "2026-12-15T23:32:48+05:00",
-          "topic": "trade"
-        },
-        {
-          "id": "7c54be1350d71547",
-          "title": "India shields fuel ethanol, maize from imports under interim trade deal with US",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTUVyNXRqSG1YWmJYcFBpT1p1Q19MLXVfY21GZ3JRdGs5cnNqOGRJTjhJbmJLZEVKWjFtOGxpNnI3TVpTS3NXeUtvSkxLdFhFZkxrOVFkem91dW5qQnRNZ0Y0Y2NqQnRqRlhzV1NQVVVEemJRYk5PN1ZFTU5QMkc0blV1dGxQdnE5ejhnbkhObmZDTTZYc09nYXlHUFZodUUtTjZmSktERjdMZw?oc=5",
-          "publisher": "ChiniMandi",
-          "published_at": "2026-12-15T10:19:41+05:00",
-          "topic": "trade"
-        },
-        {
-          "id": "fb836b4f75270b87",
-          "title": "Indo-US Trade Deal: Total Surrender Of Indian Interests To America",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSlcyblZJVGpWcTZwa3M4SDJYQnlIZE1pUDI4Wkc0VzFWSDR5a3Y0cXZBX2FlN25SenRtd0I0Yjh2dWs2eEpFNGw2SnJoM3IwOWhzTU9PeEZDRHlxMV9fZ2NBaGtqUkZwX1pIanNfVVRvQjA5blA2SWpvbjVkUERIMk1GTnpDVU1xRnpYbHpnODk5dG5KUmt0V0FMV3BRRzZfeTJjcg?oc=5",
-          "publisher": "Countercurrents",
-          "published_at": "2026-12-16T10:29:30+05:00",
+          "id": "10f2ee8e226efaf6",
+          "title": "India–EU Trade Agreement to Slash Import Duties on European Cars to 10%",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWjBielFjV0xqMl9sbXdxbXBiY19rNks5OXY3MmdleFVsR0lOWkUzSVpFa0JvY19meVZobld3RnhlNmxfbVNtdHp1SmdOdkhmbzFWdEhsdGtCMTlVcGNIS0QtOXdjREgxZG1Yc3hXcElCMHpzV0JxcHBSM1ZvNlJrd0xlR0d4YVJEeVoyendlQzVEVWJNRkc0NEFyNHM?oc=5",
+          "publisher": "Goa Chronicle",
+          "published_at": "2026-12-17T09:30:00+05:00",
           "topic": "trade"
         }
       ],
-      "fetched_at": "2026-12-17T03:43:45.351380+05:00"
+      "fetched_at": "2026-12-17T15:16:57.000534+05:00"
     },
     {
       "id": "economy-2026-12-17",
@@ -108,19 +108,27 @@
           "topic": "economy"
         },
         {
-          "id": "4d9f7dd5270e7460",
-          "title": "Pakistan central bank holds key interest rate at 12%",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUHllWUZGaDU1REVrN25ZSnAxWFRnNWRJdTBzbUZrSWZINEdvQkR0T3M0dldpQ1BFYW9pV1VYZHJJbk8xWERMRmxXX1VRU20wTzI1X3doZnJUcGRSMVNLamxZS0VWaVdxTWhTd2JZbGZmUnRtYjktdm1oQXpFU3YxT1ZIYU5kdkFMZVhMRDI2Z21nMUdzQVVYUFFKdWU?oc=5",
-          "publisher": "Yahoo Finance",
-          "published_at": "2026-12-15T07:06:00+05:00",
+          "id": "3899a017d911ff25",
+          "title": "Rupee records gain against US dollar",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBuaEFpUFY0QWJwZnRnRjBuWHVPTmxOTlhYQURIOFhDS01sQlpCQ01hMlNkMjVqWTA3Uk1zZDVFa3cwaF93SVdBb3VYdjhvUHV00gFWQVVfeXFMTnJLZjVmVjZWVEFlRWljZWV1UE1ZUWt1eXVjUDh2Y0xOLUF2dGVmTHU3eWlWcXViMmFEUjhpUVNZempmb015cEFfNzE0Z09oODhPQXZMVWc?oc=5",
+          "publisher": "Business Recorder",
+          "published_at": "2026-12-16T16:22:32+05:00",
           "topic": "economy"
         },
         {
-          "id": "99ec521f4fcbf441",
-          "title": "SBP maintains key policy rate at 12pc",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdUZPeTVTdXdsVVl4Q3RPejVRZXZtaFJWS2E3bVlFVkJJZWxCUms0aXV4eG53QU8tejNXYll6T2d4VlR3cldCSGpOR0V1NC1aN3NxdFRvM2RHUVJ6VE5VSHJFVE8tZWlQWDhwZUpzNjM4YnBfSV83LVNMRnVwSG45MXFLVdIBVkFVX3lxTE41R1RJRXpOSVdXbTM4MEpETU1IbGZUc0U3cHBEeThoZ053TDRRRVVaVkVZS01yOXV2NS1qRmpWQm9RTlByaDBzUEZ5N2hqUTJYMndMNnhn?oc=5",
-          "publisher": "Business Recorder",
-          "published_at": "2026-12-15T05:04:56+05:00",
+          "id": "edea838ba802638b",
+          "title": "India's FY28 growth pegged at 7.2%; RBI may raise rates by up to 50 bps: Axis Bank",
+          "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxNZzEzaW1kWGdrVjRnUmRqQlFRazVxWnAtN0FWWjl6ZGthZmM4R3VrdnFvUTJUM2RkaDZYMFpUalItZjJPU1Rtc0VLMElQa05ySzlzU0VMek0xck01b2JWMkdxWWdWUV9IalI3WTlTUzJTU2JLZi03TllTTVJ6WTlMMW95OTRhNVVrX2RSaDBvNjE1R2JFZERWVHRrM3FuNTJXaUdkZkJNTFhXbTVaUTBLZlpaZ01McE9COTljTVhUSy1hNTlnSFdqSTNJalZRcGhldGl5N1B5U0JOd05Gc0tDTFFkdUtZN05OMkk3eW4wSjg2SEVWa2hNZkk4WG45MXRsekZ6allfSVhXSEVMd2w4Umh4a1ZabFFKa05mWWppeE0yVldRNE0wamJUZnY1OTM2ZUY2Z3RYZ1Fuazl2b1EyM1gtZ3hLTUwwSHl2cDBuTXc3SVRnUXhDTUUyMlUtZTjSAfsBQVVfeXFMT0tYNndpTXNsekZUNUFHNDN3T1NxZXcxWlB0Ukx1VmNmTXJwN21LXzliLUFFOWswVmVUN0N6elRSb0l3SGtGYmY5dGVibzhwNkQxWHNQUm1hVUFyVk8tLWFNYnFFUGFHU2lLTUpiZHBQQ0N6cGdHbEQ0OW1GVzl0S3dxUWxDYjBGZGhoM3JFbTZsUzBKRHJhQVZTaWdTdkxhMFBjdWFCcmJUZXRDbVJwZ1NyeGJvN2JSMnZOSnBuTmhTVklWSnVUY240d1VrRF9YajB0dFQzM2Nlc3RMUl9NOEdCTGJnc3k2aUhJZzFXdU5HUUFrYm8tNlZlWG8?oc=5",
+          "publisher": "The Economic Times",
+          "published_at": "2026-12-17T10:54:38+05:00",
+          "topic": "economy"
+        },
+        {
+          "id": "82d2e45db380d75c",
+          "title": "Gold Rate Prediction in India for 2026, 2027 and Next 5 Years (XAU/INR)",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONGk0cTF4RlY4U3dDbVZkT0VfcElNbTU4UTVOWUFIdnFzRWlWUl9kbVlQRV9nRkJsckg5aC0wT2sybjI4QVZ1a0ZRYmNqZnExSzlrdS05ZlFRWGllSHpnTW5tLVRodTF3S1J3aFhtMVBQR1RRS1hZYXo5SmFyOGFHSnJzcGZ6N25SMk1ueVFaUWZodw?oc=5",
+          "publisher": "LiteFinance",
+          "published_at": "2026-12-17T13:43:14+05:00",
           "topic": "economy"
         },
         {
@@ -132,14 +140,6 @@
           "topic": "economy"
         },
         {
-          "id": "82d2e45db380d75c",
-          "title": "Gold Rate Prediction in India for 2026, 2027 and Next 5 Years (XAU/INR)",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONGk0cTF4RlY4U3dDbVZkT0VfcElNbTU4UTVOWUFIdnFzRWlWUl9kbVlQRV9nRkJsckg5aC0wT2sybjI4QVZ1a0ZRYmNqZnExSzlrdS05ZlFRWGllSHpnTW5tLVRodTF3S1J3aFhtMVBQR1RRS1hZYXo5SmFyOGFHSnJzcGZ6N25SMk1ueVFaUWZodw?oc=5",
-          "publisher": "LiteFinance",
-          "published_at": "2026-12-16T22:22:09+05:00",
-          "topic": "economy"
-        },
-        {
           "id": "ea549fb09aac9a91",
           "title": "Stronger rupee and cooler commodities offer some relief as inflation stays near 6%",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdFVjaktrMXRFSWpFWHBCZjJPRVg4RzZsUE83WG5EVWZBZlNOOU9WdFZNT0JGZTdqMHVfZHVmVU5HYy0tcmI5OW0xNXdEa3loOGdfcVVZbVM1dHBHOGJyZ1NsLWplNS1pNWVWYjR1ck5YcTkwazZfRzFYXzAySUx1enFaLU8yWGNIejdydXpDQVo1N2FiSElNbDhXeHh5bU5DUjdFbzRhQ08?oc=5",
@@ -148,23 +148,23 @@
           "topic": "economy"
         },
         {
-          "id": "37091497546b6d84",
-          "title": "MCX Gold prices jump Rs 800/10 gram; silver rises Rs 1,600/ ahead of US inflation data. Key levels to trac",
-          "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNM3c1cVQ0d0pLSmJ3VmEydWxlMF9OR2trVFhJNjd3Q3lYQW5DZ3pzQ0hGYzJmSW43RHZyaHBYNVNFYV9mcURXeFhzOVpaVk8zSGlVTTdVMUpReGR2VGRpQ0ltcnVacXlxZmFUbTlwOUpTYXkxZHF4ZzlaNkNfYnYwcEpPZlF1T2tFaHptMUU5TnNJWkRLeEZ6cW5JamktWmdVVlpxM1JEeGl1eEZwUGFPT2VIU1E3a3J5UUsxeVdSUVJqemo0eENPS2tSQzRlU2xhX19VdE9GQjBGUnFENUV6TnJ6WUxqRFRmZWthd280YnU3XzJJYnlFcndEWWVVazR0YmdYN2kyNVpSZ2tJSmZlctIBlgJBVV95cUxPUFRnMWtWMURqRDhadTBHaWJ0cWFmeXEzbmp2a2ZpaFZ6SFVJNDEtdGZvMHZBUURUbHVIQ1FZM2JiQ3JnZEdHRjFJU2ZOWDJmbFBySWI4NjNtMVVZNjlEV3JKZ1BKZDNDX1Q0c2RuSzhxVzVCbExSR3JOVzA2Y0sxZ3ZfaG13emlZZlJRTjRicGtpaFJhUGM5Vk9Ja2N4YjNlYUlzTWRYdEFWREdhV3dFWl8tN1FiX0QwWFJsUVRpSUpWYXlaVEtIS1U1OE1zVUdqSHBDa21jRWhhd2wxZ2liVFd5UlhURENva3pBeGZXQmp2Z2RaNk51dDN6dXU5NVdfb0gwSUVTYUllMS1mUTRGTnF5S3FDZw?oc=5",
+          "id": "283e0f6e0b3feccf",
+          "title": "Gold eases on prospects of further Fed rate hikes",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNU1p0RENsNXZYWGR0eU5QR1BfUW44WjRPemVXQTZibFJBS2FEQnNzS2hmSEY5ZmluODZkV0F2ekctSGtlOUFWOF9Qd1Z6dUdVYmtXVGJmVkZIRk5Gbi15T2h1RFN4cHBEUDh6dDZmc2sxZEw1RlhzaWpGMGZXc1VTVTlUbzlfa3h4Zy1VbmtKNC04TFZ4em1IVFRmNjZ1STJwRU1yYjZkX2xkQlVqQlJmTdIBtgFBVV95cUxPSDNMU0plZVk2VEt1Ml9LM3lyU19uWnhOdS1icV9fdTI3NGY0WjQyZGh1VXV5R20teG9Ga2loVEVSVFBvcW9rbWtSNkxIOUVoajB3X3NON2xQQ20zaHhKQzVqZUN0UUQ2TDB6YzJhT1BHdlFORXA5Z1FvRk16WmxQQ29lSUtqaHdBQUJaN1hSODJkU2k2NHFDbEhITUsxRkZpZGtQNDJXcDVsakFRLTlzN2NfY19BZw?oc=5",
           "publisher": "The Economic Times",
-          "published_at": "2026-12-15T10:01:23+05:00",
+          "published_at": "2026-12-16T07:02:52+05:00",
           "topic": "economy"
         },
         {
-          "id": "f18b69552bcaacc1",
-          "title": "Opinion: Policy Rate Hold Is Right, Now Publish a Path – The Pakistan Daily",
-          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE0yQS1jVzlhbDhoLThOTEN3SnhxbTFQeVFWRHN6V3FNcVpVcUtzd1g2YVBmcmxVd3JZWkdz?oc=5",
-          "publisher": "Howl.Link",
-          "published_at": "2026-12-15T12:41:46+05:00",
+          "id": "056dbe4bc5f725cd",
+          "title": "How Pakistan Measures Large-Scale Manufacturing, and Why a Few Industries Move the Whole Number",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPOTN0UEFnQkhZT1hMT0FUSEh2VW8wZHJyX0pUWk8xLU9JUFJINW1sa05SbG1PcXQ0VzRkZlZqYUd5eVpzV3RTWjRWdmVKV0hDX3RfckNWQkZvVlVSQkVRVEtxTmM2ZzEyT1RyT3VXRzAwMVdhaGczcl9WZGxJU3FsSXVyQ2pLVkpNQlUyLUZCeTBRS25wRTJ5Nk5nU0VrV1NNSzlPQjVSNEluaGlBaUZWbTBVaU1sU2pneW1YMTMtQnI4SEd2OW9Rcm5B?oc=5",
+          "publisher": "UrduPoint",
+          "published_at": "2026-12-17T13:11:01+05:00",
           "topic": "economy"
         }
       ],
-      "fetched_at": "2026-12-17T03:43:45.351380+05:00"
+      "fetched_at": "2026-12-17T15:16:57.000534+05:00"
     },
     {
       "id": "business-2026-12-17",
@@ -174,11 +174,19 @@
       "context": "Company and industry developments can affect supply, stock availability and competition. Compare dated supplier offers before making a purchase decision.",
       "headlines": [
         {
-          "id": "fbb3185978c9a5cf",
-          "title": "Oman, Pakistan discuss expanding trade and investment ties",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdGhvd2s0UWYzdm00QVBpSGVFSnZrVUctQlY5Mm9DelR5ZFZxM1RDZXVvOG8yTUk4OU5TQWZPTnBWRXp5ZXVmSnJQck0xOWNBTi1GRFNLWXdEVW5zTGlHR2ZaUU4wWEpFT3ppZTRQNGhtV1d0aHdQcHRvdUVqQzlYRlpHbWVCQU40U0diX1RMdTBDZU9LSksxOGZmNzQ3UQ?oc=5",
-          "publisher": "Muscat Daily",
-          "published_at": "2026-12-16T21:18:37+05:00",
+          "id": "997964da4a5cf28b",
+          "title": "The IMF Deal Is Done: Now Pakistan Must Deliver Growth",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeUc0MzMzMXNGczFPRFRjREpjYTlOTXZwLUFfY2FxaURuUTJTTHhkc212MGJLdi1FRXk5X2txaGFBS2gxQTQ0VkFwQk1qb1IzUzdrR1k4Q3ZWempPREVCSmFVaUF4T1E5OVhReUxMbE4xRHVXNDFsVU50Zm1tUTQ5RkRPdFdNdVRGc0RtUXR3?oc=5",
+          "publisher": "Mettis Global",
+          "published_at": "2026-12-17T10:11:00+05:00",
+          "topic": "business"
+        },
+        {
+          "id": "78ea65ffa3705f15",
+          "title": "HUSI Company Profile - Husein Industries Ltd",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5TS3FEM2poTmlLVjZMbTlUa01MaFk0SjFwTWtySTU4NzdaWnhTRFhQSTZBUHpQOHpsUElaZzM0WHpIQ01MX0h2UmR2V2JaU2VlbFZMNWRJYkE?oc=5",
+          "publisher": "Investify",
+          "published_at": "2026-12-17T09:04:52+05:00",
           "topic": "business"
         },
         {
@@ -190,19 +198,27 @@
           "topic": "business"
         },
         {
-          "id": "4b9bfdde914ae6c6",
-          "title": "POL Company Profile - Pakistan Oilfields Ltd",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5mczFQOG5Tc2JJaWdHT1Q5MS1DeFFZVkZLNk9pY1kwN3JTWEN0Ymg0dlNSZUUwcjZRSWJUX0ZMbHBNZ3A4M1Z5QnFfeHljbXJkQVF0cEF4WQ?oc=5",
-          "publisher": "Investify",
-          "published_at": "2026-12-16T17:45:39+05:00",
+          "id": "fbb3185978c9a5cf",
+          "title": "Oman, Pakistan discuss expanding trade and investment ties",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdGhvd2s0UWYzdm00QVBpSGVFSnZrVUctQlY5Mm9DelR5ZFZxM1RDZXVvOG8yTUk4OU5TQWZPTnBWRXp5ZXVmSnJQck0xOWNBTi1GRFNLWXdEVW5zTGlHR2ZaUU4wWEpFT3ppZTRQNGhtV1d0aHdQcHRvdUVqQzlYRlpHbWVCQU40U0diX1RMdTBDZU9LSksxOGZmNzQ3UQ?oc=5",
+          "publisher": "Muscat Daily",
+          "published_at": "2026-12-16T21:18:37+05:00",
           "topic": "business"
         },
         {
-          "id": "811d078df0bee332",
-          "title": "Businesses reject high interest rate",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1rbXpjc2NiUTlMR3VRTmJZcnNRZVlBTU1JMTJSRUhZOURoTEg3M1JlTU9IYk9FblBnY0d1dk5kNTdDc3h5Q1JwZQ?oc=5",
-          "publisher": "Dawn",
-          "published_at": "2026-12-15T07:19:00+05:00",
+          "id": "e516ef8614b00b8f",
+          "title": "PM stresses public-private partnership to boost exports, industrial growth",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNX19xNmVDLTRaOGdTajZNazRCOVlhUkVvRTRWSUptaFQ0d2NVcWtZaThfX1F2c2ZHUnFxRTNJeWFHREk2d3pBajhkQllDbk5NNnhkNzNtWDdTSy1NcDZoUjJCS01Ub25jZkpiRE5GRkthUlE0SXRSeV8zcWVKSWZrRG9kQk9BSFBXc2Z0eTVqYi12S05PWTYtTksyREFTVXQzLWNIWjE3NWVQWkp4?oc=5",
+          "publisher": "The Nation (Pakistan )",
+          "published_at": "2026-12-16T16:59:37+05:00",
+          "topic": "business"
+        },
+        {
+          "id": "1bf3cf965ca18ca9",
+          "title": "AGHA Company Profile - Agha Steel Industries Ltd",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9FUF9SWWhoSnFXU2kwMEtHVVJBOG1aUm95WTZKMHZZUnlEVHo1UlJaYW1ZMXBWaDlqS1RLdEUydXl0X0gyQzk0X2FXVFo4b3dHQUF1MVBrUG0?oc=5",
+          "publisher": "Investify",
+          "published_at": "2026-12-17T05:10:50+05:00",
           "topic": "business"
         },
         {
@@ -214,31 +230,15 @@
           "topic": "business"
         },
         {
-          "id": "5cf5e3606b175fb3",
-          "title": "LCI Stock Discussion and Investor Sentiment - Lucky Core Industries Ltd",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4d21pREZpOHBqallsRUZ1enhVcmprenRDbTgzeGRyV0ZPMlIzeGJDMHpUdjJ4UjYwbEhRWUhLVHB1MzgtQUVHNnZFRDVibDMyRkl3MVF3RU00dkk?oc=5",
-          "publisher": "Investify",
-          "published_at": "2026-12-16T21:26:18+05:00",
-          "topic": "business"
-        },
-        {
-          "id": "8728025f2cf209cc",
-          "title": "Cyberview’s CLLA 22 puts 8 start-up finalists in spotlight",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWWZlMHd5X0tQb203WjROaGM5a0Z0TW9ha0NiYkpveVFFb3F4QmZ0dFhDQkhyQWVWVjNsWk5KLW5HcjhRRDR2SENSZ2k3M1RydXRqRnZjMm9aelZEVzRFTW1qOW5iY18tbzZFY2JVeFFHWkVCb2RXbUEtNzdjRnVRYktJMXFFS1U1TnZURmtUTkl0dkNFamZwRS03Y1l6cW1EdXhF?oc=5",
-          "publisher": "The Malaysian Reserve",
-          "published_at": "2026-12-16T06:19:49+05:00",
-          "topic": "business"
-        },
-        {
-          "id": "bd17818ac2ea5a20",
-          "title": "DIIL Company Profile - Diamond Industries Ltd",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4tcVRaVi1rUy1EXzdFY0plclR4dklGYlZLVWVoOWJIc2xTZ1Bna3NPZGl0OWlwU3VadzBubkV4aUlRTEhmRTRMLUdvMmtzZjg0SkF0S2tkTGU?oc=5",
-          "publisher": "Investify",
-          "published_at": "2026-12-15T22:05:35+05:00",
+          "id": "7a78afcb0c6a5775",
+          "title": "Omani-Pakistani Business Meetings Discuss Means of Enhancing Economic, Trade Relations",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUTlOZzFGWTQ0S0lhV09nWFVkbXBZRk9mUHFsTllSbnppRTZMQmhrNUtfNlNZS1NNVFQ2b2E3Q2VmTEgyb0pPWFpRR3RuUHA4U1RNOUpKeG83cXJITUxoc2xYQkROTGdOZHVPUjJuTkU4ejhHYUlYSVhldFlYZFlEYTVMS2dYUmpfTUtSN2l3Sk9vYXVDeGhHX0tQMFV5MjFoQ0Z0bXpUMTd2eTM4NXR6ZG0yNW94SkRiaEYxTGhfb2E?oc=5",
+          "publisher": "Fana News -",
+          "published_at": "2026-12-16T19:33:01+05:00",
           "topic": "business"
         }
       ],
-      "fetched_at": "2026-12-17T03:43:45.351380+05:00"
+      "fetched_at": "2026-12-17T15:16:57.000534+05:00"
     },
     {
       "id": "trade-2026-12-16",
