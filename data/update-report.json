@@ -2,62 +2,62 @@
   "fetches": [
     [
       "karachi",
-      "<urlopen error [Errno 101] Network is unreachable>"
+      "HTTP Error 404: Not Found"
     ],
     [
       "forex",
-      115193
+      114093
     ],
     [
       "gold",
-      115257
+      115459
     ],
     [
       "silver",
-      137130
+      137148
     ],
     [
       "pso-history",
-      231471
+      231473
     ],
     [
       "samsung",
-      727442
+      727997
     ],
     [
       "xiaomi",
-      657757
+      657723
     ],
     [
       "vivo",
-      632625
+      632746
     ],
     [
       "oppo",
-      665645
+      665774
     ],
     [
       "realme",
-      667015
+      667139
     ],
     [
       "infinix",
-      678882
+      679045
     ],
     [
       "tecno",
-      656866
+      656991
     ],
     [
       "appliances",
-      992479
+      982740
     ],
     [
       "pbs",
       346846
     ]
   ],
-  "checked_at": "2026-12-18T09:56:56.480334+00:00",
+  "checked_at": "2026-12-18T19:55:28.921609+00:00",
   "sources": [
     {
       "source": "PSO dated fuel archive",
@@ -73,7 +73,7 @@
     {
       "source": "Published currency tables",
       "status": "parsed",
-      "observed_records": 36,
+      "observed_records": 26,
       "new_records": 0
     },
     {
@@ -102,7 +102,7 @@
     {
       "source": "Furniture and power-tool variant listings",
       "status": "parsed",
-      "new_records": 0
+      "new_records": 5
     },
     {
       "source": "Suzuki manufacturer vehicles and marine engines",
@@ -111,11 +111,11 @@
     },
     {
       "source": "Toyota manufacturer vehicle price configuration",
-      "status": "manual_required",
-      "reason": "[Errno 2] No such file or directory: '/home/runner/work/pakistan-price-watch/pakistan-price-watch/raw/corolla.html'"
+      "status": "parsed",
+      "new_records": 0
     }
   ],
-  "quotes": 6563,
+  "quotes": 6571,
   "manual_queue": [
     "Verify new image rates before transcribing; source sheets refresh automatically",
     "Unsupported sources retain their dated quotes"
