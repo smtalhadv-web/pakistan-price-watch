@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-19",
+  "checked_at": "2026-12-20",
   "observed_offers": 2642,
   "sources": [
     {
@@ -158,7 +158,7 @@
     {
       "url": "https://priceoye.pk/mobiles/apple?page=2",
       "status": "parsed",
-      "observed_offers": 14
+      "observed_offers": 13
     },
     {
       "url": "https://priceoye.pk/mobiles/apple?page=3",
@@ -253,7 +253,7 @@
     {
       "url": "https://priceoye.pk/trimmers-shavers?page=2",
       "status": "parsed",
-      "observed_offers": 35
+      "observed_offers": 36
     },
     {
       "url": "https://priceoye.pk/trimmers-shavers?page=3",
