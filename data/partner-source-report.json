@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-20T00:13:02.107438+05:00",
+  "checked_at": "2026-12-20T14:40:43.204964+05:00",
   "quotes": 22495,
   "checks": [
     {
@@ -60,7 +60,7 @@
       "store": "Metro",
       "url": "https://metro-online.pk/",
       "status": "parsed",
-      "offers": 226
+      "offers": 228
     },
     {
       "store": "Foodpanda / Kifayah",

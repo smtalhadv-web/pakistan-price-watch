@@ -1,6 +1,6 @@
 {
   "checked_at": "2026-12-20",
-  "observed_offers": 2642,
+  "observed_offers": 2643,
   "sources": [
     {
       "url": "https://www.zahcomputers.pk/shop/",
@@ -158,7 +158,7 @@
     {
       "url": "https://priceoye.pk/mobiles/apple?page=2",
       "status": "parsed",
-      "observed_offers": 13
+      "observed_offers": 14
     },
     {
       "url": "https://priceoye.pk/mobiles/apple?page=3",
