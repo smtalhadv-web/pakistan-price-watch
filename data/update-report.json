@@ -6,11 +6,11 @@
     ],
     [
       "forex",
-      115640
+      114671
     ],
     [
       "gold",
-      115905
+      115953
     ],
     [
       "silver",
@@ -18,31 +18,31 @@
     ],
     [
       "pso-history",
-      231473
+      231475
     ],
     [
       "samsung",
-      727854
+      719216
     ],
     [
       "xiaomi",
-      657851
+      654498
     ],
     [
       "vivo",
-      632746
+      630350
     ],
     [
       "oppo",
-      665770
+      662608
     ],
     [
       "realme",
-      667139
+      664581
     ],
     [
       "infinix",
-      679009
+      676535
     ],
     [
       "tecno",
@@ -50,14 +50,14 @@
     ],
     [
       "appliances",
-      990592
+      982827
     ],
     [
       "pbs",
       346846
     ]
   ],
-  "checked_at": "2026-12-21T10:59:36.931371+00:00",
+  "checked_at": "2026-12-21T22:41:26.230342+00:00",
   "sources": [
     {
       "source": "PSO dated fuel archive",
@@ -97,12 +97,12 @@
     {
       "source": "Additional mobile, laptop, watch and audio listings",
       "status": "parsed",
-      "new_records": 0
+      "new_records": 3
     },
     {
       "source": "Furniture and power-tool variant listings",
       "status": "parsed",
-      "new_records": 11
+      "new_records": 0
     },
     {
       "source": "Suzuki manufacturer vehicles and marine engines",
@@ -115,7 +115,7 @@
       "new_records": 0
     }
   ],
-  "quotes": 6593,
+  "quotes": 6601,
   "manual_queue": [
     "Verify new image rates before transcribing; source sheets refresh automatically",
     "Unsupported sources retain their dated quotes"
