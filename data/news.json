@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-22T03:41:45.470366+05:00",
+  "checked_at": "2026-12-22T15:38:45.462402+05:00",
   "checks": [
     {
       "topic": "economy",
@@ -7,12 +7,12 @@
       "headlines": 8
     },
     {
-      "topic": "business",
-      "status": "updated",
-      "headlines": 8
+      "topic": "trade",
+      "status": "failed — previous dated posts retained",
+      "reason": "HTTP Error 429: Too Many Requests"
     },
     {
-      "topic": "trade",
+      "topic": "business",
       "status": "updated",
       "headlines": 8
     }
@@ -116,9 +116,9 @@
           "topic": "economy"
         },
         {
-          "id": "95fa4443f65eda7e",
+          "id": "805cbe45493d7007",
           "title": "Macroeconomic figures projected to worsen in ongoing fiscal year than FY26: IMF",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9ZX09YNlBmaVdqZW1yVV9zQUMxOHNuTmlCb0E3bDY3Sk1FeGxwN21DcVp6RmpEbVBWV3Z0UWx1MC0wTnBOS0JR?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUERnMjVETnhEQ1RYNDZsOTAtYzBsc0tzMVBDQ190VDFxN1BnanMzaG9SS1NMLTdOMVBwdWF1VkVQbTdfRVNTZHpiaE8teWl3RFBRM0p1ZlRvVGsyZkdMbGNWb0gyS25OMFVDY1pPRTktWDdnTjNqcFRmQkZGdFN3QkRGOVltVlhTekRMU0xidjJMZjYtUWhERWFzdzlCQWszVXlfd0VLTDJDLXUyZWVIZTd3QjROXzRaSlE?oc=5",
           "publisher": "Geo News",
           "published_at": "2026-12-21T12:59:00+05:00",
           "topic": "economy"
@@ -128,43 +128,43 @@
           "title": "Gold falls Rs700/tola as global prices slide",
           "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQajZVLXMwT1h6SllXVjJVaWdvY1duRV9xSG9qVlVUNC0yOE03UmNBbWllekNJa0FNVzQ1Qm5iU2p1VmlvWDJ3WTBab0QwSFZ1NER2ZDdWbmdYLXBzTUVRUXBUSHh1V3pmTXBNOHp5SElUNEVCZ2ZzekhLWmo5QXFlU01FcUVwVlXSAY8BQVVfeXFMTldDb2cwc3V3ajVPVlhFOUpBWmdmMHhWdkd6ZHdDeEx1QnUwUHppazZxaUl2SGM1TThQcG12bkNXMHRsaGxnZTBHbmxxemYxOGhwSjhqREZnQndEOFhzQTZnYnZ1azhtZzdaUE83dkdEVWtCOUd5dmlJNmZHYm5iNEh1aDJ5ZkdqbjZjdU91Mzg?oc=5",
           "publisher": "The Express Tribune",
-          "published_at": "2026-12-22T03:09:32+05:00",
+          "published_at": "2026-12-22T03:10:48+05:00",
           "topic": "economy"
         },
         {
-          "id": "881a962ec91b681c",
-          "title": "Currency in circulation up 140% since demonetisation: Government tells Parliament",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPbDZoUmR0ZHhNbHZfRE9fNW9EeU5kZHNISThjcFBxMUVXdmhUT2RUd3prZndSV042NjE3Yjd2QVlnVE9SWkVvLVJycnNEN3NyR1JBMk1CNVgxZ2V5WnBGY2EtZFJiWk9pSGVxaUpDQjh5a3RpQU1lUmtsencwY1U2N0oxZUtwNzRsSUpnb1h3Y1BucElqa0s2Mk01b0hUMi0tWXNiNWZkUjNuMzBqM3JhcTF2RUZ1WDhhWk1YWk9TREpzUHpVNlpzSTE5TndJRUZNRGFmWk1FcmZWX09LZm9LYlFvNktaSHBZcFHSAe8BQVVfeXFMTVZkM1lNb1VZNzVhTHI3S0lnUXdPS0E5RkFIbW1uQjZ6d3A0R3BveVBBejJzVlFfMEc3eFZHQm55TlBIQnNWSjNxN3N3TGM1dkVJVFB0MUtjUUxzd1hybExuZjRjN0t6ZjdOVW9wcWZSRU5MbzlSM0Z6OHA5OWVhZV9teS1jNEVnS1hUY2k3UnVVVGpUN2txX1JOVnhyalVfVzZHTTNaRFU4SUlHMU02bkhJT0RQZHo4VTd3dl9renAzdlc2M0hzeGNYLWtxOG5lajhmcWE4aW15WERzaDE2Ni0tbDZXSGdVcEo1a1E5UHM?oc=5",
+          "id": "ed2702887f36d3d5",
+          "title": "Gold ETFs slipped, silver ETFs crashed: Are multi-asset funds a smarter bet for 2027?",
+          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNLU5od0R5SlRyQXpRTXFLMVVNM2loSTY1WHZpc0ttMmk0eVNoekNqdVZEMDZQWHlWaGFiczVYZlhUWXlGLVFpU09OWmJic0NhR1NOd3RFR1UwQmxWTzFabHQ5NlJxSDBSNnFkSGhONWVFWGpycTd5dTRCNmsyOE9YNTFuOFNjQXk3R3FEZEdiSW5raW9zYjhTMjBWQUtxNUQ0UWdOZVFnYkdudFozd3BUZWhzVWRuaW9BYkZSLWZaRG9vN24ta1FrWGNUVjA0b2dETWJ2X2JpNzd6RjZHYWFIMnhfRkRZbThXTTA4clpacHBRNjhyOWczUXVOdFhHRzRDU2h1VEYwckw?oc=5",
           "publisher": "The Economic Times",
-          "published_at": "2026-12-21T20:18:20+05:00",
+          "published_at": "2026-12-22T11:45:00+05:00",
           "topic": "economy"
         },
         {
-          "id": "f5e5978e8eb8d55e",
-          "title": "MCX Gold prices at Rs 1.25 lakh; silver gains Rs 2,300/kg as traders eye US inflation data this week. Key",
-          "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQY3BuWV9FXzNuUVFUWFdZREFwX2FPWWZtczJCSE81U1BnR19rdXhrT0hubnB6R1RGRXFwZnl3Zmh4bWFuRVV1OXBYbzdtRjFUMXJ2dHA0djVRTXFfaEwzRHhQUDVKWmk3NnVHWDdFR3hWMXhOSGpTUGRlZHE5NktNejhhcUs2X3l0RHpja0lHalJVd090ZngxMjZ4QjBIc0NraV9ZeHRuSEgtWHZ2NkRHWC1VWlZ2amJzWlZ0X1VqZ3JEUDlSQkIwc25tZnQ4b2pIT3dNMWduQVhjSUg1YkhsRDhLM3RObjd5VTdmd1JWTHI4OUFjV0lNdlYteUd6ZDItM3dhMW9wWlNGazVoUC05UVNGZ0NpQUNwWHFDOUJCdVNLbXfSAagCQVVfeXFMUDVWcTF0NWctcDRyZ2hHSHlOUGlSbC1ENVgtSW5uQy1FX1ZoQWlzRXRPUUptVnRVNUlfY2hUdnh4RjJGYThsSlh0VC1hYVNycDhuRnVoNXV5SWtZN2NqaE1wUWlaTWJRVi13ekhJeTNyNzJlQ2lUZDZUc3JRS0JNYzdsbG5hVUZacHQ1VWJCUkV5SzhoOGV6UC1EbkthdjdfRjNIbTVReXdHTHZneGtJeUo2Z2RPcGVJekhjSkpYSy0yeElheDNMYWt5a3p0RWhEZmE3dTJ3MlZvMTU3TVlLYS1wMzA1a29PT1VLdmR3VDJISlVQYUV6U0E1WFgtWmNkaGNtNWQ4RTFiNElpOU5vTG0xdU9lY0ZXeWhhWU81YXplTXY4NEFqeTQ?oc=5",
-          "publisher": "The Economic Times",
-          "published_at": "2026-12-21T10:09:45+05:00",
+          "id": "c660452ab83c2f97",
+          "title": "USD/PKR: Pakistani Rupee Reaches 52-Week High as Appreciation Continues",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBxenUtMFY0SzRwNlpqTTktMDRPMnEwZmdIaVc0cE1mUGRINFFQNWMta0pybGo0SUt6cnY2a0tWaUN2MUkxVnR1MVJBdk9ncm9oVW5ZRlgycmJ0QTgtckhsbmFTWVNuek12WEdWOW5jYw?oc=5",
+          "publisher": "EBC Financial Group",
+          "published_at": "2026-12-22T07:27:00+05:00",
           "topic": "economy"
         },
         {
-          "id": "03c4ab31640540f9",
-          "title": "What the Real Interest Rate Is, and How to Tell Whether Your Savings Are Really Growing",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMXdUOUJOZXlWZXowVG5JR040QXN5WkZvMXhXb2ZPU0gtUm5la1R3YzhJZHk2MjlpREk1SlRUOE9JRE1idU84bU5FYmtyOWNYQV9YTkxWRFFvcV9JQlE0UGhfRWtJeElwSWRMVTlsSEVCLVNUUnZlci15U2FyV1RQMVVfZElKZjlHWjlKVzRNZTg5bUF2V2FlWkhIand0RDRBV1J6R0Z1cnpveWlqUWp1S1V3bGFIYjd2UGhPSw?oc=5",
-          "publisher": "UrduPoint",
-          "published_at": "2026-12-20T11:18:28+05:00",
+          "id": "b1855774d13274c9",
+          "title": "Indian rupee likely to weaken on return of oil risks, trading activity set to thin",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOR3RpcXEzU0RPUWdEeHpmMTBkQzVNVW1mREFlV0dFbmhkOFdMeWhrTkg1SEVPV01aYmlGdFNKUFU1M1Rxei1hR3dfQ0VrZm1LdktfS3RkcU9JN0s0Y19taUJBekc3aHJqR2d1cW1vTHdaaFA5MVpaSzJRS1NhMDRoTmF5TzVEYXBfTmhGV044RDlzVl9ObzhsclNhbFF5QWY0b2lUWDUyQlF5a2dCOUFZX3lyeVBtWkEwcnl5cnhB0gFWQVVfeXFMT0RrSHctdUZGcmdHMV9Hc3VNVl9GeWo4VUllSDQ2cW9xbEJIXzRRa244c19MZGkzLUwtRmlSMVBrYmJSckVWd3M1WW55ZHp2OFFxMk9YU1E?oc=5",
+          "publisher": "Business Recorder",
+          "published_at": "2026-12-21T07:44:13+05:00",
           "topic": "economy"
         },
         {
-          "id": "d61197b1e146b6c4",
-          "title": "Why Pakistan's Banks Lend More to the Government Than to Businesses, and What Changes When It Borrows Less",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTkl3YXJVNHdBWHl1Y1A1ekdkbUJ1YUozakF6d20tTkd5blN0Y2xveXNtVjFQNVR4WXUyd284d2NXUFgydXRzZHpGdkp3Q3JVd28xNEt1UlA0c2JHTlpObElLN1V2cmlMVkRzS2tHd1Zzb19KeXk1TE9xMGZnTUhpWFB5UV8xNndtaEVIdTZBdlliMmpQbzY3bHNiMG5LNjg4VFlHQ0NrQVhFeTZVajZDVExiOU8zQVU?oc=5",
-          "publisher": "UrduPoint",
-          "published_at": "2026-12-21T15:22:26+05:00",
+          "id": "92fba034e10b62f2",
+          "title": "Economic well-being and kind of govts in Pakistan",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNmhCcnE4bGlhWUY4bVZXZ1FTdXVCdHBYOFZSWGxkN1k3WWtiTEo5TkU0eTY1NzhOay05SVdTdGhPUWcya2F0MlY5bHJkZmZQTmNxcmg3Qms2RFZOWDRHQUN3TmM5TWdBaWNEa3RFU3VLZjNKUU9rUEVxNm1xM0daLTRrRVhIM2syOEFpSUZfX0lMNGfSAVZBVV95cUxPT3p0RmRVRGlTUHdSQmJHQzNiUm1BWVBLOElRRVdXZU1uc1lrMVFOd1Y4OG5jN1k1Zjc5dndyb3ZKdlk3QldROGRpMmJNMGNrbUNnYmJBUQ?oc=5",
+          "publisher": "Business Recorder",
+          "published_at": "2026-12-21T03:12:09+05:00",
           "topic": "economy"
         }
       ],
-      "fetched_at": "2026-12-22T03:41:45.470366+05:00"
+      "fetched_at": "2026-12-22T15:38:45.462402+05:00"
     },
     {
       "id": "business-2026-12-22",
@@ -174,19 +174,11 @@
       "context": "Company and industry developments can affect supply, stock availability and competition. Compare dated supplier offers before making a purchase decision.",
       "headlines": [
         {
-          "id": "a63fbb96d6e9dab7",
+          "id": "082f85e666db6799",
           "title": "Foreign investors explore business opportunities in Pakistan",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeWdVTk50b3RzWWl2U2dsQmlCODh6NzlJR0VHRFNFNHgzVFNRSVFSUEREbTRZZG52OVhtejRPX1RSbTQ1RWlTdVpOOEJhTFRIS09NR1FwT3ZDOHBpcUgzZnFRT1hWWHItMk81U3VCNzJvVjdZWGpVMFJMYjBMOXotT250NWRGWE0tWUlSemw2VXo5NXZjemNoMkg1bzFxNzYyR1HSAVZBVV95cUxNQksyYVczZEtsWjNSZzU5UlgxbWZydlF0dzFEV1piR2o4dlk0Z3dETGdhbjNpbjBMa2diTzBIeEFpTFlQVk1QMF95aXVWY0pIYnJlTnBKUQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1FRkxrQ2RCMnQwdmhGbjlnbFRLSVo2SG5pYnFkUjRpUk5xbjd5Tmxfd2J2R3llZlU5cV9IUHJqMm5qOHZjVU9sM0RJOTNZTTZq0gFWQVVfeXFMTm9HQk5EUm9FNWFLUmVBOXhHWUF1MlB5NHloR3hnaTVsb25MbVhJa195N0dpTG9KODZZM2piUS1IMmtwUW5LWDE5SEZkUWhlVzZscVlpZHc?oc=5",
           "publisher": "Business Recorder",
           "published_at": "2026-12-22T02:20:39+05:00",
-          "topic": "business"
-        },
-        {
-          "id": "2e0c0b9fca11044f",
-          "title": "Jam invites Omani businesses to explore investment opportunities in Pakistan",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTkJROXR5T1FvdkU4Rk8xTUlLQklHRmFxSWhTMWExbEZEWi0zOGFLd21RV1gtWXdhRXM5Tk9JRndVTDZDVlRxX2FzS21VWGF1VTR5OEZKeHBwc3k1U19xVGFZXzFUZldjSEI1YkdocFMxckRJMXRrQ0Fwa09FSFVfYW1kSi1vWk4xQkhlTUZUY1B4TURCMWdQMjIyc1lhUVNTYy1NY1F2LXNtMFU1MTk0S213Ql9VblVGeEx3OTktNEthQk10Q05wRnZaZlI?oc=5",
-          "publisher": "SUCH TV",
-          "published_at": "2026-12-21T15:05:19+05:00",
           "topic": "business"
         },
         {
@@ -198,19 +190,19 @@
           "topic": "business"
         },
         {
+          "id": "2e0c0b9fca11044f",
+          "title": "Jam invites Omani businesses to explore investment opportunities in Pakistan",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTkJROXR5T1FvdkU4Rk8xTUlLQklHRmFxSWhTMWExbEZEWi0zOGFLd21RV1gtWXdhRXM5Tk9JRndVTDZDVlRxX2FzS21VWGF1VTR5OEZKeHBwc3k1U19xVGFZXzFUZldjSEI1YkdocFMxckRJMXRrQ0Fwa09FSFVfYW1kSi1vWk4xQkhlTUZUY1B4TURCMWdQMjIyc1lhUVNTYy1NY1F2LXNtMFU1MTk0S213Ql9VblVGeEx3OTktNEthQk10Q05wRnZaZlI?oc=5",
+          "publisher": "SUCH TV",
+          "published_at": "2026-12-21T15:05:19+05:00",
+          "topic": "business"
+        },
+        {
           "id": "99ef93b116ffec44",
           "title": "PM to Lead 170 Pakistani Companies to Oman to Explore Trade and Investment Opportunities",
           "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLUVacVpna2ptMzk0Sk5iSGVaVXlUdGx0cEZkTlFoSDNYZ1E0MEwxaGx1WDREekJOX01NM2pQaU1zSU5LUXgtYTE2YnFaTHJBX2hvUVVuVWpPY0lwVXFxb2VRQ2Jxc3NqYnEwc0VCamQwZW5QRjI0cHA3VWJ0Q2lrVHQ2OUw1dWVQVlBncmlINmQ1bEVuNk9PQTVCVHN5TXhOTUpwVElvTmpDRURuQzZaZXJZVlV3QmVMWXkxdmhB?oc=5",
           "publisher": "Energy Update",
           "published_at": "2026-12-21T11:51:35+05:00",
-          "topic": "business"
-        },
-        {
-          "id": "1ab13048d957724e",
-          "title": "Retaining foreign capital",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5BMUFGeGlUbllMamh4TnItSzdlTW51SFB5WVJTNGVaUGhHX3g5Vi1mdnppTGpldlNyU2d0UVQ1R3p5MHRJdmdLOQ?oc=5",
-          "publisher": "Dawn",
-          "published_at": "2026-12-21T06:47:34+05:00",
           "topic": "business"
         },
         {
@@ -222,23 +214,31 @@
           "topic": "business"
         },
         {
-          "id": "babcf0f92ad4d9ce",
-          "title": "Pakistan PM in Oman to discuss regional developments, economic cooperation",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOazA1Znk5Nm1CUTdwM3lfMWxVT04zdmw0WEJ0bm5IdW1iaU9TZzhkR09vWDVNLVJKVjVNMG40MHZ3akMyUnpnV2t5aTRJTVNXTWJ6emNTb05PeUdWUjl0WkNIU1kyTk14MGtxcF9nZVNhcEFRZkx2X2x4TWRuRkJVeUhvLU9uRUhIdzk4UzI3Q3pNYXNVNkwzRjQ4V0QyMXFieFNodWpaVTh5cmdldng4VW1aUnU?oc=5",
-          "publisher": "Arab News PK",
-          "published_at": "2026-12-21T14:25:48+05:00",
-          "topic": "business"
-        },
-        {
           "id": "1173b9ff750e3198",
           "title": "Pakistan-Oman ties set for stronger economic partnership",
           "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaU51Y0hFcHpSS0ZOLTBWRFE5VG5tb3NGYWVlTE5LV0EzMnZiaWZxNWlSOWFOcUxYOTFOZ2E5SUxvVkNnSWJnRjhxaFoyMjc0UHBwMTVUWnR5VldaWDh5WWtJd3hBeC1uUkNFckt3dTgwdVk4YzlYSkktSVBJOVAwcDZ5Yk1STzZOTS13ag?oc=5",
           "publisher": "Trade Chronicle",
           "published_at": "2026-12-21T20:36:16+05:00",
           "topic": "business"
+        },
+        {
+          "id": "3954f1f03a2bcde1",
+          "title": "HPHL invests Rs8bn more in Mega Motor",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5CYTd4ZC11TmE2REg5WFNhZUtlYVlZUUlWRm55bjZDcnlDY3M0bFE1RGoxVkxGeVFCLVFtWFZtRjk2OWN5eW83RkxvSHhpaHVfLUVwSHN30gFWQVVfeXFMTkJhN3hkLXVOYTZESDlYU2FlS2VhWVlRSVZGbnluNkNyeUNjczRsUTVEajFWTEZ5UUItUW1YVm1GOTY5Y3l5bzdGTG9IeGlodV8tRXBIc3c?oc=5",
+          "publisher": "Business Recorder",
+          "published_at": "2026-12-22T02:20:40+05:00",
+          "topic": "business"
+        },
+        {
+          "id": "a06c7743757df33b",
+          "title": "Oman-Pakistan ties gain momentum, opening new horizons for trade and investment",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTURXZmJMQlRadVNLdTBkVXJSSTk5dXR1VGdWQTdraTV5NTRoMTZBdUc4UDU1bXk5VkpNOE5LemVCSXBhaU1heHp1SE14UDNlVGR6SURfMFB2ZWxPWmRTXzFTWVFPN1NZMGdYU3V6dDNYcXBFNHlsdDE4YjhrRU95clBrbFp2WHJNRE92aXRPekZ5TnpqeUE0MDdOVjV1LXB1dXdKaG9RYmpZbU56dGNkWjRqWlF0bUZw?oc=5",
+          "publisher": "Times of Oman",
+          "published_at": "2026-12-20T16:59:00+05:00",
+          "topic": "business"
         }
       ],
-      "fetched_at": "2026-12-22T03:41:45.470366+05:00"
+      "fetched_at": "2026-12-22T15:38:45.462402+05:00"
     },
     {
       "id": "trade-2026-12-21",
