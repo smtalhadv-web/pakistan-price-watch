@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-12-22T20:57:20.808318+00:00",
+  "checked_at": "2026-12-23T10:38:44.533240+00:00",
   "checks": [
     {
       "store": "Al-Fatah",
       "url": "https://alfatah.pk/products.json?limit=100",
-      "quotes": 100,
+      "quotes": 105,
       "status": "updated",
       "error": null
     },
