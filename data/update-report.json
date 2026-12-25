@@ -2,15 +2,15 @@
   "fetches": [
     [
       "karachi",
-      "HTTP Error 404: Not Found"
+      "<urlopen error [Errno 101] Network is unreachable>"
     ],
     [
       "forex",
-      114680
+      113580
     ],
     [
       "gold",
-      115652
+      115666
     ],
     [
       "silver",
@@ -18,23 +18,23 @@
     ],
     [
       "pso-history",
-      231482
+      231481
     ],
     [
       "samsung",
-      665831
+      665841
     ],
     [
       "xiaomi",
-      596808
+      596865
     ],
     [
       "vivo",
-      576664
+      576914
     ],
     [
       "oppo",
-      605182
+      605026
     ],
     [
       "realme",
@@ -50,14 +50,14 @@
     ],
     [
       "appliances",
-      786719
+      784709
     ],
     [
       "pbs",
       347107
     ]
   ],
-  "checked_at": "2026-12-25T10:56:00.212521+00:00",
+  "checked_at": "2026-12-25T20:45:32.714480+00:00",
   "sources": [
     {
       "source": "PSO dated fuel archive",
@@ -73,7 +73,7 @@
     {
       "source": "Published currency tables",
       "status": "parsed",
-      "observed_records": 36,
+      "observed_records": 26,
       "new_records": 0
     },
     {
@@ -111,8 +111,8 @@
     },
     {
       "source": "Toyota manufacturer vehicle price configuration",
-      "status": "parsed",
-      "new_records": 0
+      "status": "manual_required",
+      "reason": "[Errno 2] No such file or directory: '/home/runner/work/pakistan-price-watch/pakistan-price-watch/raw/corolla.html'"
     }
   ],
   "quotes": 6626,
