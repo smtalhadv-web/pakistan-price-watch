@@ -6,15 +6,15 @@
     ],
     [
       "forex",
-      114547
+      114680
     ],
     [
       "gold",
-      115474
+      115652
     ],
     [
       "silver",
-      137230
+      137221
     ],
     [
       "pso-history",
@@ -26,11 +26,11 @@
     ],
     [
       "xiaomi",
-      596824
+      596808
     ],
     [
       "vivo",
-      576661
+      576664
     ],
     [
       "oppo",
@@ -46,18 +46,18 @@
     ],
     [
       "tecno",
-      596856
+      598366
     ],
     [
       "appliances",
-      791218
+      786719
     ],
     [
       "pbs",
-      346838
+      347107
     ]
   ],
-  "checked_at": "2026-12-24T20:46:04.871248+00:00",
+  "checked_at": "2026-12-25T10:56:00.212521+00:00",
   "sources": [
     {
       "source": "PSO dated fuel archive",
@@ -73,7 +73,7 @@
     {
       "source": "Published currency tables",
       "status": "parsed",
-      "observed_records": 26,
+      "observed_records": 36,
       "new_records": 0
     },
     {
@@ -97,7 +97,7 @@
     {
       "source": "Additional mobile, laptop, watch and audio listings",
       "status": "parsed",
-      "new_records": 1
+      "new_records": 0
     },
     {
       "source": "Furniture and power-tool variant listings",

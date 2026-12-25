@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-25T01:46:17.355231+05:00",
-  "quotes": 24312,
+  "checked_at": "2026-12-25T15:56:22.522107+05:00",
+  "quotes": 24314,
   "checks": [
     {
       "store": "Chase Value",
@@ -60,7 +60,7 @@
       "store": "Metro",
       "url": "https://metro-online.pk/",
       "status": "parsed",
-      "offers": 231
+      "offers": 228
     },
     {
       "store": "Foodpanda / Kifayah",
