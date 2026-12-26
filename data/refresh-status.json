@@ -1,6 +1,6 @@
 {
-  "started_at": "2026-12-25T20:44:30.664978+00:00",
-  "completed_at": "2026-12-25T20:46:17.455894+00:00",
+  "started_at": "2026-12-26T10:27:36.606871+00:00",
+  "completed_at": "2026-12-26T10:28:03.541644+00:00",
   "status": "partial",
   "timezone": "Asia/Karachi",
   "scheduled_times": [
@@ -11,49 +11,49 @@
     {
       "name": "collect.py",
       "status": "completed",
-      "elapsed_seconds": 60.5,
+      "elapsed_seconds": 3.6,
       "detail": ""
     },
     {
       "name": "download_sources.py",
       "status": "failed",
-      "elapsed_seconds": 0.4,
+      "elapsed_seconds": 0.5,
       "detail": "  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/pathlib.py\", line 1027, in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors) as f:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/pathlib.py\", line 1013, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/pakistan-price-watch/pakistan-price-watch/raw/karachi.html'\n"
     },
     {
       "name": "ingest.py",
       "status": "completed",
-      "elapsed_seconds": 1.4,
+      "elapsed_seconds": 2.0,
       "detail": ""
     },
     {
       "name": "expand_fetch.py",
       "status": "completed",
-      "elapsed_seconds": 30.4,
+      "elapsed_seconds": 2.1,
       "detail": ""
     },
     {
       "name": "expand.py",
       "status": "completed",
-      "elapsed_seconds": 1.2,
+      "elapsed_seconds": 1.8,
       "detail": ""
     },
     {
       "name": "commerce.py",
       "status": "completed",
-      "elapsed_seconds": 7.6,
+      "elapsed_seconds": 9.5,
       "detail": ""
     },
     {
       "name": "partner_sources.py",
       "status": "completed",
-      "elapsed_seconds": 3.9,
+      "elapsed_seconds": 5.4,
       "detail": ""
     },
     {
       "name": "extra_sources.py",
       "status": "completed",
-      "elapsed_seconds": 1.0,
+      "elapsed_seconds": 1.5,
       "detail": ""
     }
   ],
@@ -77,7 +77,7 @@
       "url": null,
       "status": "verified",
       "detail": "parsed",
-      "quotes": 26
+      "quotes": 36
     },
     {
       "source": "PriceOye published listings",
@@ -124,8 +124,8 @@
     {
       "source": "Toyota manufacturer vehicle price configuration",
       "url": null,
-      "status": "not_verified",
-      "detail": "manual_required",
+      "status": "verified",
+      "detail": "parsed",
       "quotes": 0
     },
     {
@@ -483,7 +483,7 @@
       "url": "https://priceoye.pk/trimmers-shavers?page=2",
       "status": "verified",
       "detail": "parsed",
-      "quotes": 36
+      "quotes": 35
     },
     {
       "source": "https://priceoye.pk/trimmers-shavers?page=3",
@@ -679,7 +679,7 @@
       "url": "https://metro-online.pk/",
       "status": "verified",
       "detail": "parsed",
-      "quotes": 228
+      "quotes": 227
     },
     {
       "source": "Foodpanda / Kifayah",
@@ -714,7 +714,7 @@
       "url": "https://alfatah.pk/products.json?limit=100",
       "status": "verified",
       "detail": "updated",
-      "quotes": 112
+      "quotes": 115
     },
     {
       "source": "Shophive",
@@ -731,9 +731,9 @@
       "quotes": 30
     }
   ],
-  "total_quotes": 37823,
-  "verified_quotes": 5270,
-  "changed_prices": 192,
-  "new_quotes": 410,
-  "retained_quotes": 32553
+  "total_quotes": 37836,
+  "verified_quotes": 5316,
+  "changed_prices": 25,
+  "new_quotes": 13,
+  "retained_quotes": 32520
 }

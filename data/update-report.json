@@ -2,19 +2,19 @@
   "fetches": [
     [
       "karachi",
-      "<urlopen error [Errno 101] Network is unreachable>"
+      "HTTP Error 404: Not Found"
     ],
     [
       "forex",
-      113580
+      115655
     ],
     [
       "gold",
-      115666
+      115672
     ],
     [
       "silver",
-      137221
+      137231
     ],
     [
       "pso-history",
@@ -22,7 +22,7 @@
     ],
     [
       "samsung",
-      665841
+      665833
     ],
     [
       "xiaomi",
@@ -34,7 +34,7 @@
     ],
     [
       "oppo",
-      605026
+      605183
     ],
     [
       "realme",
@@ -42,7 +42,7 @@
     ],
     [
       "infinix",
-      618392
+      618389
     ],
     [
       "tecno",
@@ -50,14 +50,14 @@
     ],
     [
       "appliances",
-      784709
+      789621
     ],
     [
       "pbs",
       347107
     ]
   ],
-  "checked_at": "2026-12-25T20:45:32.714480+00:00",
+  "checked_at": "2026-12-26T10:27:42.437320+00:00",
   "sources": [
     {
       "source": "PSO dated fuel archive",
@@ -73,7 +73,7 @@
     {
       "source": "Published currency tables",
       "status": "parsed",
-      "observed_records": 26,
+      "observed_records": 36,
       "new_records": 0
     },
     {
@@ -102,7 +102,7 @@
     {
       "source": "Furniture and power-tool variant listings",
       "status": "parsed",
-      "new_records": 0
+      "new_records": 3
     },
     {
       "source": "Suzuki manufacturer vehicles and marine engines",
@@ -111,11 +111,11 @@
     },
     {
       "source": "Toyota manufacturer vehicle price configuration",
-      "status": "manual_required",
-      "reason": "[Errno 2] No such file or directory: '/home/runner/work/pakistan-price-watch/pakistan-price-watch/raw/corolla.html'"
+      "status": "parsed",
+      "new_records": 0
     }
   ],
-  "quotes": 6626,
+  "quotes": 6629,
   "manual_queue": [
     "Verify new image rates before transcribing; source sheets refresh automatically",
     "Unsupported sources retain their dated quotes"

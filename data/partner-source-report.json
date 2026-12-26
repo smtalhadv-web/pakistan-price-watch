@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-26T01:46:12.388428+05:00",
-  "quotes": 24724,
+  "checked_at": "2026-12-26T15:27:56.475887+05:00",
+  "quotes": 24729,
   "checks": [
     {
       "store": "Chase Value",
@@ -60,7 +60,7 @@
       "store": "Metro",
       "url": "https://metro-online.pk/",
       "status": "parsed",
-      "offers": 228
+      "offers": 227
     },
     {
       "store": "Foodpanda / Kifayah",
@@ -72,19 +72,19 @@
       "store": "OLX",
       "url": "https://www.olx.com.pk/items/q-iphone-15",
       "status": "fetch failed; dated offers retained",
-      "error": "HTTP Error 403: Forbidden"
+      "error": "HTTP Error 401: Unauthorized"
     },
     {
       "store": "OLX",
       "url": "https://www.olx.com.pk/items/q-laptop",
       "status": "fetch failed; dated offers retained",
-      "error": "HTTP Error 403: Forbidden"
+      "error": "HTTP Error 401: Unauthorized"
     },
     {
       "store": "OLX",
       "url": "https://www.olx.com.pk/items/q-sofa",
       "status": "fetch failed; dated offers retained",
-      "error": "HTTP Error 403: Forbidden"
+      "error": "HTTP Error 401: Unauthorized"
     }
   ]
 }
