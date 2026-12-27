@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-27T00:32:50.609154+05:00",
+  "checked_at": "2026-12-27T15:37:21.037035+05:00",
   "checks": [
     {
       "topic": "economy",
@@ -26,6 +26,22 @@
       "context": "Trade and customs developments can affect landed costs and delivery times. Check the original notification, effective date and product classification before applying a reported change to an item.",
       "headlines": [
         {
+          "id": "4e03693841783ec1",
+          "title": "Trade curbs on India questioned",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE40WUpaeGJ3VktHaUxhdzBhOFlvbENiUk1FQlpESVM3ejNSbW9ndkp1NFZCMVhmVmxDTGNDM1VUQjZrLWJtVkptdkZhdGc4dWVqZXNjODF3QnJTeTh2eTU4cmRwQVl0Q0xuU1AzNTFtLW9sN3FzdENj0gF_QVVfeXFMTWo5VVRqYmowTVZqMlJqdjBhRWt4QTNGcDBacFZFekQ0Zm5UeXJHRUhpdXlaQjBfb09UVnYxZjQ1OF9wMnZZR1VXbWJHLXhkaTZkeDJnOS1vTXJVU2swcWtfQ1JORzNGcnp4LUlaaDZEUWNaY0RkY0dHNzAxNV82aw?oc=5",
+          "publisher": "The Express Tribune",
+          "published_at": "2026-12-27T02:46:24+05:00",
+          "topic": "trade"
+        },
+        {
+          "id": "c177363d0dc583de",
+          "title": "China’s zero-tariff policy opens doors for LDCs beyond raw exports",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeEtmNDVFMkdPOGhyZWZtUXYwS0pEeUJOLVpULXl4aVZiNEhjYWZNdjNvM0t5bVRkUl9hZDVOYVktQUZNMEFhTlU2NjlpT0ZZcE9KcndBVm55Sy1wRmRTQmlJYzZSSExFeTk4S3lXWDlzQ3ZDRjM1bXNFS0pydjZFLTN0ckJnd3hEZElGVHo2UWF1VVVVMU9xUEFVajFjTFNEV1E?oc=5",
+          "publisher": "The Nation (Pakistan )",
+          "published_at": "2026-12-26T17:14:54+05:00",
+          "topic": "trade"
+        },
+        {
           "id": "78f355c631f6bf9e",
           "title": "Trade gap with seven Mideast countries narrows",
           "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1BSHA2eUprb21BMkhObmdsMm9oeWRTbFdpNHIzdnEwV29DWmpIWGNiMkJRRnRQQ2U1ZnJId1MyVmRQbUxmYkdFUg?oc=5",
@@ -34,19 +50,11 @@
           "topic": "trade"
         },
         {
-          "id": "e18c9276b857b2aa",
-          "title": "China's zero-tariff policy offers LDCs opportunities to diversify exports",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeEpjaTZLMVBLN3ZPMmwzRUpxMXRUTXpLT2FQVndvVVVLX0RxTlhwYTVrRzdNMnhCd1NfNXdETWhocWRISzRhLXFqNnVjaExtcENkY2tMbnhPZ2FzTGRhZ1VZUDlaSlNCRy1sOWhMYnZnWVI2N3c1Um9ZWERxTXF1RlM1N2tyZ0l2enIwRUlHWElNY3BNdTAxVTVoM3hld0VJdnkzWko1NzRKRHVT?oc=5",
-          "publisher": "The Nation (Pakistan )",
-          "published_at": "2026-12-26T17:07:11+05:00",
-          "topic": "trade"
-        },
-        {
-          "id": "ac086add7f94dab8",
-          "title": "Indian Chemical imports worth $3.36 million allegedly enter Pakistan through Thailand despite trade ban",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZ0JQTGZya1pfUFFRUnFOWHR6bXJtdUNwaFd3TF9EdC1XdllOc09uSDluWkRLeVp2eTZOc0M4elB2bjcxenR2aFdFS2RKV0JsZ2U3Q09Xak1ubHNTbTIxWWhoYXdOanNFMzQ4cVI2eEVDenJkZlI1M3JwVENLUzRURl9vcW54aUlZaDRkNlhUNEJnbWhxWGljQWhfMGdPNEhrbXAzUzN1bVpUS1d2VFVKMDNoeFE2NlNFaDgyZ2gwU1ZyX1M2alFkaXgtR216R1hh?oc=5",
-          "publisher": "| Associated Press Of Pakistan",
-          "published_at": "2026-12-26T17:23:44+05:00",
+          "id": "502e508e374f2e20",
+          "title": "Pakistan's Energy Crisis: Excess Capacity and Iranian Power",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcHByS1hzNng3cThPenRJVVVQZ01GbnhrWDR0RG5KU0FJVDJTa21lcjlhZGtJbllUaVlMUE9Kb0hGc1ZJdE15VXp6UFFob0hFXzhDdjNFRXlPMUVzV2N0OXVCeGlqSktrTUxqM0o4RWxvZUgxNU1icXdTaVFEamg5LXVrWFFkejFuekcwQXRDOC1oWERZVnhB?oc=5",
+          "publisher": "Pakistan Today",
+          "published_at": "2026-12-27T01:27:21+05:00",
           "topic": "trade"
         },
         {
@@ -58,39 +66,31 @@
           "topic": "trade"
         },
         {
-          "id": "944754ce76a18901",
-          "title": "Bangladesh suspends trade at Benapole Port amid tensions over Sheikh Hasina's planned return",
-          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQMGVoQy1jaW5vR0Vka0hXMEdwZld0d0VwSnNNMGZ3b3MyTUVZc3ROQy1aZjdIWERSSlJCbWNndUg4ZHFaNW8xcW5RNWxfSTB3dDVLUkJaN1pDb3JONS14QXUzRUt4Mko2UU1CSzhGWlhGN1JneHRhSmhENHZtQUdNTEtLR19RTjI2WXVzQXdiNnZoNmdHS3I3X1k2b2lGVktlb1MtWEQwbVZzRnpIXzVxTTRtUGxkc0JNRjk0TDJ2QkdSajRkQ3p1WGkyejB3TEJ5bHVZM0NtaDdKeW1WNlRkbFN0OVhEZjV4aUpySkxGYWFGRGJfcGk2b0xheDVfeVM5amJIOHFR0gGLAkFVX3lxTFBKNW5HRXI4cGpQbHBBald3RmFHVk15cjBwWDZGeFZFRTM1TWZaSjVxYUhvcFJNZVA2MUZrczhHOUFXUG0wWXhYVHFTZDFzZXVDZ21ZRVM0Y0tNU291Q3UwNHFoM2NneWFfdlBVOF9kRVljTkJBSC1WdmZKNU5ZS1htTTdmbmtZem9BMDY4NjZNRU9Zc2lMa2cxMXFJNTlfZVZrNEl0YjBaRjQtdWp5NDN5MGtGOU00T1dSWnJ1OUplalZNR3FSdlFPVkRKZk9FZk5QQ2pPSlF5TmRSOERmRFE1TWEtRjBfaDVEczFTRXRueWJ5a0RHM0xSSHNKcGliUWVqQV83eHpTNDhCQQ?oc=5",
-          "publisher": "The Economic Times",
-          "published_at": "2026-12-26T21:45:07+05:00",
+          "id": "e18c9276b857b2aa",
+          "title": "China's zero-tariff policy offers LDCs opportunities to diversify exports",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeEpjaTZLMVBLN3ZPMmwzRUpxMXRUTXpLT2FQVndvVVVLX0RxTlhwYTVrRzdNMnhCd1NfNXdETWhocWRISzRhLXFqNnVjaExtcENkY2tMbnhPZ2FzTGRhZ1VZUDlaSlNCRy1sOWhMYnZnWVI2N3c1Um9ZWERxTXF1RlM1N2tyZ0l2enIwRUlHWElNY3BNdTAxVTVoM3hld0VJdnkzWko1NzRKRHVT?oc=5",
+          "publisher": "The Nation (Pakistan )",
+          "published_at": "2026-12-26T17:07:11+05:00",
           "topic": "trade"
         },
         {
-          "id": "3bb1791122dc78a1",
-          "title": "China’s zero-tariff policy opens doors for LDCs beyond raw exports",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVFdnU3VnNDVXNlI0SUtFZ0xtNnQ2UmNfcW83dlNfYm9YX1hZTDN3TWNLbWV5azA5bzRhSnhPWDJ6SHVyQXdoV25zNXBtOExnal95N0dUTTJlanE3WUtLelBoWk1pcGhDM1hJVjdJdW5VNGdGUV9sY1FXZXpmWmIyWVhFNDFjRTZFOTBhOUFXelYzUFQ1YWdMbTRDeW9WQnM?oc=5",
-          "publisher": "| Associated Press Of Pakistan",
-          "published_at": "2026-12-26T16:44:13+05:00",
+          "id": "6e131e2140d28dc5",
+          "title": "China markets Pakistan’s J-10C performance against India in Op Sindoor as Bangladesh agrees to buy 20 jets: Report",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPWTk1dFBjbnF3dzBqelRRakdZT3hzT2NLazdSX3hpLTBaS0RxeXRTZjU1Q2F0ajBtMTBsZlo5TGFpdF9FcGdsR19KcEE2bXFvcVRPLUpmSlNfTXRDY0tFZUpMZExjYzhLdzZETm5QNnl6OEloaVJmOGlnVVNwU0VWSmxTS2RFc1NZekdJS3VENkdNdVVEaDc1V3BYeUVuZ1BBQlFsTGJLU2t3eThnMUtDRlpVNkFJZldUUjE0RzRDNUVKV1ZhM2JwcDBjRGZUTFltSmlkLWdMSjdPMTFNOTBING43TnRERWlXOWpUZlo1NC01bjhfMUhNSFRaNDJIZ9IBgwJBVV95cUxQa3NGVzFIcktfYmNkeGQ1V3o2bFJ5RF9zclh5OFRhRENYMGtzd1pWUnZKbWQ4cFZZMUdac3BlYTcybHpMM0ZFYkc4Sl91UHExS3hCeno1R0ptb1MwOVlpMkV0U3N0OEg5MHdXZEwzSHlhaGpNUTlaTnR2a0VRalgtbEthd1NueWVzLURGRFY1TGF6elpLZHM5Q0JBckh5VEpUUlFCT0drM1VlUmU5dUJqY2oxWnBYQ2VKQkt3SUcyVkd3dE1ndzdDT2hpNmhVdnNleTctVFc1dFhlWGhjRllQMGVjZmpSdjlaRkIybXR1aGNPQlRBWWE5RFB4MXF3OFRFZFBn?oc=5",
+          "publisher": "Livemint",
+          "published_at": "2026-12-26T22:02:31+05:00",
           "topic": "trade"
         },
         {
-          "id": "43cf707ca71ef596",
-          "title": "Benapole Customs House to suspend import and export activity for two days",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUE1VN0NQYUkxTnlIcUlDdU1mLXNwd3NUV3N0d1pKZnlnTm0yQzN3ZlVYMTVyLVZJMXRRd1hCaDN4STRmSm9ISGtmNUNrZFpRaUJKTnhvUl9CVlR5blg0N3ppb0NiN1ZXZmx6bTlQSHhQWkVQN3RzY1pjaWJIcWtpdzIwcG1FZmh1WkN0Y1RMd0R3c1pySjNYZXdvSW1XZmdPWHBWSkNn?oc=5",
-          "publisher": "Traders Union",
-          "published_at": "2026-12-26T18:39:28+05:00",
-          "topic": "trade"
-        },
-        {
-          "id": "0166196560b0bfd1",
-          "title": "BUILD calls Japan EPA 'insurance' for RMG exports, warns of Tk1,497cr annual revenue loss",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOT2dXbXdvM3owejFsbkRKMXo3ekxsQzBXaWVjRWZWVS0yTm9VU3Y1YXVlSXh1cFFBMGVJd09oWHFYUUotYTl6ZWxNMGIzVmNiLW85MWtjQks1Mi1hX2FEVWVhVXFiOEtNYmV1TTlIMV91MUZ5V2kzUFF5T2dtcjM0SGVKQ0t3NWh4UzViYWVQWEJiYnZHUC1xN282UWNOZi1RT2hXU1JpRTltZE5XX0hzdFMtQ1ViNFNQLVN1aHctVQ?oc=5",
-          "publisher": "The Business Standard",
-          "published_at": "2026-12-26T07:13:55+05:00",
+          "id": "a1ba7f8efd4085a8",
+          "title": "BRI trade surges to 25.5tr yuan",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBvYTVmUHkzQlJ3cy13V1dyMDRRaXlpSHh3TDJJenlXTTNOSnVmZU05b1RvQnI3SmF4NUE2eU5oTWNPZjBGWUxRNUtoRlpUcDJkUGFPM0V2LWZxOG80Nkg0bjNZbGd0OVJTX2VCNlB1Y1RMQ3JBbFHSAX5BVV95cUxOVFhndlhFRmxUZjUtclhVbEZiLWpjUVo5M1VIZnlnZXl6MF94V0tmdWFCLXJuOFBUM25NX2k0MU92QUtCeXpMZEFJNTlucDdqWkY3V3ZIYWFLUXFpUGFDREhncGVRNGhNbjlDUVhsRHhYTUpSNVVyLVNEdm51TFE?oc=5",
+          "publisher": "The Express Tribune",
+          "published_at": "2026-12-27T01:40:58+05:00",
           "topic": "trade"
         }
       ],
-      "fetched_at": "2026-12-27T00:32:50.609154+05:00"
+      "fetched_at": "2026-12-27T15:37:21.037035+05:00"
     },
     {
       "id": "economy-2026-12-27",
@@ -108,14 +108,6 @@
           "topic": "economy"
         },
         {
-          "id": "7a01bfa762ec9a06",
-          "title": "Rupeezone: Six-Nation South Asia Currency Is Easier Without Pakistan, but India Would Run It",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9QVUxiZHV2NTZSV3NINlRPeDlrcE44S3RVOGxSanBhLW9XVlhudjZlYUk3Z0ttRTFDczFjaFRNOTY3RkV0c0VqVHdRVEF3U0IyTXFtWnhUb0xxb3B2M0E4eFowVllnd1R1UmpWOFBQR1BJYlBqamFHdA?oc=5",
-          "publisher": "CEOWORLD magazine",
-          "published_at": "2026-12-25T10:09:24+05:00",
-          "topic": "economy"
-        },
-        {
           "id": "045c33b509204c49",
           "title": "Foreign Investment In Indian Equities Grows 8% To $566 Billion In September Quarter",
           "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSi02UzFWMzFETENHTUxxYnZMNnBtaVVJbFk2Z0NWcm9oNkd4bjNzV1hndERJWkxCaXdFWEVUX2ozTHhpekJZRUMxWmRnZF9RQkY5bHQxWG9xaVF1THloUEZ1WTVCTVhFVHJlY0l3QXpkUzFzX1hTR1Z1cFRkV2xzSlVmdzI4NVhDamFGSmhPdGFpanFwWGVvMlkxT25SM25QWTVqYWtfcDJRcWhoRVpqQnhSVjFhb1k5bnVJTHZKUjFOQ0lfamdJLWtHT0tuNVk?oc=5",
@@ -124,11 +116,19 @@
           "topic": "economy"
         },
         {
-          "id": "0b68fe0bf106b1a0",
-          "title": "What Pakistan's Fiscal Deficit and Primary Surplus Are, and How the Budget Shows Both at Once",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUzNMWnVDNGZWVEF5NGpRWThRUzFQMk9zZVV1dTNpa1V2aWhkdWhmSmNQdElZTnlIVTNTQ3JQM09TZThadVNNaDlmX0dzRFM3dW83WTJqZUc3ajNPOFdWSTNBc3lZLVZCMXlyWERfc0g4R0o2UlFtQ0h5MjVxaEpmNVNobE9mN2luQTkySm52QkQ1UVliRXd6R0FpZ0RrcXBDVDVLZjBn?oc=5",
+          "id": "50afad4122fbdf77",
+          "title": "What will influence gold prices the most in 2027? The biggest factor to watch",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNGZQUEJYNTZwa0ZTQWxMbWZFSWh2dzJDcTBGWWFqMWNuSHNaYmVuYV93dmVTRDRNZkNsNWVJZmxYVnJFVDNBU1dNVVlPcUFMN0JGQVJPWENVeXpUSTE2SnJiaVlTZ3ljLVFRNnhhV1ZtUkpDYndkdHJkU2hsbkRTV2dQYkN2bUxEWkhhSUc4MUV0bHpXQVloRXMtdkVfT1J0S1JEOW5UNDIxTmtpVFUwZWlWbmhaZ3VjOGlWVFJzb29DUzZETng4TUoteS1UUDgtMHfSAdgBQVVfeXFMT29YVENZQjJRYS00WXprUHBXbTBZRi1pbDllWkNVYmNXdy1Ea05GbGhlZlBQM01ISTVvMEZJNktOVmg5cUViWWRKRmtsYzd6ZXJlNDV4TFBPM3g3dDdpRmdsZnlWanRENjZCaXVDM1NiWGt0OGt0VGU5Q1YzdTE4V1VBWDhORmlCMVN0ZHB1U25pWnRvMGtfVFdrdUE2WFJUQ3VQWGR2R1JiZl9xNjRvOUVONHp1MDVjWEtsMlMwdVEweGhsbWctVjRHbnZYR25wWXpNMmpETmNm?oc=5",
+          "publisher": "The Financial Express",
+          "published_at": "2026-12-26T06:37:00+05:00",
+          "topic": "economy"
+        },
+        {
+          "id": "d8bd530deee19049",
+          "title": "What the Dollar Index Is, and How a Stronger US Dollar Reaches Pakistan Through Oil, Loans and Money Sent Home",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObzNsVERCNi1uY2tGOEg1LVlBUVlpcmhlTWhKaE9fRGtudUY0OG1wRnFNdjZIWV83Q2g4MTkySVZlU05MLTA4S2VwWElHcTZIY1U4MEhZdFlfQ1BEQnhLRUJnSXdCN2I2RXFJQjA1bVZicDBxVGZBeUV6eU1UVTcwQ0FZMXI4NlNNMFNqZlNmZlhwTlVJY2djMXd4bDlSeFRLQ0JLQVNWMGtFY0F5UTljZDhCbXlndw?oc=5",
           "publisher": "UrduPoint",
-          "published_at": "2026-12-26T20:30:59+05:00",
+          "published_at": "2026-12-27T13:37:30+05:00",
           "topic": "economy"
         },
         {
@@ -137,6 +137,14 @@
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOc1FhdWNTRVVCaTFuVEltOWtpQTdWdFExem5Mal9jbmM3aVNFLWs3UE9FQzQ0VGNhTWZkT2xUZkdURm9hX0N1blVNZmFSOEk5N0FHazg5Vk1lV3h0XzR3UXpOSTVLM1dLaFZCZnBLbUY2Wi1Md053T0lFLUVINTE3Yw?oc=5",
           "publisher": "WE News English",
           "published_at": "2026-12-26T12:51:15+05:00",
+          "topic": "economy"
+        },
+        {
+          "id": "0b68fe0bf106b1a0",
+          "title": "What Pakistan's Fiscal Deficit and Primary Surplus Are, and How the Budget Shows Both at Once",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUzNMWnVDNGZWVEF5NGpRWThRUzFQMk9zZVV1dTNpa1V2aWhkdWhmSmNQdElZTnlIVTNTQ3JQM09TZThadVNNaDlmX0dzRFM3dW83WTJqZUc3ajNPOFdWSTNBc3lZLVZCMXlyWERfc0g4R0o2UlFtQ0h5MjVxaEpmNVNobE9mN2luQTkySm52QkQ1UVliRXd6R0FpZ0RrcXBDVDVLZjBn?oc=5",
+          "publisher": "UrduPoint",
+          "published_at": "2026-12-26T20:30:59+05:00",
           "topic": "economy"
         },
         {
@@ -154,17 +162,9 @@
           "publisher": "UrduPoint",
           "published_at": "2026-12-26T13:41:22+05:00",
           "topic": "economy"
-        },
-        {
-          "id": "c85cd65a5cf14cf5",
-          "title": "What 2026 Taught Us About Investing in 2027?",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMTJuOWVyUS1UdkVzbzNEYmVaeHdpUXJuV2tlUktQSDZXYnZqQ2xkbGxzV3haSWhoUlVRaEY3YVhCd00zV2t4QU02b3JlTC1VM1llREFZcFRNSjQwUFlTRkVxdUloc1dVSDVDdzg3X00xUXFrcXlDSjVfdHl4VnJ6d0E1N2Q?oc=5",
-          "publisher": "Daily Times",
-          "published_at": "2026-12-25T06:48:44+05:00",
-          "topic": "economy"
         }
       ],
-      "fetched_at": "2026-12-27T00:32:50.609154+05:00"
+      "fetched_at": "2026-12-27T15:37:21.037035+05:00"
     },
     {
       "id": "business-2026-12-27",
@@ -174,19 +174,35 @@
       "context": "Company and industry developments can affect supply, stock availability and competition. Compare dated supplier offers before making a purchase decision.",
       "headlines": [
         {
-          "id": "7975a48635687943",
-          "title": "Modest recovery seen in 2027",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5fa2ExMXp2Y1Q5dEJpamd0X19YUWpsUUx3cDV0cEtOOGQzV0FlN3k5ZW5FVXdYX0N5Ul94SG5hNDFpWGZZOE9SUzdWeWRkMm5sdjBLWXd4VDl4UWNEWnZyczZoS0pjY2lSMXNaMnNsaHRzYTjSAXtBVV95cUxPSjkzY2tYVVRwaEF3cTlkZzJPSHVhbi1qd19TRm9OU2I0a09jRkdDcjVsbVVIWDZfVDBqdVotcmlscU9oVXd4QTIweEdIM2hXZ2hZanF4RWFkaGlkeExkY0d1eVNtVVdXNnI4RnpPVWh0UjdRcUVHUHJRczQ?oc=5",
+          "id": "b7947aa6b85ecbdc",
+          "title": "Govt proposes splitting power distribution, supply businesses after DISCO privatisation",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPam1jbU5oQVFuOXJmOS01aUo0dHdxdllUQTFBMzlMMnBOcERncjA2cVdkdFZQQU94bnotRk56YnVVS1NrNUpCOEt0VFRXSmVMTUV3dHpBd2VZaGpRMnpvQkVydjlxQ0wwMW14RTREa3cyekZ1ZHhGUVhBNXNSUUhZNHJUVlA4RVZpSzdIOUd6SzcybWtuaWtvT3pENi10VEpGbDY5ME02NVl0d1A4QVdpRUZMQThwcmIzVHR5cTBKMnc?oc=5",
           "publisher": "The Express Tribune",
-          "published_at": "2026-12-26T01:52:11+05:00",
+          "published_at": "2026-12-27T13:45:50+05:00",
           "topic": "business"
         },
         {
-          "id": "3b184def626ef769",
-          "title": "Karachi Port accommodates deepest-draft container vessel in its history",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9xMHhkY09QMHFNcTdYMGQ5VGVkdi1nME1TX1dWbTFGNzgwRHY0bmppU1NrRGZqU3l3U1J4NXY1Z0JXVlpsRnozTlpWblBiamFD0gFWQVVfeXFMT0NvZ1RlQm9kU01fRHVjbGpzNVNrR2VaSkRCTktjMWUybm5HSXV1ZDZNV3M2REtiaVFDNXNUUnExQmJmTHdkYjB2OUVPRGVKNzNOZWhCdlE?oc=5",
+          "id": "e8ded5deb2ab427b",
+          "title": "UK economic growth revised down",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5RS0k3M2tXWlJJVkYxWUxzQU9nU2FFdnVPVm9lekQ0ajE2YV95UGk4cHo5ZWppalM0N3g3cEhPMVBxNkY2OUZSRFVTNjN0NVo3eDRKQnM0TzFRbV9zTlFDWUg5VXBTUWF6amZKTEMwRF9ld2pmdzhsdHV5b9IBVkFVX3lxTFBwUE03VDlrX2g1S0V5ZEtlZnpWdWpWbFRMWWpNWjFGa09jeHBPc01PWi1wX0ZKSXFQWUlzZFlwZTIwbi1zOXVmeWduVlB5MUpTX3NXejhB?oc=5",
           "publisher": "Business Recorder",
-          "published_at": "2026-12-26T13:17:29+05:00",
+          "published_at": "2026-12-27T02:08:35+05:00",
+          "topic": "business"
+        },
+        {
+          "id": "215f410caeacfdf0",
+          "title": "Standard Chartered Is Backing Haier with $150 Million",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcmNPQXVtdmNCbGNNSlkxZEM0SWhFZHNmTWxBTzVVcFdkT1JyNGlLSDNjbkd6cWFHTjhOMmFMOURBcWwzMWhqUEF0WUE2dU1DQ3laclBkSHI5UE10UkU2bkNyakZ6X3kybkd1YUkwVzk3VHUwbVBTRDVONGhEcGhlN3FhLXVvQUk?oc=5",
+          "publisher": "Digital Pakistan",
+          "published_at": "2026-12-27T11:00:44+05:00",
+          "topic": "business"
+        },
+        {
+          "id": "855a6d2957e7a454",
+          "title": "Pakistan could have escaped crises if BB not martyred: Saeed",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qSzV2NkQ1R1NDaW9nNjhJbEZGMlBmUC1qaXFJa2M2eXRPYWdWZW1lbXV1RDdKS09oQVptRXpNQ3JIWHJzM3BuVnhZaDVpZkhW0gFWQVVfeXFMTXJBcXNQQ3pldi00Zl83dXQ4YWtKZ3RuZmVoOUJjdWF3WE04aVQ4YVh0STJycllBQlhhV3pjd0xBckJ3Zk1XMXF3YnE4T3lILVhMdGZ2WHc?oc=5",
+          "publisher": "Business Recorder",
+          "published_at": "2026-12-27T02:08:36+05:00",
           "topic": "business"
         },
         {
@@ -206,19 +222,11 @@
           "topic": "business"
         },
         {
-          "id": "b56ef651e61db2f2",
-          "title": "SECP names 82 illegal investment schemes",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1fOHVXM3ZQRGlQeVJzdW9KTEhuM0xGelZyd29vZ1dEMEwzWEZwczcxUHMyXzV0dVBHeDlWZVZzVnc0SzIzMTlZdQ?oc=5",
-          "publisher": "Dawn",
-          "published_at": "2026-12-25T04:57:00+05:00",
-          "topic": "business"
-        },
-        {
-          "id": "c049a7324312547b",
-          "title": "Pakistan’s security failures, policy uncertainty driving away foreign investors: Report",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUmxBM2pEYTRVWjR3Y2h6SmlfajdZb2ViOUtVNV9NUll3RkIxZzVaUFNUakVUc00zeWJNdDBXT243cFRPT09vTzJNcFhZVnd4RlF1ZG5vaW13dEp2bmxBeF9COG54eXBWbTJOVFNqMjRnbmpZSDd2MkljNEVyM3NoWDFpRjM5SmpXN2E0eUlEWFBETEUtREl5UGJxSUtjYU9RVURVZlN1Yw?oc=5",
-          "publisher": "tennews.in",
-          "published_at": "2026-12-26T17:11:09+05:00",
+          "id": "7975a48635687943",
+          "title": "Modest recovery seen in 2027",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5fa2ExMXp2Y1Q5dEJpamd0X19YUWpsUUx3cDV0cEtOOGQzV0FlN3k5ZW5FVXdYX0N5Ul94SG5hNDFpWGZZOE9SUzdWeWRkMm5sdjBLWXd4VDl4UWNEWnZyczZoS0pjY2lSMXNaMnNsaHRzYTjSAXtBVV95cUxPSjkzY2tYVVRwaEF3cTlkZzJPSHVhbi1qd19TRm9OU2I0a09jRkdDcjVsbVVIWDZfVDBqdVotcmlscU9oVXd4QTIweEdIM2hXZ2hZanF4RWFkaGlkeExkY0d1eVNtVVdXNnI4RnpPVWh0UjdRcUVHUHJRczQ?oc=5",
+          "publisher": "The Express Tribune",
+          "published_at": "2026-12-26T01:52:11+05:00",
           "topic": "business"
         },
         {
@@ -228,17 +236,9 @@
           "publisher": "The Express Tribune",
           "published_at": "2026-12-26T01:52:11+05:00",
           "topic": "business"
-        },
-        {
-          "id": "e59331743131ead0",
-          "title": "Pakistan attracts over $7bn in business deals in China",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRU9aQ1VQeUtHbmN0ejhMbjhJeUpUZTkwQ0VGeXB1VzVYMzduNmxBQUFHMURJODI1REJQdTVUTnRKbkRuYmFGaHZuaWR6RUVVYjItWHRCamM1YzFqbEV3eERVNXZHVkdNVjVEWGpmQkt1ZF9OUkJ0Z0l5QS1Xek9BZ2h2d0JmZm1QTk9sZlhJUUpjZGhsWURHVWhwMWU?oc=5",
-          "publisher": "Investify",
-          "published_at": "2026-12-25T15:24:03+05:00",
-          "topic": "business"
         }
       ],
-      "fetched_at": "2026-12-27T00:32:50.609154+05:00"
+      "fetched_at": "2026-12-27T15:37:21.037035+05:00"
     },
     {
       "id": "trade-2026-12-26",
