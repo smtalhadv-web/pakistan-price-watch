@@ -6,15 +6,15 @@
     ],
     [
       "forex",
-      114548
+      115644
     ],
     [
       "gold",
-      115676
+      115357
     ],
     [
       "silver",
-      137237
+      137238
     ],
     [
       "pso-history",
@@ -26,7 +26,7 @@
     ],
     [
       "xiaomi",
-      596862
+      596828
     ],
     [
       "vivo",
@@ -34,11 +34,11 @@
     ],
     [
       "oppo",
-      604789
+      604963
     ],
     [
       "realme",
-      608907
+      608908
     ],
     [
       "infinix",
@@ -46,18 +46,18 @@
     ],
     [
       "tecno",
-      598372
+      596861
     ],
     [
       "appliances",
-      785707
+      787113
     ],
     [
       "pbs",
       347107
     ]
   ],
-  "checked_at": "2026-12-27T19:55:52.574005+00:00",
+  "checked_at": "2026-12-28T12:04:30.204365+00:00",
   "sources": [
     {
       "source": "PSO dated fuel archive",
@@ -73,7 +73,7 @@
     {
       "source": "Published currency tables",
       "status": "parsed",
-      "observed_records": 26,
+      "observed_records": 36,
       "new_records": 0
     },
     {
