@@ -1,6 +1,6 @@
 {
-  "started_at": "2026-12-29T00:15:30.865691+00:00",
-  "completed_at": "2026-12-29T00:15:55.678489+00:00",
+  "started_at": "2026-12-29T11:27:42.364080+00:00",
+  "completed_at": "2026-12-29T11:28:05.691590+00:00",
   "status": "partial",
   "timezone": "Asia/Karachi",
   "scheduled_times": [
@@ -17,43 +17,43 @@
     {
       "name": "download_sources.py",
       "status": "failed",
-      "elapsed_seconds": 0.8,
+      "elapsed_seconds": 0.7,
       "detail": "  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/pathlib.py\", line 1027, in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors) as f:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/pathlib.py\", line 1013, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/pakistan-price-watch/pakistan-price-watch/raw/karachi.html'\n"
     },
     {
       "name": "ingest.py",
       "status": "completed",
-      "elapsed_seconds": 1.5,
+      "elapsed_seconds": 1.2,
       "detail": ""
     },
     {
       "name": "expand_fetch.py",
       "status": "completed",
-      "elapsed_seconds": 2.4,
+      "elapsed_seconds": 1.5,
       "detail": ""
     },
     {
       "name": "expand.py",
       "status": "completed",
-      "elapsed_seconds": 1.4,
+      "elapsed_seconds": 1.1,
       "detail": ""
     },
     {
       "name": "commerce.py",
       "status": "completed",
-      "elapsed_seconds": 8.0,
+      "elapsed_seconds": 5.9,
       "detail": ""
     },
     {
       "name": "partner_sources.py",
       "status": "completed",
-      "elapsed_seconds": 4.7,
+      "elapsed_seconds": 5.4,
       "detail": ""
     },
     {
       "name": "extra_sources.py",
       "status": "completed",
-      "elapsed_seconds": 1.2,
+      "elapsed_seconds": 2.7,
       "detail": ""
     }
   ],
@@ -75,16 +75,16 @@
     {
       "source": "Published currency tables",
       "url": null,
-      "status": "not_verified",
-      "detail": "manual_required",
-      "quotes": 0
+      "status": "verified",
+      "detail": "parsed",
+      "quotes": 36
     },
     {
       "source": "PriceOye published listings",
       "url": null,
       "status": "verified",
       "detail": "parsed",
-      "quotes": 278
+      "quotes": 280
     },
     {
       "source": "PBS weekly city prices",
@@ -168,7 +168,7 @@
       "url": "https://priceoye.pk/mobiles/samsung?page=4",
       "status": "verified",
       "detail": "parsed",
-      "quotes": 34
+      "quotes": 36
     },
     {
       "source": "https://priceoye.pk/mobiles/xiaomi?page=1",
@@ -266,7 +266,7 @@
       "url": "https://priceoye.pk/mobiles/realme?page=2",
       "status": "verified",
       "detail": "parsed",
-      "quotes": 36
+      "quotes": 35
     },
     {
       "source": "https://priceoye.pk/mobiles/realme?page=3",
@@ -476,7 +476,7 @@
       "url": "https://priceoye.pk/trimmers-shavers?page=1",
       "status": "verified",
       "detail": "parsed",
-      "quotes": 26
+      "quotes": 28
     },
     {
       "source": "https://priceoye.pk/trimmers-shavers?page=2",
@@ -616,14 +616,14 @@
       "url": "https://chasevalue.pk/products.json?limit=100&page=1",
       "status": "verified",
       "detail": "parsed",
-      "quotes": 257
+      "quotes": 270
     },
     {
       "source": "Chase Value",
       "url": "https://chasevalue.pk/products.json?limit=100&page=2",
       "status": "verified",
       "detail": "parsed",
-      "quotes": 615
+      "quotes": 719
     },
     {
       "source": "Naheed",
@@ -714,7 +714,7 @@
       "url": "https://alfatah.pk/products.json?limit=100",
       "status": "verified",
       "detail": "updated",
-      "quotes": 249
+      "quotes": 401
     },
     {
       "source": "Shophive",
@@ -731,9 +731,9 @@
       "quotes": 30
     }
   ],
-  "total_quotes": 38126,
-  "verified_quotes": 5182,
-  "changed_prices": 176,
-  "new_quotes": 16,
-  "retained_quotes": 32944
+  "total_quotes": 38745,
+  "verified_quotes": 5491,
+  "changed_prices": 31,
+  "new_quotes": 619,
+  "retained_quotes": 33254
 }

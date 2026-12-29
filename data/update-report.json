@@ -6,15 +6,15 @@
     ],
     [
       "forex",
-      "HTTP Error 403: Forbidden"
+      116621
     ],
     [
       "gold",
-      "HTTP Error 403: Forbidden"
+      116054
     ],
     [
       "silver",
-      "HTTP Error 403: Forbidden"
+      137579
     ],
     [
       "pso-history",
@@ -22,11 +22,11 @@
     ],
     [
       "samsung",
-      665978
+      665830
     ],
     [
       "xiaomi",
-      597687
+      597527
     ],
     [
       "vivo",
@@ -42,22 +42,22 @@
     ],
     [
       "infinix",
-      618390
+      618396
     ],
     [
       "tecno",
-      596272
+      596861
     ],
     [
       "appliances",
-      780076
+      780997
     ],
     [
       "pbs",
       348397
     ]
   ],
-  "checked_at": "2026-12-29T00:15:37.353807+00:00",
+  "checked_at": "2026-12-29T11:27:48.569356+00:00",
   "sources": [
     {
       "source": "PSO dated fuel archive",
@@ -68,17 +68,18 @@
     {
       "source": "Published gold and silver benchmarks",
       "status": "manual_required",
-      "reason": "[Errno 2] No such file or directory: '/home/runner/work/pakistan-price-watch/pakistan-price-watch/raw/gold.html'"
+      "reason": "Gold source date missing"
     },
     {
       "source": "Published currency tables",
-      "status": "manual_required",
-      "reason": "[Errno 2] No such file or directory: '/home/runner/work/pakistan-price-watch/pakistan-price-watch/raw/forex.html'"
+      "status": "parsed",
+      "observed_records": 36,
+      "new_records": 0
     },
     {
       "source": "PriceOye published listings",
       "status": "parsed",
-      "observed_records": 278,
+      "observed_records": 280,
       "new_records": 0
     },
     {
@@ -96,7 +97,7 @@
     {
       "source": "Additional mobile, laptop, watch and audio listings",
       "status": "parsed",
-      "new_records": 0
+      "new_records": 1
     },
     {
       "source": "Furniture and power-tool variant listings",
@@ -114,7 +115,7 @@
       "new_records": 0
     }
   ],
-  "quotes": 6632,
+  "quotes": 6633,
   "manual_queue": [
     "Verify new image rates before transcribing; source sheets refresh automatically",
     "Unsupported sources retain their dated quotes"
