@@ -1,6 +1,6 @@
 {
-  "started_at": "2026-12-29T11:27:42.364080+00:00",
-  "completed_at": "2026-12-29T11:28:05.691590+00:00",
+  "started_at": "2026-12-29T21:53:11.293201+00:00",
+  "completed_at": "2026-12-29T21:53:36.191853+00:00",
   "status": "partial",
   "timezone": "Asia/Karachi",
   "scheduled_times": [
@@ -11,19 +11,19 @@
     {
       "name": "collect.py",
       "status": "completed",
-      "elapsed_seconds": 4.5,
+      "elapsed_seconds": 5.2,
       "detail": ""
     },
     {
       "name": "download_sources.py",
       "status": "failed",
-      "elapsed_seconds": 0.7,
+      "elapsed_seconds": 0.9,
       "detail": "  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/pathlib.py\", line 1027, in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors) as f:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/pathlib.py\", line 1013, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/pakistan-price-watch/pakistan-price-watch/raw/karachi.html'\n"
     },
     {
       "name": "ingest.py",
       "status": "completed",
-      "elapsed_seconds": 1.2,
+      "elapsed_seconds": 1.8,
       "detail": ""
     },
     {
@@ -35,25 +35,25 @@
     {
       "name": "expand.py",
       "status": "completed",
-      "elapsed_seconds": 1.1,
+      "elapsed_seconds": 1.6,
       "detail": ""
     },
     {
       "name": "commerce.py",
       "status": "completed",
-      "elapsed_seconds": 5.9,
+      "elapsed_seconds": 7.1,
       "detail": ""
     },
     {
       "name": "partner_sources.py",
       "status": "completed",
-      "elapsed_seconds": 5.4,
+      "elapsed_seconds": 5.2,
       "detail": ""
     },
     {
       "name": "extra_sources.py",
       "status": "completed",
-      "elapsed_seconds": 2.7,
+      "elapsed_seconds": 1.3,
       "detail": ""
     }
   ],
@@ -266,7 +266,7 @@
       "url": "https://priceoye.pk/mobiles/realme?page=2",
       "status": "verified",
       "detail": "parsed",
-      "quotes": 35
+      "quotes": 36
     },
     {
       "source": "https://priceoye.pk/mobiles/realme?page=3",
@@ -616,14 +616,14 @@
       "url": "https://chasevalue.pk/products.json?limit=100&page=1",
       "status": "verified",
       "detail": "parsed",
-      "quotes": 270
+      "quotes": 296
     },
     {
       "source": "Chase Value",
       "url": "https://chasevalue.pk/products.json?limit=100&page=2",
       "status": "verified",
       "detail": "parsed",
-      "quotes": 719
+      "quotes": 629
     },
     {
       "source": "Naheed",
@@ -731,9 +731,9 @@
       "quotes": 30
     }
   ],
-  "total_quotes": 38745,
-  "verified_quotes": 5491,
-  "changed_prices": 31,
-  "new_quotes": 619,
-  "retained_quotes": 33254
+  "total_quotes": 38813,
+  "verified_quotes": 5428,
+  "changed_prices": 48,
+  "new_quotes": 68,
+  "retained_quotes": 33385
 }

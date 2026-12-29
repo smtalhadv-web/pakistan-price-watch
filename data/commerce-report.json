@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-29",
-  "observed_offers": 2652,
+  "checked_at": "2026-12-30",
+  "observed_offers": 2653,
   "sources": [
     {
       "url": "https://www.zahcomputers.pk/shop/",
@@ -98,7 +98,7 @@
     {
       "url": "https://priceoye.pk/mobiles/realme?page=2",
       "status": "parsed",
-      "observed_offers": 35
+      "observed_offers": 36
     },
     {
       "url": "https://priceoye.pk/mobiles/realme?page=3",
