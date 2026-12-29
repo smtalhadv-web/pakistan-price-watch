@@ -5,15 +5,15 @@
   ],
   [
     "forex",
-    115644
+    "HTTP Error 403: Forbidden"
   ],
   [
     "gold",
-    115357
+    "HTTP Error 403: Forbidden"
   ],
   [
     "silver",
-    137238
+    "HTTP Error 403: Forbidden"
   ],
   [
     "pso-history",
@@ -21,15 +21,15 @@
   ],
   [
     "samsung",
-    665977
+    665978
   ],
   [
     "xiaomi",
-    596828
+    597687
   ],
   [
     "vivo",
-    576917
+    576925
   ],
   [
     "oppo",
@@ -41,18 +41,18 @@
   ],
   [
     "infinix",
-    618393
+    618390
   ],
   [
     "tecno",
-    596861
+    596272
   ],
   [
     "appliances",
-    787113
+    780076
   ],
   [
     "pbs",
-    347107
+    348397
   ]
 ]
