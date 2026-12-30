@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-30",
-  "observed_offers": 2652,
+  "checked_at": "2026-12-31",
+  "observed_offers": 2659,
   "sources": [
     {
       "url": "https://www.zahcomputers.pk/shop/",
@@ -253,7 +253,7 @@
     {
       "url": "https://priceoye.pk/trimmers-shavers?page=2",
       "status": "parsed",
-      "observed_offers": 35
+      "observed_offers": 36
     },
     {
       "url": "https://priceoye.pk/trimmers-shavers?page=3",
@@ -278,17 +278,17 @@
     {
       "url": "https://mistore.pk/products.json?limit=250&page=1",
       "status": "parsed",
-      "observed_offers": 400
+      "observed_offers": 401
     },
     {
       "url": "https://mistore.pk/products.json?limit=250&page=2",
       "status": "parsed",
-      "observed_offers": 400
+      "observed_offers": 396
     },
     {
       "url": "https://mistore.pk/products.json?limit=250&page=3",
       "status": "parsed",
-      "observed_offers": 213
+      "observed_offers": 222
     },
     {
       "url": "https://mistore.pk/products.json?limit=250&page=4",

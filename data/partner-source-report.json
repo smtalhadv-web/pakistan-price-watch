@@ -1,24 +1,24 @@
 {
-  "checked_at": "2026-12-30T16:03:24.169606+05:00",
-  "quotes": 25220,
+  "checked_at": "2026-12-31T02:32:47.031941+05:00",
+  "quotes": 25640,
   "checks": [
     {
       "store": "Chase Value",
       "url": "https://chasevalue.pk/products.json?limit=100&page=1",
       "status": "parsed",
-      "offers": 355
+      "offers": 479
     },
     {
       "store": "Chase Value",
       "url": "https://chasevalue.pk/products.json?limit=100&page=2",
       "status": "parsed",
-      "offers": 312
+      "offers": 296
     },
     {
       "store": "Naheed",
       "url": "https://www.naheed.pk/groceries-pets",
       "status": "parsed",
-      "offers": 46
+      "offers": 48
     },
     {
       "store": "Naheed",
