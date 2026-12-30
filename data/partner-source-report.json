@@ -1,24 +1,24 @@
 {
-  "checked_at": "2026-12-30T02:53:29.550421+05:00",
-  "quotes": 25103,
+  "checked_at": "2026-12-30T16:03:24.169606+05:00",
+  "quotes": 25220,
   "checks": [
     {
       "store": "Chase Value",
       "url": "https://chasevalue.pk/products.json?limit=100&page=1",
       "status": "parsed",
-      "offers": 296
+      "offers": 355
     },
     {
       "store": "Chase Value",
       "url": "https://chasevalue.pk/products.json?limit=100&page=2",
       "status": "parsed",
-      "offers": 629
+      "offers": 312
     },
     {
       "store": "Naheed",
       "url": "https://www.naheed.pk/groceries-pets",
       "status": "parsed",
-      "offers": 47
+      "offers": 46
     },
     {
       "store": "Naheed",
@@ -30,7 +30,7 @@
       "store": "Naheed",
       "url": "https://www.naheed.pk/groceries-pets/dairy/milk-dairy-drinks",
       "status": "parsed",
-      "offers": 32
+      "offers": 31
     },
     {
       "store": "Naheed",
@@ -60,7 +60,7 @@
       "store": "Metro",
       "url": "https://metro-online.pk/",
       "status": "parsed",
-      "offers": 228
+      "offers": 229
     },
     {
       "store": "Foodpanda / Kifayah",
