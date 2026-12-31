@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-31",
-  "observed_offers": 2657,
+  "checked_at": "2027-01-01",
+  "observed_offers": 1664,
   "sources": [
     {
       "url": "https://www.zahcomputers.pk/shop/",
@@ -22,8 +22,7 @@
     },
     {
       "url": "https://priceoye.pk/mobiles/samsung?page=3",
-      "status": "parsed",
-      "observed_offers": 36
+      "status": "fetch failed; previous quote retained"
     },
     {
       "url": "https://priceoye.pk/mobiles/samsung?page=4",
@@ -32,13 +31,11 @@
     },
     {
       "url": "https://priceoye.pk/mobiles/xiaomi?page=1",
-      "status": "parsed",
-      "observed_offers": 36
+      "status": "fetch failed; previous quote retained"
     },
     {
       "url": "https://priceoye.pk/mobiles/xiaomi?page=2",
-      "status": "parsed",
-      "observed_offers": 36
+      "status": "fetch failed; previous quote retained"
     },
     {
       "url": "https://priceoye.pk/mobiles/xiaomi?page=3",
@@ -52,13 +49,11 @@
     },
     {
       "url": "https://priceoye.pk/mobiles/vivo?page=1",
-      "status": "parsed",
-      "observed_offers": 36
+      "status": "fetch failed; previous quote retained"
     },
     {
       "url": "https://priceoye.pk/mobiles/vivo?page=2",
-      "status": "parsed",
-      "observed_offers": 36
+      "status": "fetch failed; previous quote retained"
     },
     {
       "url": "https://priceoye.pk/mobiles/vivo?page=3",
@@ -77,8 +72,7 @@
     },
     {
       "url": "https://priceoye.pk/mobiles/oppo?page=2",
-      "status": "parsed",
-      "observed_offers": 36
+      "status": "fetch failed; previous quote retained"
     },
     {
       "url": "https://priceoye.pk/mobiles/oppo?page=3",
@@ -92,8 +86,7 @@
     },
     {
       "url": "https://priceoye.pk/mobiles/realme?page=1",
-      "status": "parsed",
-      "observed_offers": 36
+      "status": "fetch failed; previous quote retained"
     },
     {
       "url": "https://priceoye.pk/mobiles/realme?page=2",
@@ -117,13 +110,11 @@
     },
     {
       "url": "https://priceoye.pk/mobiles/infinix?page=2",
-      "status": "parsed",
-      "observed_offers": 36
+      "status": "fetch failed; previous quote retained"
     },
     {
       "url": "https://priceoye.pk/mobiles/infinix?page=3",
-      "status": "parsed",
-      "observed_offers": 36
+      "status": "fetch failed; previous quote retained"
     },
     {
       "url": "https://priceoye.pk/mobiles/infinix?page=4",
@@ -137,8 +128,7 @@
     },
     {
       "url": "https://priceoye.pk/mobiles/tecno?page=2",
-      "status": "parsed",
-      "observed_offers": 36
+      "status": "fetch failed; previous quote retained"
     },
     {
       "url": "https://priceoye.pk/mobiles/tecno?page=3",
@@ -152,13 +142,11 @@
     },
     {
       "url": "https://priceoye.pk/mobiles/apple?page=1",
-      "status": "parsed",
-      "observed_offers": 36
+      "status": "fetch failed; previous quote retained"
     },
     {
       "url": "https://priceoye.pk/mobiles/apple?page=2",
-      "status": "parsed",
-      "observed_offers": 13
+      "status": "fetch failed; previous quote retained"
     },
     {
       "url": "https://priceoye.pk/mobiles/apple?page=3",
@@ -167,113 +155,91 @@
     },
     {
       "url": "https://priceoye.pk/mobiles/apple?page=4",
-      "status": "parsed",
-      "observed_offers": 0
+      "status": "fetch failed; previous quote retained"
     },
     {
       "url": "https://priceoye.pk/laptops?page=1",
-      "status": "parsed",
-      "observed_offers": 36
+      "status": "fetch failed; previous quote retained"
     },
     {
       "url": "https://priceoye.pk/laptops?page=2",
-      "status": "parsed",
-      "observed_offers": 36
+      "status": "fetch failed; previous quote retained"
     },
     {
       "url": "https://priceoye.pk/laptops?page=3",
-      "status": "parsed",
-      "observed_offers": 36
+      "status": "fetch failed; previous quote retained"
     },
     {
       "url": "https://priceoye.pk/smart-watches?page=1",
-      "status": "parsed",
-      "observed_offers": 36
+      "status": "fetch failed; previous quote retained"
     },
     {
       "url": "https://priceoye.pk/smart-watches?page=2",
-      "status": "parsed",
-      "observed_offers": 36
+      "status": "fetch failed; previous quote retained"
     },
     {
       "url": "https://priceoye.pk/smart-watches?page=3",
-      "status": "parsed",
-      "observed_offers": 36
+      "status": "fetch failed; previous quote retained"
     },
     {
       "url": "https://priceoye.pk/wireless-earbuds?page=1",
-      "status": "parsed",
-      "observed_offers": 36
+      "status": "fetch failed; previous quote retained"
     },
     {
       "url": "https://priceoye.pk/wireless-earbuds?page=2",
-      "status": "parsed",
-      "observed_offers": 36
+      "status": "fetch failed; previous quote retained"
     },
     {
       "url": "https://priceoye.pk/wireless-earbuds?page=3",
-      "status": "parsed",
-      "observed_offers": 36
+      "status": "fetch failed; previous quote retained"
     },
     {
       "url": "https://priceoye.pk/tablets?page=1",
-      "status": "parsed",
-      "observed_offers": 36
+      "status": "fetch failed; previous quote retained"
     },
     {
       "url": "https://priceoye.pk/tablets?page=2",
-      "status": "parsed",
-      "observed_offers": 17
+      "status": "fetch failed; previous quote retained"
     },
     {
       "url": "https://priceoye.pk/tablets?page=3",
-      "status": "parsed",
-      "observed_offers": 0
+      "status": "fetch failed; previous quote retained"
     },
     {
       "url": "https://priceoye.pk/power-banks?page=1",
-      "status": "parsed",
-      "observed_offers": 36
+      "status": "fetch failed; previous quote retained"
     },
     {
       "url": "https://priceoye.pk/power-banks?page=2",
-      "status": "parsed",
-      "observed_offers": 36
+      "status": "fetch failed; previous quote retained"
     },
     {
       "url": "https://priceoye.pk/power-banks?page=3",
-      "status": "parsed",
-      "observed_offers": 36
+      "status": "fetch failed; previous quote retained"
     },
     {
       "url": "https://priceoye.pk/trimmers-shavers?page=1",
-      "status": "parsed",
-      "observed_offers": 27
+      "status": "fetch failed; previous quote retained"
     },
     {
       "url": "https://priceoye.pk/trimmers-shavers?page=2",
-      "status": "parsed",
-      "observed_offers": 36
+      "status": "fetch failed; previous quote retained"
     },
     {
       "url": "https://priceoye.pk/trimmers-shavers?page=3",
-      "status": "parsed",
-      "observed_offers": 36
+      "status": "fetch failed; previous quote retained"
     },
     {
       "url": "https://priceoye.pk/speakers?page=1",
-      "status": "parsed",
-      "observed_offers": 0
+      "status": "fetch failed; previous quote retained"
     },
     {
       "url": "https://priceoye.pk/speakers?page=2",
-      "status": "parsed",
-      "observed_offers": 0
+      "status": "fetch failed; previous quote retained"
     },
     {
       "url": "https://priceoye.pk/speakers?page=3",
-      "status": "parsed",
-      "observed_offers": 0
+      "status": "fetch failed; previous quote retained"
     },
     {
       "url": "https://mistore.pk/products.json?limit=250&page=1",

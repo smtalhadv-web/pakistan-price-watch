@@ -2,15 +2,15 @@
   "fetches": [
     [
       "karachi",
-      "<urlopen error [Errno 101] Network is unreachable>"
+      "HTTP Error 404: Not Found"
     ],
     [
       "forex",
-      114675
+      113473
     ],
     [
       "gold",
-      116157
+      116342
     ],
     [
       "silver",
@@ -22,42 +22,42 @@
     ],
     [
       "samsung",
-      665875
+      673998
     ],
     [
       "xiaomi",
-      597784
+      608549
     ],
     [
       "vivo",
-      576531
+      586979
     ],
     [
       "oppo",
-      604967
+      615390
     ],
     [
       "realme",
-      609451
+      "HTTP Error 500: Internal Server Error"
     ],
     [
       "infinix",
-      618391
+      629205
     ],
     [
       "tecno",
-      597006
+      605965
     ],
     [
       "appliances",
-      804121
+      "HTTP Error 500: Internal Server Error"
     ],
     [
       "pbs",
       349716
     ]
   ],
-  "checked_at": "2026-12-31T11:25:30.781337+00:00",
+  "checked_at": "2026-12-31T21:29:00.705508+00:00",
   "sources": [
     {
       "source": "PSO dated fuel archive",
@@ -73,14 +73,14 @@
     {
       "source": "Published currency tables",
       "status": "parsed",
-      "observed_records": 36,
+      "observed_records": 26,
       "new_records": 0
     },
     {
       "source": "PriceOye published listings",
       "status": "parsed",
-      "observed_records": 279,
-      "new_records": 1
+      "observed_records": 216,
+      "new_records": 0
     },
     {
       "source": "PBS weekly city prices",
@@ -111,11 +111,11 @@
     },
     {
       "source": "Toyota manufacturer vehicle price configuration",
-      "status": "manual_required",
-      "reason": "[Errno 2] No such file or directory: '/home/runner/work/pakistan-price-watch/pakistan-price-watch/raw/corolla.html'"
+      "status": "parsed",
+      "new_records": 0
     }
   ],
-  "quotes": 6653,
+  "quotes": 6656,
   "manual_queue": [
     "Verify new image rates before transcribing; source sheets refresh automatically",
     "Unsupported sources retain their dated quotes"

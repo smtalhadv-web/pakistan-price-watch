@@ -1,15 +1,15 @@
 [
   [
     "karachi",
-    "<urlopen error [Errno 101] Network is unreachable>"
+    "HTTP Error 404: Not Found"
   ],
   [
     "forex",
-    114675
+    113473
   ],
   [
     "gold",
-    116157
+    116342
   ],
   [
     "silver",
@@ -21,35 +21,35 @@
   ],
   [
     "samsung",
-    665875
+    673998
   ],
   [
     "xiaomi",
-    597784
+    608549
   ],
   [
     "vivo",
-    576531
+    586979
   ],
   [
     "oppo",
-    604967
+    615390
   ],
   [
     "realme",
-    609451
+    "HTTP Error 500: Internal Server Error"
   ],
   [
     "infinix",
-    618391
+    629205
   ],
   [
     "tecno",
-    597006
+    605965
   ],
   [
     "appliances",
-    804121
+    "HTTP Error 500: Internal Server Error"
   ],
   [
     "pbs",
