@@ -1,12 +1,12 @@
 {
-  "checked_at": "2026-12-31T02:32:47.031941+05:00",
-  "quotes": 25640,
+  "checked_at": "2026-12-31T16:26:09.799776+05:00",
+  "quotes": 25654,
   "checks": [
     {
       "store": "Chase Value",
       "url": "https://chasevalue.pk/products.json?limit=100&page=1",
       "status": "parsed",
-      "offers": 479
+      "offers": 484
     },
     {
       "store": "Chase Value",
@@ -42,7 +42,7 @@
       "store": "Naheed",
       "url": "https://www.naheed.pk/groceries-pets/baking-cooking/flours-meals",
       "status": "parsed",
-      "offers": 32
+      "offers": 31
     },
     {
       "store": "Paklap",
@@ -60,7 +60,7 @@
       "store": "Metro",
       "url": "https://metro-online.pk/",
       "status": "parsed",
-      "offers": 229
+      "offers": 228
     },
     {
       "store": "Foodpanda / Kifayah",

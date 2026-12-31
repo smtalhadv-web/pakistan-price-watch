@@ -1,7 +1,7 @@
 [
   [
     "karachi",
-    "HTTP Error 404: Not Found"
+    "<urlopen error [Errno 101] Network is unreachable>"
   ],
   [
     "forex",
@@ -9,11 +9,11 @@
   ],
   [
     "gold",
-    116124
+    116157
   ],
   [
     "silver",
-    137166
+    137173
   ],
   [
     "pso-history",
@@ -21,15 +21,15 @@
   ],
   [
     "samsung",
-    666776
+    665875
   ],
   [
     "xiaomi",
-    597782
+    597784
   ],
   [
     "vivo",
-    576534
+    576531
   ],
   [
     "oppo",
@@ -37,7 +37,7 @@
   ],
   [
     "realme",
-    609682
+    609451
   ],
   [
     "infinix",
@@ -45,11 +45,11 @@
   ],
   [
     "tecno",
-    596864
+    597006
   ],
   [
     "appliances",
-    778723
+    804121
   ],
   [
     "pbs",
