@@ -1,48 +1,48 @@
 {
-  "checked_at": "2027-01-01T16:37:22.153638+05:00",
-  "quotes": 25734,
+  "checked_at": "2027-01-02T02:46:24.694751+05:00",
+  "quotes": 25931,
   "checks": [
     {
       "store": "Chase Value",
       "url": "https://chasevalue.pk/products.json?limit=100&page=1",
       "status": "parsed",
-      "offers": 250
+      "offers": 314
     },
     {
       "store": "Chase Value",
       "url": "https://chasevalue.pk/products.json?limit=100&page=2",
       "status": "parsed",
-      "offers": 458
+      "offers": 403
     },
     {
       "store": "Naheed",
       "url": "https://www.naheed.pk/groceries-pets",
-      "status": "fetch failed; dated offers retained",
-      "error": "The read operation timed out"
+      "status": "parsed",
+      "offers": 48
     },
     {
       "store": "Naheed",
       "url": "https://www.naheed.pk/groceries-pets/fresh-products/vegetables",
-      "status": "fetch failed; dated offers retained",
-      "error": "The read operation timed out"
+      "status": "parsed",
+      "offers": 32
     },
     {
       "store": "Naheed",
       "url": "https://www.naheed.pk/groceries-pets/dairy/milk-dairy-drinks",
-      "status": "fetch failed; dated offers retained",
-      "error": "The read operation timed out"
+      "status": "parsed",
+      "offers": 32
     },
     {
       "store": "Naheed",
       "url": "https://www.naheed.pk/groceries-pets/baking-cooking/rice",
-      "status": "fetch failed; dated offers retained",
-      "error": "The read operation timed out"
+      "status": "parsed",
+      "offers": 24
     },
     {
       "store": "Naheed",
       "url": "https://www.naheed.pk/groceries-pets/baking-cooking/flours-meals",
-      "status": "fetch failed; dated offers retained",
-      "error": "The read operation timed out"
+      "status": "parsed",
+      "offers": 32
     },
     {
       "store": "Paklap",
@@ -60,7 +60,7 @@
       "store": "Metro",
       "url": "https://metro-online.pk/",
       "status": "parsed",
-      "offers": 228
+      "offers": 224
     },
     {
       "store": "Foodpanda / Kifayah",

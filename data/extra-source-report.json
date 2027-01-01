@@ -1,10 +1,10 @@
 {
-  "checked_at": "2027-01-01T11:38:15.484715+00:00",
+  "checked_at": "2027-01-01T21:46:49.859747+00:00",
   "checks": [
     {
       "store": "Al-Fatah",
       "url": "https://alfatah.pk/products.json?limit=100",
-      "quotes": 134,
+      "quotes": 174,
       "status": "updated",
       "error": null
     },
@@ -18,9 +18,9 @@
     {
       "store": "Mega.pk",
       "url": "https://www.mega.pk/mobiles/",
-      "quotes": 30,
-      "status": "updated",
-      "error": null
+      "quotes": 0,
+      "status": "failed; previous dated quotes retained",
+      "error": "HTTP Error 522: <none>"
     }
   ]
 }
